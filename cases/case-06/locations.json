@@ -1,0 +1,623 @@
+{
+ "schemaVersion": 2,
+ "locations": [
+  {
+   "id": "loc-a",
+   "title": "Квартира"
+  },
+  {
+   "id": "loc-b",
+   "title": "Источник"
+  },
+  {
+   "id": "loc-c",
+   "title": "Ресторация"
+  },
+  {
+   "id": "loc-d",
+   "title": "Дом на склоне"
+  },
+  {
+   "id": "loc-e",
+   "title": "Ущелье"
+  },
+  {
+   "id": "loc-f",
+   "title": "Крепость"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "b.spring",
+   "location": "loc-b",
+   "kind": "frame",
+   "asset": "scene/img-0621",
+   "subtitle": "галерея у источника",
+   "exits": [
+    {
+     "to": "b.grotto",
+     "label": "К гроту",
+     "arrow": {
+      "spot": [
+       0.24,
+       0.52
+      ]
+     }
+    },
+    {
+     "to": "c.hall",
+     "label": "В ресторацию",
+     "arrow": {
+      "edge": "right"
+     },
+     "cond": {
+      "phase": [
+       "evening",
+       "night"
+      ],
+      "_dc": true
+     },
+     "lockedText": "Ресторация заперта. Её открывают к вечеру, к музыке и балу.",
+     "_dcText": true
+    },
+    {
+     "to": "d.garden",
+     "label": "К дому на склоне",
+     "arrow": {
+      "edge": "left"
+     }
+    },
+    {
+     "to": "a.porch",
+     "label": "К себе на квартиру",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.spring",
+   "provenance": "book",
+   "enterThought": "Галерея с колоннами вокруг тёплого источника. Вечер, гуляющие разошлись. Из воды поднимается пар. Чей это мир?",
+   "fx": "mist",
+   "writings": [
+    {
+     "id": "w6.list",
+     "at": [
+      0.882,
+      0.5
+     ],
+     "w": 0.07,
+     "size": 6,
+     "rot": 0,
+     "style": "notice",
+     "text": "Листок приезжих на воды за май. Из столицы офицер, переведённый в армейский полк, на квартиру у подошвы горы. Из Москвы княгиня с дочерью.",
+     "clue": "clue.c6_list"
+    },
+    {
+     "id": "w6.ban",
+     "at": [
+      0.38,
+      0.56
+     ],
+     "w": 0.05,
+     "size": 5,
+     "rot": 0,
+     "style": "notice",
+     "text": "Объявление. Господам офицерам напоминается: поединки запрещены законом, виновные будут разжалованы в солдаты.",
+     "clue": "clue.c6_ban"
+    },
+    {
+     "id": "w6.cups",
+     "at": [
+      0.63,
+      0.31
+     ],
+     "w": 0.06,
+     "size": 6,
+     "rot": 0,
+     "style": "enamel",
+     "text": "Стаканы не уносить"
+    }
+   ]
+  },
+  {
+   "id": "b.grotto",
+   "location": "loc-b",
+   "kind": "frame",
+   "asset": "scene/img-0622",
+   "subtitle": "грот в скале",
+   "exits": [
+    {
+     "to": "b.spring",
+     "label": "Назад, к источнику",
+     "arrow": {
+      "spot": [
+       0.2,
+       0.62
+      ]
+     }
+    }
+   ],
+   "ambience": "amb.grotto",
+   "provenance": "book",
+   "enterThought": "Тесный грот в известняке. Здесь прохладно и пусто, только капает вода. Удобное место для встреч, которых никто не должен видеть.",
+   "fx": "drip",
+   "writings": [
+    {
+     "id": "w6.carve",
+     "at": [
+      0.8,
+      0.3
+     ],
+     "w": 0.1,
+     "size": 7,
+     "rot": -3,
+     "style": "scratch",
+     "text": "Вырезано ножом: 1837, а под годом чьи-то буквы, стёртые ладонью.",
+     "clue": "clue.c6_carve"
+    },
+    {
+     "id": "w6.oath",
+     "at": [
+      0.92,
+      0.47
+     ],
+     "w": 0.08,
+     "size": 6,
+     "rot": 4,
+     "style": "scratch",
+     "text": "Нацарапано: здесь двое обещали помнить друг друга"
+    }
+   ]
+  },
+  {
+   "id": "a.porch",
+   "location": "loc-a",
+   "kind": "frame",
+   "asset": "scene/img-0612",
+   "subtitle": "двор у квартиры",
+   "exits": [
+    {
+     "to": "a.room",
+     "label": "В комнату",
+     "arrow": {
+      "spot": [
+       0.16,
+       0.46
+      ]
+     }
+    },
+    {
+     "to": "b.spring",
+     "label": "На бульвар, к источнику",
+     "arrow": {
+      "spot": [
+       0.62,
+       0.55
+      ]
+     }
+    },
+    {
+     "to": "e.gorge",
+     "label": "Верхом в ущелье",
+     "arrow": {
+      "edge": "right"
+     }
+    },
+    {
+     "to": "f.fort",
+     "label": "По дороге за реку, в крепость",
+     "arrow": {
+      "edge": "left"
+     }
+    }
+   ],
+   "ambience": "amb.yard",
+   "provenance": "book",
+   "enterThought": "Маленький белый дом у самой горы. Отсюда виден весь городок. Седло брошено на коновязь, конюшня пуста.",
+   "fx": "dust",
+   "writings": [
+    {
+     "id": "w6.oats",
+     "at": [
+      0.8,
+      0.4
+     ],
+     "w": 0.07,
+     "size": 6,
+     "rot": -2,
+     "style": "chalk",
+     "text": "Углём на двери конюшни: овса выдано на два дня"
+    }
+   ]
+  },
+  {
+   "id": "a.room",
+   "location": "loc-a",
+   "kind": "frame",
+   "asset": "scene/img-0611",
+   "subtitle": "комната с видом на горы",
+   "exits": [
+    {
+     "to": "a.porch",
+     "label": "Во двор",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.room",
+   "provenance": "book",
+   "enterThought": "Комната приезжего офицера. Чисто, почти пусто. Из окна пахнет сиренью, за окном горы.",
+   "fx": "flicker",
+   "writings": [
+    {
+     "id": "w6.calendar",
+     "at": [
+      0.503,
+      0.31
+     ],
+     "w": 0.045,
+     "size": 7,
+     "rot": 0,
+     "style": "card",
+     "text": "1837. Май",
+     "clue": "clue.c6_calendar"
+    }
+   ]
+  },
+  {
+   "id": "c.hall",
+   "location": "loc-c",
+   "kind": "frame",
+   "asset": "scene/img-0631",
+   "subtitle": "зал ресторации",
+   "exits": [
+    {
+     "to": "c.room",
+     "label": "В задний номер",
+     "arrow": {
+      "spot": [
+       0.795,
+       0.42
+      ]
+     }
+    },
+    {
+     "to": "b.spring",
+     "label": "На бульвар",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.ball",
+   "provenance": "book",
+   "enterThought": "Бальный зал при ресторации. Свечи в люстрах ещё горят, а пары уже разъехались. На паркете кто-то обронил перчатку.",
+   "fx": "flicker",
+   "writings": [
+    {
+     "id": "w6.poster",
+     "at": [
+      0.452,
+      0.29
+     ],
+     "w": 0.08,
+     "size": 6,
+     "rot": 0,
+     "style": "poster",
+     "text": "Сегодня в зале большой бал для приезжих, вход по билетам. Играет полковой оркестр. Польский, вальс, мазурка, котильон.",
+     "clue": "clue.c6_ballbill"
+    },
+    {
+     "id": "w6.smoke",
+     "at": [
+      0.115,
+      0.42
+     ],
+     "w": 0.05,
+     "size": 6,
+     "rot": 0,
+     "style": "card",
+     "text": "В зале не курить"
+    }
+   ]
+  },
+  {
+   "id": "c.room",
+   "location": "loc-c",
+   "kind": "frame",
+   "asset": "scene/img-0632",
+   "subtitle": "задний номер",
+   "exits": [
+    {
+     "to": "c.hall",
+     "label": "В зал",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.room",
+   "provenance": "book",
+   "enterThought": "Задняя комната. Накурено, на столе пустые бутылки. Здесь только что о чём-то сговаривались.",
+   "fx": "smoke flicker",
+   "writings": [
+    {
+     "id": "w6.chalk",
+     "at": [
+      0.36,
+      0.79
+     ],
+     "w": 0.12,
+     "size": 7,
+     "rot": -2,
+     "style": "chalk",
+     "text": "Мелом на сукне: у колонии в 4.30. Со мной двое. Пистолеты мои.",
+     "clue": "clue.c6_chalk"
+    }
+   ]
+  },
+  {
+   "id": "d.garden",
+   "location": "loc-d",
+   "kind": "frame",
+   "asset": "scene/img-0641",
+   "subtitle": "сад под балконами",
+   "exits": [
+    {
+     "to": "d.salon",
+     "label": "В гостиную",
+     "arrow": {
+      "edge": "right"
+     }
+    },
+    {
+     "to": "b.spring",
+     "label": "На бульвар",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.night",
+   "provenance": "book",
+   "enterThought": "Ночной сад между двумя домами. С балкона свисают шали. На клумбе свежие следы.",
+   "fx": "moon",
+   "writings": [
+    {
+     "id": "w6.gate",
+     "at": [
+      0.59,
+      0.6
+     ],
+     "w": 0.05,
+     "size": 6,
+     "rot": 0,
+     "style": "notice",
+     "text": "Калитку на ночь запирать"
+    }
+   ]
+  },
+  {
+   "id": "d.salon",
+   "location": "loc-d",
+   "kind": "frame",
+   "asset": "scene/img-0642",
+   "subtitle": "гостиная",
+   "exits": [
+    {
+     "to": "d.garden",
+     "label": "В сад",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.salon",
+   "provenance": "book",
+   "enterThought": "Гостиная богатого московского семейства, снятая на сезон. Ноты, розы, графин с кислой водой.",
+   "fx": "flicker",
+   "writings": [
+    {
+     "id": "w6.album",
+     "at": [
+      0.415,
+      0.6
+     ],
+     "w": 0.11,
+     "size": 6,
+     "rot": -2,
+     "style": "ink",
+     "text": "В альбоме, крупным почерком: стихи о том, что под грубой серой шинелью бьётся благородное сердце. Подпись: солдат.",
+     "clue": "clue.c6_album"
+    }
+   ]
+  },
+  {
+   "id": "e.gorge",
+   "location": "loc-e",
+   "kind": "frame",
+   "asset": "scene/img-0651",
+   "subtitle": "дорога в ущелье",
+   "exits": [
+    {
+     "to": "e.cliff",
+     "label": "Тропой на скалу",
+     "arrow": {
+      "spot": [
+       0.66,
+       0.47
+      ]
+     },
+     "cond": {
+      "flag": "cliff.open"
+     }
+    },
+    {
+     "to": "a.porch",
+     "label": "Назад, в городок",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.gorge",
+   "provenance": "book",
+   "enterThought": "Ущелье на рассвете. Внизу гремит ручей, туман поднимается к скалам. Дорога ведёт к высокому утёсу с плоской вершиной.",
+   "fx": "mist",
+   "writings": [
+    {
+     "id": "w6.rock",
+     "at": [
+      0.81,
+      0.8
+     ],
+     "w": 0.12,
+     "size": 7,
+     "rot": -3,
+     "style": "scratch",
+     "text": "Ножом по камню: всё на свете испробовал, и осталась одна скука",
+     "clue": "clue.c6_rock"
+    },
+    {
+     "id": "w6.verst",
+     "at": [
+      0.185,
+      0.47
+     ],
+     "w": 0.05,
+     "size": 6,
+     "rot": -4,
+     "style": "enamel",
+     "text": "До колонии 2 версты"
+    }
+   ]
+  },
+  {
+   "id": "e.cliff",
+   "location": "loc-e",
+   "kind": "frame",
+   "asset": "scene/img-0652",
+   "subtitle": "площадка над обрывом",
+   "exits": [
+    {
+     "to": "e.gorge",
+     "label": "Вниз, в ущелье",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.gorge",
+   "provenance": "book",
+   "enterThought": "Узкая площадка на вершине скалы. С одной стороны пропасть, внизу острые камни. Здесь уже всё случилось.",
+   "fx": "mist",
+   "writings": [
+    {
+     "id": "w6.paces",
+     "at": [
+      0.3,
+      0.67
+     ],
+     "w": 0.1,
+     "size": 7,
+     "rot": 3,
+     "style": "chalk",
+     "text": "Мелом на камне черта. Шесть шагов отмерено от края.",
+     "clue": "clue.c6_paces"
+    }
+   ]
+  },
+  {
+   "id": "f.fort",
+   "location": "loc-f",
+   "kind": "frame",
+   "asset": "scene/img-0661",
+   "subtitle": "комната в крепости",
+   "exits": [
+    {
+     "to": "f.rampart",
+     "label": "На вал",
+     "arrow": {
+      "edge": "right"
+     }
+    },
+    {
+     "to": "a.porch",
+     "label": "Назад, на воды",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.fort",
+   "provenance": "book",
+   "enterThought": "Низкая комната в маленькой крепости за рекой. Печь, ковёр с оружием, сундучок. Сюда отправляют тех, кто провинился.",
+   "fx": "flicker",
+   "writings": [
+    {
+     "id": "w6.tally",
+     "at": [
+      0.71,
+      0.33
+     ],
+     "w": 0.07,
+     "size": 6,
+     "rot": -3,
+     "style": "chalk",
+     "text": "Углём на стене палочки по дням. Четыре месяца, потом перестали считать.",
+     "clue": "clue.c6_fort_wall"
+    }
+   ]
+  },
+  {
+   "id": "f.rampart",
+   "location": "loc-f",
+   "kind": "frame",
+   "asset": "scene/img-0662",
+   "subtitle": "крепостной вал",
+   "exits": [
+    {
+     "to": "f.fort",
+     "label": "В комнату",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.wind",
+   "provenance": "book",
+   "enterThought": "Вал над рекой, частокол, старая пушка. Горы совсем близко. Внизу у реки одинокое дерево и камень.",
+   "fx": "dust",
+   "writings": [
+    {
+     "id": "w6.order",
+     "at": [
+      0.935,
+      0.6
+     ],
+     "w": 0.06,
+     "size": 5,
+     "rot": 0,
+     "style": "notice",
+     "text": "Приказ. Офицера, прибывшего с вод, за известное происшествие перевести в крепость за рекой.",
+     "clue": "clue.c6_order"
+    },
+    {
+     "id": "w6.grave",
+     "at": [
+      0.635,
+      0.66
+     ],
+     "w": 0.05,
+     "size": 5,
+     "rot": 0,
+     "style": "scratch",
+     "text": "На камне вырезан полумесяц, а рядом крест",
+     "clue": "clue.c6_grave"
+    }
+   ]
+  }
+ ]
+}

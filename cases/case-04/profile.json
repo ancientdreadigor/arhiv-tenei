@@ -1,0 +1,672 @@
+{
+ "schemaVersion": 2,
+ "accept": {
+  "slot.era": {
+   "stems": [
+    {
+     "n": 7,
+     "h": "3e4eb996edbe13a1"
+    },
+    {
+     "n": 4,
+     "h": "6935fc39bf49503c"
+    },
+    {
+     "n": 3,
+     "h": "c0fd14bc1fb0ad01"
+    },
+    {
+     "n": 6,
+     "h": "23e5686daa721ae1"
+    },
+    {
+     "n": 7,
+     "h": "54a7c07ce4dad329"
+    },
+    {
+     "n": 4,
+     "h": "a6f46aecaccc7aac"
+    },
+    {
+     "n": 7,
+     "h": "fd84be8ed9f0c7f3"
+    },
+    {
+     "n": 3,
+     "h": "6d2d81e081490ef1"
+    },
+    {
+     "n": 4,
+     "h": "025c7ceeb32c6102"
+    }
+   ],
+   "numbers": [
+    [
+     1925,
+     1940
+    ],
+    [
+     20,
+     20
+    ]
+   ]
+  },
+  "slot.place": {
+   "stems": [
+    {
+     "n": 5,
+     "h": "ff8c33b99b048bff"
+    },
+    {
+     "n": 5,
+     "h": "8307c5bb4675f5ea"
+    },
+    {
+     "n": 8,
+     "h": "cead6cfee2187728"
+    },
+    {
+     "n": 5,
+     "h": "b372529e2328555b"
+    },
+    {
+     "n": 6,
+     "h": "03ae021391ccc6e8"
+    }
+   ]
+  },
+  "slot.occupation": {
+   "stems": [
+    {
+     "n": 7,
+     "h": "20a42bd6fe844fa4"
+    },
+    {
+     "n": 7,
+     "h": "530a26ef178365e8"
+    },
+    {
+     "n": 9,
+     "h": "405378f884bb1e98"
+    },
+    {
+     "n": 8,
+     "h": "1140c34210218a76"
+    },
+    {
+     "n": 5,
+     "h": "55b45c641ce1818a"
+    },
+    {
+     "n": 5,
+     "h": "9e8079932ddf9f53"
+    },
+    {
+     "n": 7,
+     "h": "5fe65baf43862201"
+    }
+   ]
+  },
+  "slot.work": {
+   "stems": [
+    {
+     "n": 5,
+     "h": "bdbb8fab6a2f38c6"
+    },
+    {
+     "n": 5,
+     "h": "bafbe247df76a8d6"
+    },
+    {
+     "n": 10,
+     "h": "6abf9c20d80ecdc3"
+    },
+    {
+     "n": 5,
+     "h": "96091bc5463a204c"
+    },
+    {
+     "n": 9,
+     "h": "cf606dd27ef6b367"
+    },
+    {
+     "n": 8,
+     "h": "c156cab8f1a11933"
+    },
+    {
+     "n": 4,
+     "h": "5485d142a1f3af8e"
+    },
+    {
+     "n": 5,
+     "h": "9bafb780562ee9d2"
+    },
+    {
+     "n": 5,
+     "h": "ea7eecca82740165"
+    },
+    {
+     "n": 7,
+     "h": "e0b5f5cb17a2daa2"
+    }
+   ]
+  },
+  "slot.love": {
+   "stems": [
+    {
+     "n": 8,
+     "h": "7f876487e3c199f5"
+    },
+    {
+     "n": 5,
+     "h": "077a4d27ff2bc8fa"
+    },
+    {
+     "n": 7,
+     "h": "5c40677cac533a69"
+    },
+    {
+     "n": 4,
+     "h": "1fd46559bc728673"
+    },
+    {
+     "n": 4,
+     "h": "6b307c483854b004"
+    },
+    {
+     "n": 4,
+     "h": "7236ff59ceb2f416"
+    },
+    {
+     "n": 6,
+     "h": "7dc1b763c70171d2"
+    },
+    {
+     "n": 6,
+     "h": "38d172684edb52f3"
+    },
+    {
+     "n": 4,
+     "h": "2ac9a2c4d11d82dc"
+    },
+    {
+     "n": 5,
+     "h": "a2d54f86742959d9"
+    }
+   ]
+  },
+  "slot.obstacle": {
+   "stems": [
+    {
+     "n": 6,
+     "h": "a1a29592a3787a09"
+    },
+    {
+     "n": 7,
+     "h": "b63b97e335c7da04"
+    },
+    {
+     "n": 5,
+     "h": "124db30484e6f5e8"
+    },
+    {
+     "n": 5,
+     "h": "4e61918b0251a4ee"
+    },
+    {
+     "n": 5,
+     "h": "668b86b4ec252376"
+    },
+    {
+     "n": 6,
+     "h": "8ccd993c7664426e"
+    },
+    {
+     "n": 6,
+     "h": "9925f9d7b1e07c98"
+    },
+    {
+     "n": 5,
+     "h": "8e47b5c71710b30f"
+    },
+    {
+     "n": 5,
+     "h": "2477178774aff9ad"
+    },
+    {
+     "n": 7,
+     "h": "ae45abd8854835d7"
+    },
+    {
+     "n": 4,
+     "h": "db911a5064d94474"
+    }
+   ]
+  },
+  "slot.helper": {
+   "stems": [
+    {
+     "n": 6,
+     "h": "29a098d269ed1e3b"
+    },
+    {
+     "n": 6,
+     "h": "270a3e5e319ed4c1"
+    },
+    {
+     "n": 5,
+     "h": "2956673d9623f5df"
+    },
+    {
+     "n": 4,
+     "h": "15d2351204366a94"
+    },
+    {
+     "n": 4,
+     "h": "841e7db1f8b07717"
+    },
+    {
+     "n": 6,
+     "h": "1d9b211e7e56717b"
+    },
+    {
+     "n": 3,
+     "h": "653c2e42682902a4"
+    },
+    {
+     "n": 7,
+     "h": "9013dab2cfc0310e"
+    },
+    {
+     "n": 4,
+     "h": "b32a3b951f13cb88"
+    },
+    {
+     "n": 6,
+     "h": "8eeb805fe4424b4b"
+    },
+    {
+     "n": 6,
+     "h": "062055bdd4eb1349"
+    },
+    {
+     "n": 4,
+     "h": "3da799cfc053b02d"
+    },
+    {
+     "n": 3,
+     "h": "e80c35ece8178687"
+    }
+   ]
+  },
+  "slot.fate": {
+   "stems": [
+    {
+     "n": 6,
+     "h": "66806f0b74cde75c"
+    },
+    {
+     "n": 7,
+     "h": "ffe459a569770739"
+    },
+    {
+     "n": 6,
+     "h": "545a6acade322d1c"
+    },
+    {
+     "n": 8,
+     "h": "eda78b52f2d53b90"
+    },
+    {
+     "n": 5,
+     "h": "d5ec52c8242aacee"
+    },
+    {
+     "n": 4,
+     "h": "8e3a24547570d1b8"
+    },
+    {
+     "n": 4,
+     "h": "5de2d6b07c7a0f17"
+    },
+    {
+     "n": 5,
+     "h": "bbdaa8560d58afc9"
+    },
+    {
+     "n": 5,
+     "h": "cd679bb1f590210b"
+    },
+    {
+     "n": 4,
+     "h": "8c45c25685e57a03"
+    },
+    {
+     "n": 6,
+     "h": "7dead84da4b90ade"
+    }
+   ]
+  }
+ },
+ "slots": [
+  {
+   "id": "slot.era",
+   "label": "Время",
+   "placeholder": "например, десятилетие, век",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c4_lilac",
+     "clue.c4_bond",
+     "clue.c4_dachas",
+     "clue.c4_echo_jazz",
+     "clue.c4_poem",
+     "clue.c4_neighbour"
+    ]
+   },
+   "question": "Какое время? Десятилетие, век."
+  },
+  {
+   "id": "slot.place",
+   "label": "Город",
+   "placeholder": "например, город",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c4_dachas",
+     "clue.c4_house",
+     "clue.c4_flat50"
+    ]
+   },
+   "question": "В каком городе всё происходит?"
+  },
+  {
+   "id": "slot.occupation",
+   "label": "Занятие",
+   "placeholder": "например, профессия",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c4_echo_window",
+     "clue.c4_typewriter",
+     "clue.c4_manuscript",
+     "clue.c4_languages",
+     "clue.c4_cap",
+     "clue.c4_bond_back",
+     "obs.writer"
+    ]
+   },
+   "question": "Кем был и кем стал хозяин этого мира?"
+  },
+  {
+   "id": "slot.work",
+   "label": "Его труд",
+   "placeholder": "например, о чём его книга",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c4_echo_window",
+     "clue.c4_manuscript",
+     "clue.c4_burnt_page",
+     "clue.c4_rejected",
+     "clue.c4_poem",
+     "clue.c4_echo_bench",
+     "clue.c4_echo_balcony",
+     "clue.c4_pages",
+     "obs.writer",
+     "obs.novel"
+    ]
+   },
+   "question": "О чём он написал?"
+  },
+  {
+   "id": "slot.love",
+   "label": "Любовь",
+   "placeholder": "например, кто его любит",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c4_yellow",
+     "clue.c4_echo_steps",
+     "clue.c4_cap",
+     "clue.c4_cap_back",
+     "clue.c4_cream",
+     "clue.c4_brooch",
+     "clue.c4_echo_balcony",
+     "clue.c4_echo_roof",
+     "obs.beloved"
+    ]
+   },
+   "question": "Кто его любит?"
+  },
+  {
+   "id": "slot.obstacle",
+   "label": "Препятствие",
+   "placeholder": "например, кто мешает",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c4_burnt",
+     "clue.c4_notebook",
+     "clue.c4_rejected",
+     "clue.c4_returned",
+     "clue.c4_article",
+     "clue.c4_echo_stairs",
+     "clue.c4_caricature",
+     "obs.critics"
+    ]
+   },
+   "question": "Кто и что стоит у него на пути?"
+  },
+  {
+   "id": "slot.helper",
+   "label": "Силы",
+   "placeholder": "например, кто вмешивается",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c4_moon",
+     "clue.c4_poster",
+     "clue.c4_chalk_cat",
+     "clue.c4_echo_jazz",
+     "clue.c4_cane",
+     "clue.c4_echo_bench",
+     "clue.c4_oil",
+     "clue.c4_echo_tram",
+     "clue.c4_flat50",
+     "clue.c4_echo_mirror",
+     "clue.c4_beret",
+     "clue.c4_cat",
+     "clue.c4_primus",
+     "clue.c4_neighbour",
+     "clue.c4_chess",
+     "clue.c4_globe",
+     "clue.c4_cream",
+     "clue.c4_sword",
+     "obs.devil"
+    ]
+   },
+   "question": "Кто вмешивается в эту историю? Есть ли тут сверхъестественное?"
+  },
+  {
+   "id": "slot.fate",
+   "label": "Судьба",
+   "placeholder": "например, чем кончится",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c4_moon",
+     "clue.c4_burnt",
+     "clue.c4_icon",
+     "clue.c4_poet_note",
+     "clue.c4_room118",
+     "clue.c4_scratch",
+     "clue.c4_nurse",
+     "clue.c4_balcony",
+     "clue.c4_echo_balcony",
+     "clue.c4_echo_roof",
+     "clue.c4_sundial",
+     "obs.clinic"
+    ]
+   },
+   "question": "Что с ним стало и что его ждёт?"
+  }
+ ],
+ "board": {
+  "schemaVersion": 1,
+  "questions": [
+   {
+    "id": "when",
+    "step": 1,
+    "slot": "slot.era",
+    "prompt": "Когда это?",
+    "lead": "Какие бумаги выдают эпоху: займы, союзы, членские билеты?",
+    "options": [
+     "clue.c4_yellow",
+     "clue.c4_bond",
+     "clue.c4_chalk_cat"
+    ],
+    "hash": "30bd6f73093b3611a538be60686d29f5b3321131a5ff774ac3ee3ed6ed832346",
+    "seal": "eq+KFk0Z5QApnpI1xK/b9BzcqLKJ8e+LMOm4TH60v/nMWbohkESaiwq6Nu9xQ47nCmG+QUwxcUwhqFuoAQ0fabBQDN5eY3HRKgqIaFvSorTHMNJwxtRZO7iXkII8DxO5782kVoBp9reB6VBYkyZrV8WA59vZWF1FS5DGq77I",
+    "miss": {
+     "clue.c4_yellow": "Жёлтые цветы говорят о чувстве, а не о годе. Букет не ставит дату на облигации.",
+     "clue.c4_chalk_cat": "Меловой кот на обоях шутка или тень, не календарь. По нему не узнать, когда это происходит."
+    },
+    "seek": "Ищите бумагу с годом и займом, а не цветы и не меловой рисунок на обоях."
+   },
+   {
+    "id": "where",
+    "step": 2,
+    "slot": "slot.place",
+    "prompt": "В каком городе всё происходит?",
+    "lead": "Где стоит дом литераторов с бюстом классика?",
+    "options": [
+     "clue.c4_house",
+     "clue.c4_primus",
+     "clue.c4_burnt"
+    ],
+    "hash": "5551509504202111b0430b118db4145722f037670acfaeac2db5554fe8aae310",
+    "seal": "E9CzitQYj7LH3i7Brxt2RJgwINHPHJNKiDgbohibVvwHi87QtjJRKpmaP31rzfwcuyuTLz9RV+FztEf7uAZ4i9sh27Cz65yUlLiEWzVKpVA8NEZRR7nF5zcceAMWNu3V7jjpK4xWvfViGzMZr3Eq",
+    "miss": {
+     "clue.c4_burnt": "Обгоревший лист говорит о романе и огне, а не о городе. Зола на краях не держит названия улицы.",
+     "clue.c4_primus": "Примус стоит на любой кухне большого города и маленького. Сам по себе он не назовёт этот город."
+    },
+    "seek": "Прочитайте табличку на доме и вид переулка, а не обгоревший лист и не примус на кухне."
+   },
+   {
+    "id": "who",
+    "step": 3,
+    "slot": "slot.occupation",
+    "prompt": "Кем он был?",
+    "lead": "На скольких языках его книги?",
+    "options": [
+     "clue.c4_moon",
+     "clue.c4_oil",
+     "clue.c4_languages"
+    ],
+    "hash": "3031873c00869e7bb748a22b17dba964659ee01ce277bbb6971e37a4df53d4a2",
+    "seal": "IA2Jtem23qtC72m36y6oMsM8LhXUfoeBXkBveDDQTsKQq5jcRSKI/1hhekalZPG6MeJaCqHhrnpkbs3EBB5aS77GGwlMv2wN9dLrlDxFWGS1OyBWP//uoeJ5wYxLgvawi+ud57NQEWVC5U5hZP0o2GQ4",
+    "miss": {
+     "clue.c4_moon": "Луна над переулком не профессия. Ночь не докажет, что хозяин комнаты человек пера.",
+     "clue.c4_oil": "Масло и холст говорят о чужой работе, не о его языках и машинке. Это не его стол."
+    },
+    "seek": "Осмотрите стол в подвале: языки, машинка, стопка листов. Луна и чужие краски ремесла не назовут."
+   },
+   {
+    "id": "work",
+    "step": 4,
+    "slot": "slot.work",
+    "prompt": "О чём он написал?",
+    "lead": "Что за рукопись лежит у него на столе?",
+    "options": [
+     "clue.c4_lilac",
+     "clue.c4_manuscript",
+     "clue.c4_beret"
+    ],
+    "hash": "5af074cad6297929640124219dd5763e5162f7f48f075ffd88715f88fecb428d",
+    "seal": "6eh4i+8BUyGiXPEFQXqFD0SCxu0I8q+PV9U6DR9T7JhbWn8KPwTn6EdlKezfrj/snTrIIdFLLQ5OOeQ6RTzVciP8mkqnw5O23Ca02z7NKPoGGPOrpQ==",
+    "miss": {
+     "clue.c4_lilac": "Сирень пахнет весной и садом, а не главами романа. Цветы не заменяют рукопись.",
+     "clue.c4_beret": "Берет может быть у кого угодно в этом дворе. Головной убор не расскажет, о чём написана книга."
+    },
+    "seek": "Поройтесь в листах у печки и прочитайте, о чём написано, а не сирень во дворе и не берет."
+   },
+   {
+    "id": "love",
+    "step": 5,
+    "slot": "slot.love",
+    "prompt": "Кто его любит?",
+    "lead": "Кто приносит цветы в подвал?",
+    "options": [
+     "clue.c4_yellow",
+     "clue.c4_typewriter",
+     "clue.c4_globe"
+    ],
+    "hash": "748c360182f5291b4ec3ca98c5fbb4225f46f671a264c093798ddfe22373810b",
+    "seal": "u2sQtN77ZcZaOLjjboUhHH87rawJ4O+iUTklT8fDmO5sROw9lnAbCfBzjHQEozF3ZIIDas1Yi4Afh8DofHuSrfq/XRdRHpViQ48a7cftVM+wktYThcIiB7kp+BLA6yZdMliRHtm4uYQ=",
+    "miss": {
+     "clue.c4_typewriter": "Машинка принадлежит работе, не чувству. Клавиши не вышивают жёлтым и не пахнут цветами.",
+     "clue.c4_globe": "Глобус рисует земли и языки, а не того, кто его любит. По нему не узнать, чьи это цветы."
+    },
+    "seek": "Ищите жёлтые цветы и то, что вышито жёлтым, а не машинку и не глобус."
+   },
+   {
+    "id": "wall",
+    "step": 6,
+    "slot": "slot.obstacle",
+    "prompt": "Кто и что стоит у него на пути?",
+    "lead": "Что пишут о нём в газетах?",
+    "options": [
+     "clue.c4_chess",
+     "clue.c4_article",
+     "clue.c4_sundial"
+    ],
+    "hash": "52889eda5bf621df68fb242b4cb0de0f316e558aa7f9f90ef0e903df043fbd8b",
+    "seal": "FMdvvXKBnxT95qwdfDKvzkdz7VQYgiNixs0yYD7XouzAp+178mxUA4myORQFkXVJIM9G9L1fCRy0j9aZExuuatb7go748fYkoFtEd+kTeK9cP6JIYR7MQIxygyAzmNP7gOv9I1lulfaFCNSkpvBQzOaq",
+    "miss": {
+     "clue.c4_sundial": "Солнечные часы считают тень, а не травлю в печати. Они не стоят у него на пути.",
+     "clue.c4_chess": "Шахматы говорят об игре ума, не о статье, которая ему вредит. Доска не рецензирует."
+    },
+    "seek": "На доске в писательском доме и в портфеле ищите печатную брань, а не часы во дворе и не шахматы."
+   },
+   {
+    "id": "aid",
+    "step": 7,
+    "slot": "slot.helper",
+    "prompt": "Кто вмешивается в эту историю?",
+    "lead": "Кто даёт в городе сеанс магии?",
+    "options": [
+     "clue.c4_languages",
+     "clue.c4_poster",
+     "clue.c4_notebook"
+    ],
+    "hash": "5b8ba9bbb191434d4685d829eb3dd108bff5e6e22ecafe387e059bba78c7132f",
+    "seal": "1+kU4lSrPb1SnWNSV3rYu/dNh+AA0fU40+ZyFCLM0Cnlyy9h8hJ8/NR0fiqJW7MvDZ3P4NK4zq7bZUI3IB8D0vBCsvbZweRnN9ZXEzb/3eTV5DZo0K8MZw1J2QMJ/FYZhmp5daed+2EtMdZi0povXPqJ2zLJIf4SDV/dMHNxhx7dJMIhjnOg",
+    "miss": {
+     "clue.c4_notebook": "Тетрадь принадлежит ему самому, не вмешательству со стороны. Это его записи, не афиша чужого артиста.",
+     "clue.c4_languages": "Книги на чужих языках рисуют учёность, а не того, кто вмешивается в эту историю."
+    },
+    "seek": "Осмотрите афишу чужого артиста, тень на обоях и трость у пруда, а не его собственные тетради и словари."
+   },
+   {
+    "id": "fate",
+    "step": 8,
+    "slot": "slot.fate",
+    "prompt": "Что с ним стало?",
+    "lead": "Где он теперь? Посмотрите на номер двери.",
+    "options": [
+     "clue.c4_house",
+     "clue.c4_caricature",
+     "clue.c4_room118"
+    ],
+    "hash": "6b5544b29da8baea86d97c250f5e4b8a08ecd4249a33367736e88fc266b6a2a0",
+    "seal": "vbEbc6+8TsN9o5fWKaBu40dcQo32tNrkz1Ci5o25RUr3KP+h5z1aWQaSVBGkUsz8R6Qbxwj5iM3Ppnf/IvJ3bzoY04pUuQv6AyKATivAmdiqqX46lWMNzK0jy7Y=",
+    "miss": {
+     "clue.c4_house": "Дом в переулке называет город, а не чем кончилось. Адрес не заменяет палату и номер.",
+     "clue.c4_caricature": "Шарж обиден и памятен, но не говорит, куда его увезли и чем это кончилось."
+    },
+    "seek": "Ищите номер палаты, ключи и решётку, а не табличку дома и не шарж."
+   }
+  ]
+ }
+}

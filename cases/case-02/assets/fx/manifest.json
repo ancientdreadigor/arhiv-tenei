@@ -1,0 +1,42 @@
+{
+ "cl-chest-lock": {
+  "file": "cl-chest-lock.webp",
+  "w": 960,
+  "h": 720
+ },
+ "cl-chest-open": {
+  "file": "cl-chest-open.webp",
+  "w": 960,
+  "h": 720
+ },
+ "cl-damper-closed": {
+  "file": "cl-damper-closed.webp",
+  "w": 960,
+  "h": 720
+ },
+ "cl-damper-open": {
+  "file": "cl-damper-open.webp",
+  "w": 960,
+  "h": 720
+ },
+ "cl-kozhukh-pocket": {
+  "file": "cl-kozhukh-pocket.webp",
+  "w": 960,
+  "h": 720
+ },
+ "spr-casket-digits": {
+  "file": "spr-casket-digits.webp",
+  "w": 560,
+  "h": 433
+ },
+ "spr-scrap": {
+  "file": "spr-scrap.webp",
+  "w": 560,
+  "h": 468
+ },
+ "spr-trunk-letters": {
+  "file": "spr-trunk-letters.webp",
+  "w": 560,
+  "h": 475
+ }
+}

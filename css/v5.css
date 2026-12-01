@@ -1,0 +1,118 @@
+/* v0.5: live HUD with verbs and the journal, no buttons on the close-up, turn by dragging, clearer arrows, larger type */
+
+/* ---------- 14: larger, more legible type everywhere (level fonts stay) ---------- */
+:root { font-size: 19px; }
+@media (max-width: 640px) { :root { font-size: 19px; } }
+:root:has(body.large) { font-size: 21.5px; }
+@media (max-width: 640px) { :root:has(body.large) { font-size: 22px; } }
+body { text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+.small { font-size: .92rem; }
+#sheet p, .ins-text { line-height: 1.62; }
+#sheet-card { color: #241b13; }
+#sheet h2 { font-size: 1.42rem; }
+.sub { font-size: 1.1rem; line-height: 1.45; padding: 8px 14px; background: rgba(10,8,6,.82); }
+.sub .who { font-size: .92rem; }
+.hud-btn { font-size: 1rem; min-height: 42px; }
+#where { font-size: 1rem; }
+.bi .tlbl, .pk-item .tlbl { font-size: .88rem; line-height: 1.15; }
+.cpin .cap { font-size: .95rem; line-height: 1.12; }
+.doc.hand, .doc.pencil { font-size: 1.42rem; }
+.ex-obj .back-text, .ex-obj.paper.letter .paper-text { font-size: 1.3rem; }
+.arrow .lbl { font-size: .95rem; }
+@media (max-width: 640px) {
+  .hud-btn { font-size: .95rem; padding: 6px 7px; min-height: 40px; }
+  #where { font-size: .95rem; }
+  .sub { font-size: 1.05rem; }
+}
+
+/* ---------- 6: HUD always live, also over an open close-up; verbs; journal button ---------- */
+#hud { z-index: 25; }
+#hud-btns { flex-wrap: wrap; justify-content: flex-end; row-gap: 6px; }
+/* the verbs live in their own bar, bottom right, always above the close-up */
+#verbs { position: absolute; right: calc(12px + env(safe-area-inset-right, 0px)); bottom: calc(12px + var(--safe-b)); z-index: 25; display: flex; gap: 6px; pointer-events: auto; }
+#verbs .hud-btn { background: rgba(14,12,10,.78); }
+#subs { bottom: calc(76px + var(--safe-b)); }
+.hud-btn.verb { border-style: dashed; }
+.hud-btn.verb.on { background: var(--acc, #b48d4f); color: #fff8ea; border-style: solid; box-shadow: 0 0 0 2px var(--acc-glow, rgba(214,176,98,.7)), 0 0 16px var(--acc-glow, rgba(214,176,98,.7)); }
+body:has(#game:not(.hidden)) #sheet { padding-top: calc(var(--hud-h, 56px) + 16px); padding-bottom: calc(66px + var(--safe-b)); }
+#pocket.bag { z-index: 24; }
+body[data-verb="look"] #viewport, body[data-verb="look"] .closeup { cursor: zoom-in; }
+body[data-verb="act"] #viewport, body[data-verb="act"] .closeup { cursor: pointer; }
+@media (max-width: 640px) {
+  #hud { flex-wrap: wrap; padding-bottom: 10px; row-gap: 4px; }
+  #where { flex: 1 1 100%; padding-top: 2px; padding-right: 52px; }
+  #hud-btns { flex: 1 1 100%; justify-content: space-between; gap: 4px; flex-wrap: nowrap; }
+  #hud-btns .hud-btn { flex: 0 1 auto; white-space: nowrap; }
+  #btn-menu { position: absolute; right: 10px; top: calc(3px + var(--safe-t)); min-height: 30px; height: 30px; padding: 0 10px; line-height: 1; }
+  #verbs { right: calc(8px + env(safe-area-inset-right, 0px)); }
+  #verbs .hud-btn { padding: 6px 12px; }
+}
+@media (max-width: 380px) { #hud-btns { flex-wrap: wrap; justify-content: flex-start; } }
+
+/* ---------- 6 / 9: the close-up picture is the control; things inside without label plates ---------- */
+.inspect .actions.generic { display: none; }
+.closeup { cursor: pointer; touch-action: manipulation; }
+.closeup.lupa { cursor: zoom-out; }
+.prop .tokens { gap: 14px; }
+.token { border: 0; background: none; padding: 0; box-shadow: none; }
+.token .tlbl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.token .tpic { width: 76px; height: 76px; background-color: transparent; filter: drop-shadow(0 6px 6px rgba(0,0,0,.6)); }
+.token:not(.cut) .tpic { border: 2px solid rgba(240,230,210,.55); box-shadow: 0 4px 10px rgba(0,0,0,.55); }
+.token:hover .tpic, .token:focus-visible .tpic { transform: translateY(-3px) scale(1.04); }
+
+/* turnable things: drag turns them (no buttons); in a close-up the thing sits over its blurred place */
+.closeup.turnable { position: relative; }
+.closeup.turnable .ex-holder { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.ex-holder.compact .ex-stage { height: 100%; min-height: 0; width: 100%; cursor: grab; }
+.ex-holder.compact .ex-stage:active { cursor: grabbing; }
+.closeup.turnable .ex-status { position: absolute; left: 8px; right: 8px; bottom: 6px; margin: 0; background: rgba(240,232,214,.9); }
+.closeup.turnable .ex-status.quiet { display: none; }
+.examine .ex-holder { display: block; }
+.bag-info .ex-holder.compact { width: 132px; height: 112px; flex: none; }
+.bag-info .ex-holder.compact .ex-status { display: none; }
+.bag-info { display: flex; align-items: center; gap: 10px; }
+
+/* ---------- 9: an overheard voice is taken by tapping the line itself (no button) ---------- */
+#subs .sub.takeable { pointer-events: auto; cursor: pointer; }
+#subs .sub.takeable.saved { opacity: .8; }
+#subs .sub-save { display: none; }
+
+/* ---------- 12: journal ---------- */
+.journal h2 { margin-bottom: 6px; }
+.j-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; position: sticky; top: -20px; padding: 6px 0; background: inherit; z-index: 2; }
+.j-tab { font: inherit; font-size: .95rem; padding: 6px 12px; min-height: 40px; border: 1px solid var(--line); background: rgba(255,255,255,.25); color: var(--ink); cursor: pointer; }
+.j-tab.on { background: var(--acc, #7a5c3a); color: #fff8ea; border-color: transparent; }
+.j-list { list-style: none; margin: 0; padding: 0; }
+.j-row { display: grid; grid-template-columns: 3.4em 6.2em 1fr; gap: 4px 10px; padding: 8px 2px; border-bottom: 1px solid var(--line); line-height: 1.45; }
+.j-time { color: #6d6253; font-variant-numeric: tabular-nums; }
+.j-time.same { visibility: hidden; }
+.j-kind { color: #6d6253; font-size: .9rem; }
+.j-text { overflow-wrap: anywhere; }
+.j-who { font-style: italic; }
+.j-voice .j-text { font-style: italic; }
+.j-find .j-kind { color: var(--acc, #7a5c3a); }
+.j-empty { padding: 12px 0; color: #6d6253; }
+body[data-theme="winter"] .journal h2 { font-family: var(--head); }
+body[data-theme="winter"] .j-row { border-bottom: 1px dashed rgba(179,53,43,.35); }
+body[data-theme="petersburg"] .j-row { border-bottom: 1px solid rgba(60,70,75,.22); }
+@media (max-width: 480px) {
+  .j-row { grid-template-columns: 3.2em 1fr; }
+  .j-kind { grid-column: 2; grid-row: 1; }
+  .j-text { grid-column: 1 / -1; }
+}
+
+/* ---------- 13: arrows are easy to see on light and dark scenes, away from the very edge ---------- */
+.arrow .chev { width: 58px; height: 58px; background: rgba(12,10,8,.62); border: 2px solid rgba(255,244,220,.95);
+  box-shadow: 0 0 0 3px rgba(0,0,0,.55), 0 0 18px 4px var(--acc-glow, rgba(214,176,98,.7)); }
+.arrow .chev::after { width: 15px; height: 15px; border-left-width: 3px; border-top-width: 3px; border-color: #fff4dc; }
+.arrow.spot, .arrow.edge { width: 58px; height: 58px; }
+.arrow .chev, .arrow.spot .chev { animation: arrowPulse 2.6s ease-in-out infinite; }
+.arrow.locked .chev { animation: none; opacity: .7; box-shadow: 0 0 0 3px rgba(0,0,0,.5); }
+.arrow:hover .chev, .arrow:focus-visible .chev { background: rgba(40,30,20,.82); box-shadow: 0 0 0 3px rgba(0,0,0,.55), 0 0 26px 8px var(--acc-glow, rgba(214,176,98,.8)); }
+.arrow .lbl { background: rgba(10,8,6,.86); border: 1px solid rgba(255,244,220,.35); padding: 3px 9px; color: #fff4dc; }
+.arrow.edge.left { left: calc(max(22px, 5vw) + env(safe-area-inset-left, 0px)); }
+.arrow.edge.right { right: calc(max(22px, 5vw) + env(safe-area-inset-right, 0px)); }
+.arrow.edge.back { left: calc(max(22px, 5vw) + env(safe-area-inset-left, 0px)); bottom: calc(26px + var(--safe-b)); }
+@keyframes arrowPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); box-shadow: 0 0 0 3px rgba(0,0,0,.55), 0 0 26px 9px var(--acc-glow, rgba(214,176,98,.8)); } }
+body.calm .arrow .chev, body.calm .arrow.spot .chev { animation: none; }
+@media (prefers-reduced-motion: reduce) { .arrow .chev, .arrow.spot .chev { animation: none; } }

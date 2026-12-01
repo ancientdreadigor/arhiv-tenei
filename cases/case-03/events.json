@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 2,
+ "events": [
+  {
+   "id": "ev.station",
+   "when": {
+    "any": [
+     {
+      "obs": "obs.railway"
+     },
+     {
+      "clue": "clue.c3_echo_terrace"
+     }
+    ]
+   },
+   "do": [
+    {
+     "flag": "station.open"
+    },
+    {
+     "notice": "Из имения видна дорога к маленькой станции. Туда теперь можно дойти."
+    }
+   ]
+  },
+  {
+   "id": "ev.dusk",
+   "when": {
+    "time": {
+     "minGte": 1320
+    }
+   },
+   "do": [
+    {
+     "flag": "late"
+    },
+    {
+     "notice": "Стемнело. Где-то далеко прогудел поезд."
+    }
+   ]
+  }
+ ],
+ "lighting": [
+  {
+   "fromMin": 0,
+   "mode": "dusk"
+  },
+  {
+   "fromMin": 1200,
+   "mode": "night"
+  }
+ ]
+}

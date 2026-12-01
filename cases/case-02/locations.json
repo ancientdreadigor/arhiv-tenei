@@ -1,0 +1,578 @@
+{
+ "schemaVersion": 2,
+ "locations": [
+  {
+   "id": "loc-a",
+   "title": "Хата"
+  },
+  {
+   "id": "loc-b",
+   "title": "Кузня"
+  },
+  {
+   "id": "loc-c",
+   "title": "Улица"
+  },
+  {
+   "id": "loc-d",
+   "title": "Хата на краю"
+  },
+  {
+   "id": "loc-e",
+   "title": "Дальняя дорога"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "a.center",
+   "location": "loc-a",
+   "kind": "frame",
+   "asset": "scene/img-0011",
+   "subtitle": "",
+   "exits": [
+    {
+     "to": "a.oven",
+     "label": "К печи",
+     "arrow": {
+      "spot": [
+       0.2,
+       0.62
+      ]
+     }
+    },
+    {
+     "to": "a.chest",
+     "label": "К сундуку",
+     "arrow": {
+      "spot": [
+       0.58,
+       0.5
+      ]
+     }
+    },
+    {
+     "to": "a.sacks",
+     "label": "В сени",
+     "arrow": {
+      "spot": [
+       0.95,
+       0.55
+      ]
+     }
+    }
+   ],
+   "ambience": "amb.hut",
+   "provenance": "book",
+   "sourceRef": "book",
+   "enterThought": "Тёплая хата, а хозяина нет. Печь натоплена, за окном мороз. Чей это мир?",
+   "fx": "embers",
+   "writings": [
+    {
+     "id": "w2.chalk",
+     "at": [
+      0.11,
+      0.74
+     ],
+     "w": 0.08,
+     "size": 7,
+     "rot": -4,
+     "style": "chalk",
+     "text": "Мелом на печи кресты, чтобы нечистая не лезла в трубу."
+    }
+   ]
+  },
+  {
+   "id": "a.oven",
+   "location": "loc-a",
+   "kind": "frame",
+   "asset": "scene/img-0012",
+   "subtitle": "у печи",
+   "exits": [
+    {
+     "to": "a.center",
+     "label": "Отойти",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "a.chest",
+     "label": "К сундуку",
+     "arrow": {
+      "edge": "right"
+     }
+    }
+   ],
+   "ambience": "amb.hut",
+   "provenance": "book",
+   "sourceRef": "book",
+   "fx": "embers"
+  },
+  {
+   "id": "a.chest",
+   "location": "loc-a",
+   "kind": "frame",
+   "asset": "scene/img-0013",
+   "subtitle": "у сундука",
+   "exits": [
+    {
+     "to": "a.center",
+     "label": "Отойти",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "a.oven",
+     "label": "К печи",
+     "arrow": {
+      "edge": "left"
+     }
+    }
+   ],
+   "ambience": "amb.hut",
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "a.sacks",
+   "location": "loc-a",
+   "kind": "frame",
+   "asset": "scene/img-0014",
+   "subtitle": "сени",
+   "exits": [
+    {
+     "to": "a.center",
+     "label": "В хату",
+     "arrow": {
+      "spot": [
+       0.89,
+       0.45
+      ]
+     }
+    },
+    {
+     "to": "c.street",
+     "label": "На улицу",
+     "arrow": {
+      "spot": [
+       0.56,
+       0.42
+      ]
+     }
+    },
+    {
+     "to": "b.out",
+     "label": "К кузне",
+     "arrow": {
+      "edge": "left"
+     }
+    }
+   ],
+   "ambience": "amb.hut",
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "b.out",
+   "location": "loc-b",
+   "kind": "frame",
+   "asset": "scene/img-0021",
+   "subtitle": "у кузни",
+   "exits": [
+    {
+     "to": "b.forge",
+     "label": "В кузню",
+     "arrow": {
+      "spot": [
+       0.55,
+       0.62
+      ]
+     }
+    },
+    {
+     "to": "a.sacks",
+     "label": "К хате",
+     "arrow": {
+      "edge": "left"
+     }
+    },
+    {
+     "to": "c.street",
+     "label": "На улицу",
+     "arrow": {
+      "edge": "right"
+     }
+    }
+   ],
+   "ambience": "amb.snow",
+   "provenance": "book",
+   "sourceRef": "book",
+   "enterThought": "Кузня в стороне от хат. Дверь приоткрыта, внутри ещё тлеет горн.",
+   "fx": "snow"
+  },
+  {
+   "id": "b.forge",
+   "location": "loc-b",
+   "kind": "frame",
+   "asset": "scene/img-0022",
+   "subtitle": "у горна",
+   "exits": [
+    {
+     "to": "b.out",
+     "label": "На двор",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "b.wall",
+     "label": "В дальний угол",
+     "arrow": {
+      "spot": [
+       0.9,
+       0.6
+      ]
+     }
+    }
+   ],
+   "ambience": "amb.forge",
+   "provenance": "book",
+   "sourceRef": "book",
+   "fx": "embers",
+   "writings": [
+    {
+     "id": "w2.debt",
+     "at": [
+      0.53,
+      0.44
+     ],
+     "w": 0.1,
+     "size": 7,
+     "rot": -2,
+     "style": "scratch",
+     "text": "Выжжено на доске: за подковы и обручи долг до праздника."
+    }
+   ]
+  },
+  {
+   "id": "b.wall",
+   "location": "loc-b",
+   "kind": "frame",
+   "asset": "scene/img-0023",
+   "subtitle": "дальний угол",
+   "exits": [
+    {
+     "to": "b.forge",
+     "label": "К горну",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.forge",
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "c.street",
+   "location": "loc-c",
+   "kind": "frame",
+   "asset": "scene/img-0031",
+   "subtitle": "",
+   "exits": [
+    {
+     "to": "c.window",
+     "label": "К светлому окну",
+     "arrow": {
+      "spot": [
+       0.86,
+       0.66
+      ]
+     }
+    },
+    {
+     "to": "c.church",
+     "label": "К церкви",
+     "arrow": {
+      "spot": [
+       0.62,
+       0.52
+      ]
+     },
+     "cond": {
+      "phase": [
+       "evening",
+       "night"
+      ],
+      "_dc": true
+     },
+     "lockedText": "Двери церкви закрыты. Их открывают к вечерней службе.",
+     "_dcText": true
+    },
+    {
+     "to": "c.pond",
+     "label": "К пруду",
+     "arrow": {
+      "spot": [
+       0.1,
+       0.8
+      ]
+     }
+    },
+    {
+     "to": "a.sacks",
+     "label": "Назад, к хате",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "b.out",
+     "label": "К кузне",
+     "arrow": {
+      "edge": "left"
+     }
+    },
+    {
+     "to": "d.door",
+     "label": "На край села",
+     "arrow": {
+      "spot": [
+       0.5,
+       0.72
+      ]
+     }
+    }
+   ],
+   "ambience": "amb.street",
+   "provenance": "book",
+   "sourceRef": "book",
+   "enterThought": "Ясная морозная ночь. Под ногами скрипит снег, в окнах огни.",
+   "fx": "snow"
+  },
+  {
+   "id": "c.window",
+   "location": "loc-c",
+   "kind": "frame",
+   "asset": "scene/img-0032",
+   "subtitle": "под окном",
+   "exits": [
+    {
+     "to": "c.street",
+     "label": "На улицу",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.street",
+   "provenance": "book",
+   "sourceRef": "book",
+   "fx": "snow"
+  },
+  {
+   "id": "c.church",
+   "location": "loc-c",
+   "kind": "frame",
+   "asset": "scene/img-0033",
+   "subtitle": "притвор",
+   "exits": [
+    {
+     "to": "c.street",
+     "label": "На улицу",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.church",
+   "provenance": "book",
+   "sourceRef": "book",
+   "writings": [
+    {
+     "id": "w2.candles",
+     "at": [
+      0.62,
+      0.56
+     ],
+     "w": 0.06,
+     "size": 6,
+     "rot": 0,
+     "style": "notice",
+     "text": "Свечи на храм. Кружка у входа."
+    }
+   ]
+  },
+  {
+   "id": "c.pond",
+   "location": "loc-c",
+   "kind": "frame",
+   "asset": "scene/img-0034",
+   "subtitle": "у пруда",
+   "exits": [
+    {
+     "to": "c.street",
+     "label": "На улицу",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.snow",
+   "provenance": "fiction_consistent",
+   "fx": "snow"
+  },
+  {
+   "id": "d.door",
+   "location": "loc-d",
+   "kind": "frame",
+   "asset": "scene/img-0041",
+   "subtitle": "у двери",
+   "exits": [
+    {
+     "to": "d.table",
+     "label": "Войти",
+     "arrow": {
+      "spot": [
+       0.68,
+       0.6
+      ]
+     }
+    },
+    {
+     "to": "c.street",
+     "label": "Назад, на улицу",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "e.road",
+     "label": "Дальней дорогой",
+     "arrow": {
+      "spot": [
+       0.2,
+       0.55
+      ]
+     },
+     "cond": {
+      "flag": "road.open"
+     },
+     "transition": {
+      "type": "steps",
+      "count": 1800,
+      "sec": 8
+     }
+    }
+   ],
+   "ambience": "amb.snow",
+   "provenance": "book",
+   "sourceRef": "book",
+   "fx": "snow"
+  },
+  {
+   "id": "d.table",
+   "location": "loc-d",
+   "kind": "frame",
+   "asset": "scene/img-0042",
+   "subtitle": "в хате",
+   "exits": [
+    {
+     "to": "d.door",
+     "label": "Выйти",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.hut",
+   "provenance": "book",
+   "sourceRef": "book",
+   "writings": [
+    {
+     "id": "w2.count",
+     "at": [
+      0.79,
+      0.6
+     ],
+     "w": 0.09,
+     "size": 7,
+     "rot": 3,
+     "style": "chalk",
+     "text": "Мелом на печи счёт: мука, сало, соль, мак."
+    }
+   ]
+  },
+  {
+   "id": "e.road",
+   "location": "loc-e",
+   "kind": "frame",
+   "asset": "scene/img-0051",
+   "subtitle": "столбовая дорога",
+   "exits": [
+    {
+     "to": "e.palace",
+     "label": "К огням столицы",
+     "arrow": {
+      "spot": [
+       0.72,
+       0.62
+      ]
+     }
+    },
+    {
+     "to": "d.door",
+     "label": "Назад, в село",
+     "arrow": {
+      "edge": "back"
+     },
+     "transition": {
+      "type": "steps",
+      "count": 1800,
+      "sec": 4
+     }
+    }
+   ],
+   "ambience": "amb.wind",
+   "provenance": "book",
+   "sourceRef": "book",
+   "enterThought": "Дорога уходит на север. Следы обрываются, будто дальше кто-то полетел.",
+   "fx": "snow"
+  },
+  {
+   "id": "e.palace",
+   "location": "loc-e",
+   "kind": "frame",
+   "asset": "scene/img-0052",
+   "subtitle": "дворцовая зала",
+   "exits": [
+    {
+     "to": "e.road",
+     "label": "Назад, на дорогу",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.palace",
+   "provenance": "book",
+   "sourceRef": "book",
+   "fx": "dust",
+   "writings": [
+    {
+     "id": "w2.door",
+     "at": [
+      0.57,
+      0.5
+     ],
+     "w": 0.07,
+     "size": 6,
+     "rot": 0,
+     "style": "brass",
+     "text": "Посторонним в покои вход воспрещён"
+    }
+   ]
+  }
+ ]
+}

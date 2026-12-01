@@ -1,0 +1,81 @@
+{
+ "schemaVersion": 2,
+ "events": [
+  {
+   "id": "ev.unlock_e",
+   "when": {
+    "any": [
+     {
+      "clue": "clue.route"
+     },
+     {
+      "all": [
+       {
+        "obs": "obs.pawning"
+       },
+       {
+        "clue": "clue.echo_partition"
+       }
+      ]
+     },
+     {
+      "all": [
+       {
+        "clue": "clue.pawn_note"
+       },
+       {
+        "clue": "clue.echo_partition"
+       }
+      ]
+     }
+    ]
+   },
+   "do": [
+    {
+     "flag": "loc.e.open"
+    },
+    {
+     "notice": "Теперь понятно, куда он ходит. От ворот можно пройти к «Другому дому»."
+    }
+   ]
+  },
+  {
+   "id": "ev.tavern_open",
+   "when": {
+    "all": [
+     {
+      "time": {
+       "hourGte": 18
+      }
+     },
+     {
+      "location": "loc-d"
+     }
+    ]
+   },
+   "do": [
+    {
+     "notice": "На перекрёстке стало шумнее: открылась распивочная."
+    }
+   ]
+  }
+ ],
+ "lighting": [
+  {
+   "fromMin": 0,
+   "mode": "day"
+  },
+  {
+   "fromMin": 1080,
+   "mode": "evening"
+  },
+  {
+   "fromMin": 1200,
+   "mode": "dusk"
+  },
+  {
+   "fromMin": 1260,
+   "mode": "whitenight"
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+/* v1.2: navigation that always answers (arrows live on the screen, above the subtitles), the picture that is never dark,
+   and crafted motion for places, arrows, pickups, locks, the board and the level curtain.
+   Everything moves with transform and opacity only; reduced motion and the calm setting turn it off; nothing blocks a tap. */
+
+/* ================= navigation layer ================= */
+#nav { position: absolute; inset: 0; pointer-events: none; z-index: 19; }
+#nav #arrow-layer, #nav #edge-arrows { position: absolute; inset: 0; pointer-events: none; }
+#subs { z-index: 18; }
+#nav .arrow { pointer-events: auto; touch-action: none; }
+#nav .arrow.spot { position: absolute; transform: translate(-50%, -50%); }
+#arrow-layer.glide .arrow.spot { transition: left .62s cubic-bezier(.22,.8,.24,1), top .62s cubic-bezier(.22,.8,.24,1); }
+body.phone .arrow.spot, body.phone .arrow.edge { width: 48px; height: 48px; }
+body.phone .arrow .chev { width: 34px; height: 34px; margin: -17px 0 0 -17px; }
+body.phone .arrow .chev::after { width: 11px; height: 11px; }
+/* a new place's arrows appear one after another */
+#nav .arrow { animation: arrIn .42s cubic-bezier(.2,.9,.3,1) both; animation-delay: calc(var(--i, 0) * 55ms + 80ms); }
+@keyframes arrIn { from { opacity: 0; } to { opacity: 1; } }
+#nav .arrow .chev { transition: background .2s, transform .18s cubic-bezier(.3,1.6,.5,1), box-shadow .2s; }
+#nav .arrow:active .chev { transform: scale(.9); }
+#nav .arrow.go .chev { transform: scale(1.18); background: rgba(240,228,200,.42); }
+.arr-ripple { position: absolute; left: 50%; top: 50%; width: 30px; height: 30px; margin: -15px 0 0 -15px; border-radius: 50%; border: 2px solid var(--acc-glow, rgba(240,220,170,.9)); pointer-events: none; animation: arrRipple .62s cubic-bezier(.2,.7,.3,1) forwards; }
+@keyframes arrRipple { from { transform: scale(.6); opacity: .95; } to { transform: scale(2.6); opacity: 0; } }
+.arrow.shake .chev { animation: arrShake .38s ease; }
+@keyframes arrShake { 20% { transform: translateX(-4px); } 45% { transform: translateX(4px); } 70% { transform: translateX(-2px); } 100% { transform: none; } }
+
+/* ================= the picture: a push into the new place, solid underneath, a soft ring while it loads ================= */
+#scene-img-next { transform: translate3d(var(--arr-dx, 0), 0, 0) scale(1.07); }
+#scene-img-next.arrive { transform: none; transition: opacity .5s ease, transform .85s cubic-bezier(.18,.8,.25,1); }
+#scene-img.recede { transform: scale(1.05); transition: transform .9s cubic-bezier(.3,.2,.4,1), filter 2s ease; }
+#scene-ext { position: absolute; inset: 0; pointer-events: none; overflow: hidden; display: none; }
+#scene-ext i { position: absolute; display: block; background-repeat: no-repeat; transform: scaleY(-1); filter: blur(8px) brightness(.78) saturate(.9); opacity: .9; }
+#scene-ext .ex-t { -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,.9), rgba(0,0,0,0) 88%); mask-image: linear-gradient(to bottom, rgba(0,0,0,.9), rgba(0,0,0,0) 88%); }
+#scene-ext .ex-b { -webkit-mask-image: linear-gradient(to top, rgba(0,0,0,.9), rgba(0,0,0,0) 88%); mask-image: linear-gradient(to top, rgba(0,0,0,.9), rgba(0,0,0,0) 88%); }
+body.phone #scene-bg { filter: blur(18px) brightness(.5) saturate(.85); }
+#viewport.loading::before { content: ""; position: absolute; left: 50%; top: 50%; width: 38px; height: 38px; margin: -19px 0 0 -19px; border-radius: 50%; z-index: 6; pointer-events: none;
+  border: 3px solid rgba(240,228,200,.25); border-top-color: var(--acc-glow, rgba(240,220,170,.95)); animation: spin .9s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+#loc-name.swap, #node-sub.swap { animation: locSwap .55s cubic-bezier(.2,.8,.3,1); }
+@keyframes locSwap { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: none; } }
+.boot-err { display: grid; gap: 12px; justify-items: center; text-align: center; padding: 20px; }
+.boot-err p { margin: 0 0 6px; font-size: 1.1rem; }
+
+/* ================= pickup, HUD buttons, toasts, sheets ================= */
+.hud-btn.bump, #fab.bump { animation: bump2 .8s cubic-bezier(.3,1.6,.5,1); }
+@keyframes bump2 { 0% { transform: scale(1); } 22% { transform: scale(1.28) rotate(-4deg); } 48% { transform: scale(.92) rotate(2deg); } 72% { transform: scale(1.06); } 100% { transform: scale(1); } }
+.hud-btn:active, #fab:active { transform: scale(.94); }
+.hud-btn { transition: transform .15s cubic-bezier(.3,1.6,.5,1), background .2s, box-shadow .2s; }
+.toast { transform: translateY(-10px) scale(.96); transition: opacity .3s ease, transform .38s cubic-bezier(.2,1.3,.4,1); }
+.toast.on { transform: none; }
+#sheet:not(.hidden) { animation: sheetBack .26s ease both; }
+#sheet:not(.hidden) #sheet-card { animation: sheetIn .34s cubic-bezier(.2,.9,.3,1) both; }
+@keyframes sheetBack { from { opacity: 0; } }
+@keyframes sheetIn { from { opacity: 0; transform: translateY(18px) scale(.975); } }
+.case-card { animation: cardRise .5s cubic-bezier(.2,.9,.3,1) both; animation-delay: calc(var(--k, 0) * 70ms); }
+@keyframes cardRise { from { opacity: 0; transform: translateY(14px); } }
+.case-card:active { transform: scale(.985); }
+.pick-ghost { animation-duration: .5s; }
+/* the thing you tapped gives a little: a short squeeze at the spot where it was taken */
+.pick-pop { position: fixed; z-index: 41; width: 70px; height: 70px; margin: -35px 0 0 -35px; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle, rgba(255,236,190,.55), rgba(255,236,190,0) 65%); animation: pickPop .5s ease-out forwards; }
+@keyframes pickPop { from { transform: scale(.4); opacity: 1; } to { transform: scale(1.6); opacity: 0; } }
+
+/* ================= locks, drawers, boxes ================= */
+.codelock .drum .cyl { transition: transform .32s cubic-bezier(.25,1.45,.4,1); }
+.codelock .drums { transition: transform .1s; }
+.codelock .solved .drum { animation: drumGlow .9s ease both; }
+@keyframes drumGlow { 0% { box-shadow: 0 0 0 0 rgba(255,220,140,0); } 35% { box-shadow: 0 0 22px 6px rgba(255,220,140,.75); } 100% { box-shadow: 0 0 0 0 rgba(255,220,140,0); } }
+.closeup.opened .cimg { animation: openPop2 .62s cubic-bezier(.2,1.3,.4,1); }
+@keyframes openPop2 { 0% { transform: scale(.955) translateY(8px); filter: brightness(.8); } 55% { transform: scale(1.025); filter: brightness(1.12); } 100% { transform: none; filter: none; } }
+.cl-stage.solved, .codelock .solved { animation: unlockGlow2 .9s ease; }
+@keyframes unlockGlow2 { 0% { filter: none; transform: none; } 30% { filter: brightness(1.35) drop-shadow(0 0 12px rgba(255,220,140,.85)); transform: scale(1.02); } 100% { filter: none; transform: none; } }
+.proc .p-img { will-change: transform, opacity; }
+
+/* ================= the board ================= */
+.b11 .bq.just { animation: qJust .9s cubic-bezier(.2,.9,.3,1); }
+@keyframes qJust { 0% { transform: scale(1); } 25% { transform: scale(1.025); } 60% { transform: scale(.995); } 100% { transform: none; } }
+.b11 .stamp { animation: stamp2 .55s cubic-bezier(.2,1.5,.4,1) both; transform-origin: 50% 50%; }
+@keyframes stamp2 { 0% { opacity: 0; transform: scale(2.6) rotate(-18deg); } 55% { opacity: 1; transform: scale(.92) rotate(-3deg); } 75% { transform: scale(1.04) rotate(-5deg); } 100% { opacity: 1; transform: rotate(-4deg); } }
+.b11 .bopt.nope { animation: optNope .42s ease; }
+@keyframes optNope { 20% { transform: translateX(-5px) rotate(-1deg); } 45% { transform: translateX(5px) rotate(1deg); } 70% { transform: translateX(-3px); } 100% { transform: none; } }
+.b11 .b-done { animation: doneIn .8s cubic-bezier(.2,.9,.3,1) both; }
+@keyframes doneIn { from { opacity: 0; transform: translateY(10px) scale(.96); } }
+.b11 .bh-bar { background-image: linear-gradient(100deg, transparent 30%, rgba(255,255,255,.35) 50%, transparent 70%); background-size: 220% 100%; animation: barShine 2.8s ease-in-out infinite; }
+@keyframes barShine { from { background-position: 160% 0; } to { background-position: -60% 0; } }
+
+/* ================= the level curtain: each level leaves its own way ================= */
+#lvl-trans.lt-out { animation: none; }
+#lvl-trans.lt-out .lt-curtain { animation: ltOutFade .62s ease both; }
+#lvl-trans.lt-out .lt-text { animation: ltTextOut .4s ease both; }
+#lvl-trans.lt-ink.lt-out .lt-curtain { animation-name: ltOutInk; animation-duration: .7s; animation-timing-function: cubic-bezier(.6,0,.3,1); }
+#lvl-trans.lt-snow.lt-out .lt-curtain { animation-name: ltOutUp; animation-timing-function: cubic-bezier(.6,0,.3,1); }
+#lvl-trans.lt-steam.lt-out .lt-curtain { animation-name: ltOutRight; animation-timing-function: cubic-bezier(.6,0,.3,1); }
+@keyframes ltOutFade { to { opacity: 0; } }
+@keyframes ltOutInk { from { clip-path: circle(120% at 50% 55%); } to { clip-path: circle(0% at 50% 55%); } }
+@keyframes ltOutUp { to { transform: translateY(-100%); } }
+@keyframes ltOutRight { to { transform: translateX(100%); } }
+@keyframes ltTextOut { to { opacity: 0; transform: translateY(-10px) scale(1.04); } }
+#lvl-trans.lt-out .lt-motif { animation: ltOutFade .5s ease both; }
+#lvl-trans .lt-text::after { content: ""; display: block; width: 0; height: 2px; margin: 14px auto 0; background: var(--th-acc, #b48d4f); opacity: .9; }
+#lvl-trans.lt-in .lt-text::after { animation: ltLine .9s cubic-bezier(.3,.7,.3,1) .55s both; }
+@keyframes ltLine { from { width: 0; } to { width: min(46vw, 220px); } }
+#lvl-trans.lt-in .lt-title { animation: ltTitle 1s cubic-bezier(.2,.8,.3,1) .35s both; }
+@keyframes ltTitle { from { opacity: 0; letter-spacing: .12em; transform: translateY(8px); } to { opacity: 1; letter-spacing: normal; transform: none; } }
+#lvl-trans.lt-in .lt-num { animation: ltNum .7s ease .15s both; }
+@keyframes ltNum { from { opacity: 0; letter-spacing: .6em; } to { opacity: 1; } }
+#game.enter #stage { animation: enterScene2 1s cubic-bezier(.2,.7,.3,1) both; }
+@keyframes enterScene2 { from { opacity: 0; transform-origin: 50% 50%; filter: brightness(.35); } to { opacity: 1; filter: none; } }
+
+/* ================= motion off ================= */
+@media (prefers-reduced-motion: reduce) { .arr-ripple, .pick-pop { display: none !important; } }
+body.calm .arr-ripple, body.calm .pick-pop { display: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  #nav .arrow, .arr-ripple, .pick-pop, #sheet, #sheet-card, .case-card, .toast, .codelock .drum .cyl, #scene-img-next, #scene-img.recede,
+  .b11 .stamp, .b11 .bopt, .b11 .bq.just, .b11 .b-done, .b11 .bh-bar, #loc-name, #node-sub, #lvl-trans *, #game.enter #stage { animation: none !important; transition: none !important; }
+  #scene-img-next.arrive { transition: opacity .01s !important; }
+}
+body.calm #nav .arrow, body.calm .arr-ripple, body.calm .pick-pop, body.calm #sheet, body.calm #sheet-card, body.calm .case-card, body.calm .codelock .drum .cyl,
+body.calm .b11 .stamp, body.calm .b11 .bopt, body.calm .b11 .bq.just, body.calm .b11 .b-done, body.calm .b11 .bh-bar, body.calm #loc-name, body.calm #node-sub, body.calm #game.enter #stage { animation: none !important; transition: none !important; }
+body.calm #scene-img-next.arrive, body.calm #scene-img.recede { transition: opacity .01s !important; transform: none !important; }

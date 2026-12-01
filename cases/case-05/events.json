@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 2,
+ "events": [
+  {
+   "id": "ev.road",
+   "when": {
+    "any": [
+     {
+      "obs": "obs.gone"
+     },
+     {
+      "clue": "clue.c5_echo_waste"
+     }
+    ]
+   },
+   "do": [
+    {
+     "flag": "road.open"
+    },
+    {
+     "notice": "За пустырём видна дорога из города: по ней кто-то ушёл ночью."
+    }
+   ]
+  },
+  {
+   "id": "ev.dawn",
+   "when": {
+    "time": {
+     "minGte": 1380
+    }
+   },
+   "do": [
+    {
+     "flag": "dawn"
+    },
+    {
+     "notice": "Скоро рассвет. В подвале стихло."
+    }
+   ]
+  }
+ ],
+ "lighting": [
+  {
+   "fromMin": 0,
+   "mode": "dusk"
+  },
+  {
+   "fromMin": 1200,
+   "mode": "night"
+  }
+ ]
+}

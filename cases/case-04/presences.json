@@ -1,0 +1,169 @@
+{
+ "schemaVersion": 2,
+ "presences": [
+  {
+   "id": "pr.neighbour",
+   "kind": "voiceBehindDoor",
+   "visual": "none",
+   "at": {
+    "location": "loc-d"
+   },
+   "when": {
+    "time": {
+     "minGte": 1170
+    }
+   },
+   "sequence": [
+    {
+     "sfx": "sfx.knock"
+    },
+    {
+     "who": "Голос соседки за дверью",
+     "text": "Опять в той квартире музыка всю ночь, и опять пахнет серой."
+    },
+    {
+     "who": "Голос соседки за дверью",
+     "text": "А жильцы оттуда пропадают один за другим. Никто ничего не знает."
+    }
+   ],
+   "interactive": false,
+   "provenance": "book",
+   "sourceRef": "book",
+   "quoteFree": true,
+   "addsClue": "clue.c4_neighbour"
+  },
+  {
+   "id": "pr.nurse",
+   "kind": "voiceBehindDoor",
+   "visual": "none",
+   "at": {
+    "node": "e.ward"
+   },
+   "when": {
+    "time": {
+     "minGte": 1200
+    }
+   },
+   "sequence": [
+    {
+     "sfx": "sfx.steps"
+    },
+    {
+     "who": "Голос сестры за дверью",
+     "text": "Сто восемнадцатая, спите. Луна полная, все беспокойные."
+    },
+    {
+     "who": "Голос сестры за дверью",
+     "text": "Опять связка ключей пропала. Кто брал?"
+    }
+   ],
+   "interactive": false,
+   "provenance": "book",
+   "sourceRef": "book",
+   "quoteFree": true,
+   "addsClue": "clue.c4_nurse"
+  },
+  {
+   "id": "pr.typing",
+   "kind": "sound",
+   "visual": "none",
+   "at": {
+    "node": "a.room"
+   },
+   "when": null,
+   "sequence": [
+    {
+     "text": "(за стенкой стучит пишущая машинка, потом обрывается на полуслове)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.tramsound",
+   "kind": "sound",
+   "visual": "none",
+   "at": {
+    "location": "loc-c"
+   },
+   "when": null,
+   "sequence": [
+    {
+     "sfx": "sfx.bells",
+     "text": "(звонок трамвая, скрежет на повороте)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.thunder",
+   "kind": "sound",
+   "visual": "none",
+   "at": {
+    "location": "loc-f"
+   },
+   "when": null,
+   "sequence": [
+    {
+     "sfx": "sfx.wind",
+     "text": "(над городом поднимается гроза)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "book",
+   "sourceRef": "book",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.t_carpet",
+   "kind": "ambientByTime",
+   "visual": "none",
+   "at": {
+    "location": "loc-a"
+   },
+   "when": {
+    "phase": [
+     "morning"
+    ]
+   },
+   "daily": true,
+   "sequence": [
+    {
+     "sfx": "sfx.knock",
+     "text": "(во дворе выбивают ковёр, из окна тянет примусом)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.t_lastcar",
+   "kind": "ambientByTime",
+   "visual": "none",
+   "at": {
+    "location": "loc-c"
+   },
+   "when": {
+    "phase": [
+     "night"
+    ]
+   },
+   "daily": true,
+   "sequence": [
+    {
+     "sfx": "sfx.tinbell",
+     "text": "(последний трамвай звенит на повороте, и всё стихает)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "quoteFree": true
+  }
+ ]
+}

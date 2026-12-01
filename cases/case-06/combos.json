@@ -1,0 +1,158 @@
+{
+ "schemaVersion": 2,
+ "combos": [
+  {
+   "id": "combo.spa",
+   "inputs": {
+    "all": [
+     "clue.c6_cups"
+    ],
+    "any": [
+     "clue.c6_list",
+     "clue.c6_window",
+     "clue.c6_ballbill",
+     "clue.c6_colony",
+     "clue.c6_carafe"
+    ]
+   },
+   "output": "obs.spa"
+  },
+  {
+   "id": "combo.spa2",
+   "inputs": {
+    "all": [
+     "clue.c6_carafe",
+     "clue.c6_ballbill"
+    ]
+   },
+   "output": "obs.spa"
+  },
+  {
+   "id": "combo.officer",
+   "inputs": {
+    "all": [
+     "clue.c6_uniform"
+    ],
+    "any": [
+     "clue.c6_saddle",
+     "clue.c6_list",
+     "clue.c6_burka",
+     "clue.c6_order"
+    ]
+   },
+   "output": "obs.officer"
+  },
+  {
+   "id": "combo.officer2",
+   "inputs": {
+    "all": [
+     "clue.c6_list",
+     "clue.c6_saddle"
+    ]
+   },
+   "output": "obs.officer"
+  },
+  {
+   "id": "combo.ennui",
+   "inputs": {
+    "all": [
+     "clue.c6_rock"
+    ],
+    "any": [
+     "clue.c6_echo_cliff",
+     "clue.c6_echo_rampart",
+     "clue.c6_mirror",
+     "clue.c6_echo_fort",
+     "clue.c6_doctor"
+    ]
+   },
+   "output": "obs.ennui"
+  },
+  {
+   "id": "combo.ennui2",
+   "inputs": {
+    "all": [
+     "clue.c6_echo_fort",
+     "clue.c6_doctor"
+    ]
+   },
+   "output": "obs.ennui"
+  },
+  {
+   "id": "combo.love",
+   "inputs": {
+    "all": [
+     "clue.c6_echo_grotto"
+    ],
+    "any": [
+     "clue.c6_shawls",
+     "clue.c6_veil",
+     "clue.c6_niche",
+     "clue.c6_echo_salon",
+     "clue.c6_echo_hall"
+    ]
+   },
+   "output": "obs.love"
+  },
+  {
+   "id": "combo.love2",
+   "inputs": {
+    "all": [
+     "clue.c6_shawls",
+     "clue.c6_echo_hall"
+    ]
+   },
+   "output": "obs.love"
+  },
+  {
+   "id": "combo.rival",
+   "inputs": {
+    "all": [
+     "clue.c6_echo_spring"
+    ],
+    "any": [
+     "clue.c6_greatcoat",
+     "clue.c6_epaulettes",
+     "clue.c6_album",
+     "clue.c6_bottles"
+    ]
+   },
+   "output": "obs.rival"
+  },
+  {
+   "id": "combo.rival2",
+   "inputs": {
+    "all": [
+     "clue.c6_epaulettes",
+     "clue.c6_album"
+    ]
+   },
+   "output": "obs.rival"
+  },
+  {
+   "id": "combo.duel",
+   "inputs": {
+    "all": [
+     "clue.c6_echo_plot"
+    ],
+    "any": [
+     "clue.c6_chalk",
+     "clue.c6_echo_garden",
+     "clue.c6_paces"
+    ]
+   },
+   "output": "obs.duel"
+  },
+  {
+   "id": "combo.duel2",
+   "inputs": {
+    "all": [
+     "clue.c6_ban",
+     "clue.c6_chalk"
+    ]
+   },
+   "output": "obs.duel"
+  }
+ ],
+ "noMatch": "Эти улики друг с другом не складываются."
+}

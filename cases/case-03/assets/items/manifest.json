@@ -1,0 +1,32 @@
+{
+ "paperknife": {
+  "w": 902,
+  "h": 902,
+  "file": "paperknife.webp",
+  "thumb": "paperknife-t.webp"
+ },
+ "key": {
+  "w": 820,
+  "h": 860,
+  "file": "key.webp",
+  "thumb": "key-t.webp"
+ },
+ "candle": {
+  "w": 696,
+  "h": 820,
+  "file": "candle.webp",
+  "thumb": "candle-t.webp"
+ },
+ "vesta": {
+  "w": 778,
+  "h": 738,
+  "file": "vesta.webp",
+  "thumb": "vesta-t.webp"
+ },
+ "ticket": {
+  "w": 1036,
+  "h": 778,
+  "file": "ticket.webp",
+  "thumb": "ticket-t.webp"
+ }
+}

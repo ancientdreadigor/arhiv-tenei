@@ -1,0 +1,12 @@
+{
+ "spr-dn-letters": {
+  "file": "spr-dn-letters.webp",
+  "w": 560,
+  "h": 429
+ },
+ "spr-scrap": {
+  "file": "spr-scrap.webp",
+  "w": 560,
+  "h": 468
+ }
+}

@@ -1,0 +1,1061 @@
+{
+ "schemaVersion": 2,
+ "clues": [
+  {
+   "id": "clue.c3_husband_letter",
+   "card": {
+    "title": "Письмо мужа по пунктам: приличия соблюдать, сына оставить при отце",
+    "type": "object",
+    "desc": "Письмо от мужа: по пунктам, без единого тёплого слова. Приличия соблюдать, сына оставить при отце, решение о разводе отложить."
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.family",
+    "slot.obstacle"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "husband"
+  },
+  {
+   "id": "clue.c3_fan",
+   "card": {
+    "title": "Веер с надломленной пластиной: его сжали до хруста",
+    "type": "object",
+    "desc": "Веер из слоновой кости с тонкой росписью. Одна пластина надломлена, будто его сжали в руке до хруста."
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.character"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_notes_year",
+   "card": {
+    "title": "Ноты модного вальса, отпечатаны в 1873 году",
+    "type": "object",
+    "desc": "На пюпитре раскрыты ноты: модный вальс. Ноты зачитаны, а рояль давно не настраивали."
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.era"
+   ],
+   "provenance": "history",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_burnt_note",
+   "card": {
+    "title": "Обгорелый клочок: свидание у вокзала, жить так больше нельзя",
+    "type": "object",
+    "desc": "Обгорелый клочок: «...завтра в шесть, у вокзала. Не могу больше так жить...» Почерк быстрый, женский, с наклоном."
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love",
+    "slot.fate"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_ticket",
+   "card": {
+    "title": "Билет первого класса из Москвы в столицу",
+    "type": "object",
+    "desc": "Билет первого класса из Москвы в столицу, надорванный кондуктором."
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place",
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_ticket_back",
+   "card": {
+    "title": "На обороте билета дважды обведено одно и то же число",
+    "type": "object"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_capital",
+   "card": {
+    "title": "За окном имперская столица: набережная, кареты, снег",
+    "type": "object",
+    "desc": "За окном набережная, снег, огни карет. Город большой, имперский, холодный."
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place"
+   ],
+   "provenance": "convention",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0101"
+   ]
+  },
+  {
+   "id": "clue.c3_echo_salon",
+   "card": {
+    "title": "Шёпот в гостиной: уехала с ним при живом муже, её не принимают",
+    "type": "echo"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.obstacle",
+    "slot.love"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "scandal"
+  },
+  {
+   "id": "clue.c3_drops",
+   "card": {
+    "title": "Пузырёк с каплями на ночь: почти пуст",
+    "type": "object",
+    "desc": "Тёмный пузырёк на столике. На дне несколько капель с горьким запахом.",
+    "where": "будуар"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.character",
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0207"
+   ]
+  },
+  {
+   "id": "clue.c3_locket",
+   "card": {
+    "title": "Медальон: прядь детских волос и портрет мальчика",
+    "type": "object",
+    "desc": "Медальон на цепочке. Внутри прядь светлых детских волос и крошечный портрет мальчика.",
+    "where": "будуар"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.family"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "son"
+  },
+  {
+   "id": "clue.c3_pearls",
+   "card": {
+    "title": "Подарки мужа сложены отдельно, их больше не надевают",
+    "type": "object",
+    "desc": "Жемчуг и бриллианты: подарки мужа к годовщинам. Сложены отдельно, будто их больше не надевают.",
+    "where": "будуар"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.family",
+    "slot.estate"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_refused",
+   "card": {
+    "title": "Приятельница просит не приезжать при гостях: её не примут",
+    "type": "object",
+    "desc": "Записка от светской приятельницы: просит не приезжать во вторник.",
+    "where": "будуар"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.obstacle",
+    "slot.estate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0174"
+   ]
+  },
+  {
+   "id": "clue.c3_sailor",
+   "card": {
+    "title": "Матросский костюмчик на мальчика лет восьми",
+    "type": "object",
+    "desc": "На стуле матросский костюмчик и бескозырка. На мальчика лет восьми.",
+    "where": "детская"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.family"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_toytrain",
+   "card": {
+    "title": "Игрушечная железная дорога в детской",
+    "type": "object",
+    "desc": "Игрушечная железная дорога: любимая игра мальчика. Паровозик кто-то недавно поставил на рельсы снова.",
+    "where": "детская"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.family",
+    "slot.fate"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_portrait",
+   "card": {
+    "title": "Портрет дамы над кроваткой, рама протёрта до блеска",
+    "type": "object",
+    "desc": "Над кроваткой маленький портрет дамы с тёмными волосами. Лица не разобрать, но рама протёрта до блеска.",
+    "where": "детская"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.family"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_birthday",
+   "card": {
+    "title": "Подарок ко дню рождения мальчика, принесён тайком утром",
+    "type": "object",
+    "desc": "Лошадка в яблоках. К седлу привязан бант и карточка.",
+    "where": "детская"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.family",
+    "slot.obstacle"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "son"
+  },
+  {
+   "id": "clue.c3_echo_nursery",
+   "card": {
+    "title": "Голос няни: мать приезжала тайком и ушла, когда вошёл отец",
+    "type": "echo"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.family",
+    "slot.obstacle"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_laws",
+   "card": {
+    "title": "В кабинете только своды законов и отчёты, ни одного романа",
+    "type": "object",
+    "desc": "Ровные ряды одинаковых переплётов: своды законов, отчёты, ведомости. Ни одного романа.",
+    "where": "кабинет"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.family"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0162"
+   ]
+  },
+  {
+   "id": "clue.c3_commission",
+   "card": {
+    "title": "Доклады комиссии с пометками: муж крупный сановник",
+    "type": "object",
+    "desc": "Стопки докладов, перевязанные бечёвкой. На полях аккуратные пометки одним и тем же карандашом.",
+    "where": "кабинет"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.family",
+    "slot.estate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "husband",
+   "redHerringFor": [
+    "w0162"
+   ]
+  },
+  {
+   "id": "clue.c3_map",
+   "card": {
+    "title": "Карта губерний, обведены земли, о которых спорит комиссия",
+    "type": "text",
+    "desc": "Карта губерний. Красным обведены земли, о которых спорит комиссия.",
+    "where": "кабинет"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.estate",
+    "slot.era"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_divorce",
+   "card": {
+    "title": "Черновик ответа поверенному: развод только при вине, сына оставить при отце",
+    "type": "object",
+    "desc": "Черновик ответа: развод возможен лишь при доказанной вине одной из сторон. Сына оставить при отце. Решение отложить.",
+    "where": "кабинет"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.obstacle",
+    "slot.family"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "obstacle",
+   "redHerringFor": [
+    "w0163"
+   ]
+  },
+  {
+   "id": "clue.c3_order",
+   "card": {
+    "title": "Орденская звезда высокого чина",
+    "type": "object",
+    "desc": "На бархатной подушечке орденская звезда. Высокий чин, долгая служба.",
+    "where": "кабинет"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.estate"
+   ],
+   "provenance": "history",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_maid",
+   "card": {
+    "title": "Горничная за дверью: письмо от мужа, к обеду её не ждут",
+    "type": "sound"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.family",
+    "slot.obstacle"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_loco",
+   "card": {
+    "title": "Паровоз у края перрона, метель",
+    "type": "object",
+    "desc": "Чёрный паровоз дышит паром у самого края перрона. Красный огонь в топке.",
+    "where": "перрон"
+   },
+   "location": "loc-b",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.era",
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0164"
+   ]
+  },
+  {
+   "id": "clue.c3_timetable",
+   "card": {
+    "title": "Табло на перроне: скорый в столицу в 21 час, первый класс в вагоне № 7",
+    "type": "text",
+    "desc": "Скорый в столицу. Отправление в 21 час. Первый класс: вагон № 7.",
+    "where": "перрон"
+   },
+   "location": "loc-b",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_echo_platform",
+   "card": {
+    "title": "Отзвук на перроне: поездом задавило сторожа, дама сказала, что это дурной знак",
+    "type": "echo"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "fate"
+  },
+  {
+   "id": "clue.c3_conductor",
+   "card": {
+    "title": "Кондуктор зовёт пассажиров первого класса на столичный поезд",
+    "type": "sound"
+   },
+   "location": "loc-b",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place",
+    "slot.estate"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_accident",
+   "card": {
+    "title": "Мелом у буфета: поезд задержан, несчастье на путях",
+    "type": "text",
+    "desc": "Буфет первого класса. Чай, пирожки, бульон. Поезд из столицы задержан: несчастье на путях.",
+    "where": "зал ожидания"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_newspaper",
+   "card": {
+    "title": "Газета: Балканы, сербская война, сборы добровольцев",
+    "type": "object",
+    "desc": "Сложенная газета, свежий номер.",
+    "where": "зал ожидания"
+   },
+   "location": "loc-b",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.era"
+   ],
+   "provenance": "history",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "era",
+   "redHerringFor": [
+    "w0160"
+   ]
+  },
+  {
+   "id": "clue.c3_volunteers",
+   "card": {
+    "title": "Обведённая заметка: офицер едет добровольцем на войну",
+    "type": "object",
+    "desc": "Газета с обведённой заметкой: из Москвы отправляют добровольцев на войну за славян. Среди них офицер, оставивший полк ради частной жизни.",
+    "where": "зал ожидания"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love",
+    "slot.era"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0160"
+   ]
+  },
+  {
+   "id": "clue.c3_glove",
+   "card": {
+    "title": "Дамская перчатка пахнет теми же духами, что шаль",
+    "type": "object",
+    "desc": "Дамская лайковая перчатка, маленькая. Пахнет теми же духами, что шаль в гостиной.",
+    "where": "зал ожидания"
+   },
+   "location": "loc-b",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.character",
+    "slot.estate"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_redbag",
+   "card": {
+    "title": "Красный мешочек с дорожными мелочами и фонариком для чтения",
+    "type": "object",
+    "desc": "Дорожные мелочи: фонарик для чтения, флакон, платок с вензелем. Всё сложено аккуратно, по-дорожному.",
+    "where": "вагон первого класса"
+   },
+   "location": "loc-b",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.estate",
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_echo_storm",
+   "card": {
+    "title": "Отзвук в тамбуре: он поехал следом, чтобы быть там, где она",
+    "type": "echo"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "lover"
+  },
+  {
+   "id": "clue.c3_novel",
+   "card": {
+    "title": "Английский роман отложен в раздражении: читать о чужой жизни ей скучно",
+    "type": "object",
+    "desc": "Пухлый английский роман. Страницы разрезаны до середины. На полях ни одной пометки, а уголок страницы смят, будто читательница отложила книгу в…",
+    "where": "вагон первого класса"
+   },
+   "location": "loc-b",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.character"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0207"
+   ]
+  },
+  {
+   "id": "clue.c3_button",
+   "card": {
+    "title": "Пуговица с гвардейского мундира под сиденьем",
+    "type": "object",
+    "desc": "Пуговица с гвардейского мундира, с орлом. Оторвана с ниткой: кто-то здесь стоял совсем близко.",
+    "where": "вагон первого класса"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_glasses",
+   "card": {
+    "title": "Бинокль брошен, ремешок перекручен: смотрела, не помня себя",
+    "type": "object",
+    "desc": "Кружевной зонтик и бинокль брошены на стуле. Ремешок бинокля перекручен: его сжимали обеими руками.",
+    "where": "беседка у скакового поля"
+   },
+   "location": "loc-c",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.character",
+    "slot.love"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_course",
+   "card": {
+    "title": "Скаковое поле: канава и барьеры, у одного трава взрыта",
+    "type": "object",
+    "desc": "Канава с водой, барьеры, утоптанная трава. У одного барьера трава взрыта.",
+    "where": "беседка у скакового поля"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0160"
+   ],
+   "phases": [
+    "morning",
+    "day"
+   ],
+   "phaseText": "Поле в темноте, барьеров не видно. Скачки и следы на поле видны днём."
+  },
+  {
+   "id": "clue.c3_race_board",
+   "card": {
+    "title": "Доска: офицерская скачка, семнадцать препятствий, ожидается двор",
+    "type": "text",
+    "desc": "Офицерская скачка с препятствиями. Четыре версты. Семнадцать препятствий. Ожидается двор.",
+    "where": "беседка у скакового поля"
+   },
+   "location": "loc-c",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.love",
+    "slot.estate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_echo_race",
+   "card": {
+    "title": "Отзвук на трибуне: упал наездник, а она при всех не скрыла чувств",
+    "type": "echo"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love",
+    "slot.obstacle",
+    "slot.character"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "lover"
+  },
+  {
+   "id": "clue.c3_saddle",
+   "card": {
+    "title": "Английское седло, попона в цветах гвардейского полка",
+    "type": "object",
+    "desc": "Лёгкое английское седло и попона в цветах гвардейского полка.",
+    "where": "конюшня"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_bar",
+   "card": {
+    "title": "Сломанная жердь барьера, пятно засыпано опилками",
+    "type": "object",
+    "desc": "Жердь от барьера сломана пополам. Рядом пятно, засыпанное опилками.",
+    "where": "конюшня"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love",
+    "slot.fate"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_vet",
+   "card": {
+    "title": "Записка ветеринара: кобыла сломала хребет, наездник цел",
+    "type": "object",
+    "desc": "Записка ветеринара: у кобылы перебит хребет, помочь нельзя. Пришлось пристрелить. Наездник цел, но сам не свой.",
+    "where": "конюшня"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love",
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_opera",
+   "card": {
+    "title": "Программа: итальянская опера, заезжая звезда",
+    "type": "object",
+    "desc": "Программа спектакля: заезжая звезда, итальянская опера, бенефис.",
+    "where": "ложа"
+   },
+   "location": "loc-d",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place",
+    "slot.estate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_echo_scandal",
+   "card": {
+    "title": "Шёпот в соседней ложе: как она посмела явиться, соседка демонстративно вышла",
+    "type": "echo"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.obstacle"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "scandal",
+   "redHerringFor": [
+    "w0111"
+   ]
+  },
+  {
+   "id": "clue.c3_cloak",
+   "card": {
+    "title": "Записка в плаще: он просил её не ездить в театр",
+    "type": "object",
+    "desc": "Записка мужской рукой: «Не езди сегодня в театр. Прошу тебя». Смята, но не выброшена.",
+    "where": "ложа"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love",
+    "slot.obstacle"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_box_plate",
+   "card": {
+    "title": "Дощечка на двери: бенуар, ложа № 7",
+    "type": "text",
+    "desc": "Бенуар. Ложа № 7",
+    "where": "ложа"
+   },
+   "location": "loc-d",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.estate"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_habit",
+   "card": {
+    "title": "Амазонка и шляпка: хозяйка ездит верхом",
+    "type": "object",
+    "desc": "Синяя амазонка и шляпка с вуалью брошены на плетёное кресло.",
+    "where": "терраса"
+   },
+   "location": "loc-e",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.character",
+    "slot.estate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_magazines",
+   "card": {
+    "title": "Книги о воспитании и архитектуре с закладками: она читает всё, чтобы быть ему нужной",
+    "type": "object",
+    "desc": "Английские журналы и книги: о воспитании, о хозяйстве, об архитектуре. Закладки во всех.",
+    "where": "терраса"
+   },
+   "location": "loc-e",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.character",
+    "slot.love"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "phases": [
+    "morning",
+    "day"
+   ],
+   "phaseText": "На террасе слишком темно, чтобы разобрать закладки. Читать здесь можно днём."
+  },
+  {
+   "id": "clue.c3_hospital",
+   "card": {
+    "title": "Чертежи больницы, которую строят в имении",
+    "type": "object",
+    "desc": "Чертежи нового кирпичного здания, придавленные медным пресс-папье.",
+    "where": "терраса"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love",
+    "slot.place"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_echo_terrace",
+   "card": {
+    "title": "Голос в саду: он опять уезжает, а она только ждёт",
+    "type": "echo"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.character",
+    "slot.obstacle"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_candle_out",
+   "card": {
+    "title": "На станционной скамейке погасшая свеча и закрытая сумочка",
+    "type": "object",
+    "desc": "На скамейке маленькая сумочка и огарок свечи в подсвечнике. Свеча погасла.",
+    "where": "станция"
+   },
+   "location": "loc-f",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "fate"
+  },
+  {
+   "id": "clue.c3_tracks",
+   "card": {
+    "title": "Рельсы уходят в сумерки, товарный поезд",
+    "type": "object",
+    "desc": "Рельсы уходят в сумерки. Вдали красный огонёк последнего вагона товарного поезда.",
+    "where": "станция"
+   },
+   "location": "loc-f",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0164"
+   ]
+  },
+  {
+   "id": "clue.c3_echo_station",
+   "card": {
+    "title": "Отзвук на станции: дама торопливо идёт вдоль поезда, не слыша окликов",
+    "type": "echo"
+   },
+   "location": "loc-f",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c3_scrap_train",
+   "card": {
+    "title": "Клочок: «несессер в вагоне; час отправления и номер вагона, подряд»",
+    "type": "text",
+    "desc": "Под мраморным столиком клочок бумаги, сложенный вчетверо.",
+    "where": "зал ожидания"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [],
+   "provenance": "fiction_consistent",
+   "sourceRef": "invented",
+   "chain": true
+  },
+  {
+   "id": "clue.c3_photo",
+   "card": {
+    "title": "Карточка мальчика в матроске; на обороте детской рукой: приезжай",
+    "type": "object",
+    "desc": "Фотографическая карточка: мальчик лет восьми в матроске. На обороте неровными буквами: «приезжай скорей». Края карточки затёрты: её часто доставали в…",
+    "where": "вагон первого класса"
+   },
+   "location": "loc-b",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.family",
+    "slot.obstacle"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "invented",
+   "chain": true
+  },
+  {
+   "id": "clue.c3_scrap_box",
+   "card": {
+    "title": "Клочок: «шкатулка в имении; слово с дощечки у двери её ложи, первое»",
+    "type": "text",
+    "desc": "В опилках у стены клочок бумаги с обтрёпанным краем.",
+    "where": "конюшня"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [],
+   "provenance": "fiction_consistent",
+   "sourceRef": "invented",
+   "chain": true
+  },
+  {
+   "id": "clue.c3_letters",
+   "card": {
+    "title": "Письма с военной почты, перевязанные лентой, подписаны одной буквой",
+    "type": "object",
+    "desc": "Письма на почтовой бумаге полка, быстрый размашистый почерк. Подпись одна буква. Самое верхнее перечитано до дыр. Между письмами засушенный цветок из…",
+    "where": "терраса"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "invented",
+   "chain": true
+  }
+ ],
+ "observations": [
+  {
+   "id": "obs.mother",
+   "card": {
+    "title": "Хозяйка этого мира мать, разлучённая с сыном",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.family",
+    "slot.obstacle"
+   ]
+  },
+  {
+   "id": "obs.husband",
+   "card": {
+    "title": "Она жена крупного сановника, сухого и безупречного",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.family",
+    "slot.estate"
+   ]
+  },
+  {
+   "id": "obs.lover",
+   "card": {
+    "title": "Она любит гвардейского офицера и не умеет этого скрыть",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.love",
+    "slot.character"
+   ]
+  },
+  {
+   "id": "obs.outcast",
+   "card": {
+    "title": "Свет закрыл перед ней двери",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.obstacle",
+    "slot.estate"
+   ]
+  },
+  {
+   "id": "obs.railway",
+   "card": {
+    "title": "Железная дорога проходит через всю её жизнь, с первой встречи до конца",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.fate"
+   ]
+  },
+  {
+   "id": "obs.era",
+   "card": {
+    "title": "Это 1870-е: столица, железные дороги, газеты о войне на Балканах",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.era",
+    "slot.place"
+   ]
+  }
+ ]
+}

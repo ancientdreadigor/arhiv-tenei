@@ -1,0 +1,42 @@
+{
+ "schemaVersion": 2,
+ "note": "Level list. Titles are neutral: they must not reveal the work. Difficulty is computed by tools/cases-index.mjs from the case data.",
+ "cases": [
+  {
+   "id": "case-01",
+   "number": 1,
+   "title": "Комната без хозяина",
+   "difficulty": "Сложно"
+  },
+  {
+   "id": "case-02",
+   "number": 2,
+   "title": "Морозная ночь",
+   "difficulty": "Легко"
+  },
+  {
+   "id": "case-03",
+   "number": 3,
+   "title": "Дальний свисток",
+   "difficulty": "Сложно"
+  },
+  {
+   "id": "case-04",
+   "number": 4,
+   "title": "Полнолуние",
+   "difficulty": "Сложно"
+  },
+  {
+   "id": "case-05",
+   "number": 5,
+   "title": "Копоть",
+   "difficulty": "Сложно"
+  },
+  {
+   "id": "case-06",
+   "number": 6,
+   "title": "Шесть шагов",
+   "difficulty": "Сложно"
+  }
+ ]
+}

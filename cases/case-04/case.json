@@ -1,0 +1,127 @@
+{
+ "schemaVersion": 2,
+ "id": "case-04",
+ "series": "Архив теней",
+ "number": 4,
+ "title": "Полнолуние",
+ "ageRating": "16+",
+ "notice": "Это место из классического литературного произведения. Часть деталей придумана для игры, но не противоречит книге. Всё раскроется после вашего ответа.",
+ "ageNotice": "16+. Мистика, гибель людей за кадром, психиатрическая клиника, травля. Сцен насилия нет.",
+ "frame": "Эта папка в «Архиве теней» пахнет гарью. Внутри слепок большого города в майское полнолуние: подвал, пруды, писательский дом, странная квартира. Осмотритесь и восстановите подпись: какое это произведение и чей это мир.",
+ "startNode": "a.yard",
+ "startTime": 1140,
+ "endTime": 1440,
+ "realSecPerGameMin": 12,
+ "timeCost": {
+  "move": 1,
+  "location": 6,
+  "read": 3,
+  "inspect": 1,
+  "wait": 30
+ },
+ "answerSalt": "c04-9a2f6c13e8",
+ "answerHash": "sha256:178a4896e1268c2507649927f8ed96d162a2e42d35a058125e2801984fc08656",
+ "workHash": "sha256:5fd478a4d6716f5f004e18b8879f94326ad6a3c3ee2677c9f602d350d721bb39",
+ "debrief": "debrief.enc",
+ "files": [
+  "locations",
+  "hotspots",
+  "items",
+  "documents",
+  "audio",
+  "presences",
+  "clues",
+  "combos",
+  "profile",
+  "events",
+  "hints",
+  "finale",
+  "chains"
+ ],
+ "theme": {
+  "id": "master",
+  "pocket": "Портфель",
+  "board": "Доска",
+  "journal": "Записи",
+  "think": "Подумать",
+  "look": "Осмотреть",
+  "transition": "moon",
+  "music": {
+   "inside": "mm-flat",
+   "outside": "mm-night",
+   "insideAmb": [
+    "amb.flat",
+    "amb.basement",
+    "amb.office",
+    "amb.clinic",
+    "amb.room"
+   ]
+  },
+  "art": "1930s city: constructivist poster red and black on grey, moonlit blue, yellow lamp light, mystery in the shadows",
+  "vars": {
+   "--acc": "#d23a2a",
+   "--acc-glow": "rgba(240,210,120,.75)",
+   "--acc2": "#e9c46a",
+   "--frame": "#111318",
+   "--paper": "#e8e2d4",
+   "--hud-bg": "rgba(14,15,20,.88)",
+   "--hud-ink": "#efe8d6",
+   "--btn-face": "#e8e2d4",
+   "--btn-ink": "#141518"
+  },
+  "card": {
+   "kind": "typescript",
+   "label": "Машинопись",
+   "vars": {
+    "board-bg": "#14161c",
+    "board-ink": "#efe8d6",
+    "card-bg": "#ebe6d9",
+    "card-ink": "#141518",
+    "card-edge": "#5b5f6a",
+    "card-acc": "#d23a2a",
+    "card-font": "\"Oswald\", \"Arial Narrow\", sans-serif",
+    "q-bg": "#f4f0e6",
+    "q-ink": "#111216"
+   }
+  }
+ },
+ "dayCycle": {
+  "phases": [
+   {
+    "id": "morning",
+    "from": 360
+   },
+   {
+    "id": "day",
+    "from": 660
+   },
+   {
+    "id": "evening",
+    "from": 1080
+   },
+   {
+    "id": "night",
+    "from": 1260
+   }
+  ],
+  "wake": 420,
+  "nightCap": 1770,
+  "light": {
+   "morning": "morning",
+   "day": "day",
+   "evening": "dusk",
+   "night": "night"
+  },
+  "sleep": {
+   "obj": "o.sofa",
+   "node": "a.room",
+   "label": "Прилечь на диван до утра",
+   "text": "Вы ложитесь на диван в подвале. Сквозь окошко светит луна, потом гаснет. Будит стук трамвая и утреннее солнце."
+  },
+  "sleepFrom": [
+   "day",
+   "evening",
+   "night"
+  ]
+ }
+}

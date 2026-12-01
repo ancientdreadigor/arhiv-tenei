@@ -1,0 +1,155 @@
+{
+ "schemaVersion": 2,
+ "combos": [
+  {
+   "id": "combo.writer",
+   "inputs": {
+    "all": [
+     "clue.c4_manuscript"
+    ],
+    "any": [
+     "clue.c4_typewriter",
+     "clue.c4_languages",
+     "clue.c4_bond_back",
+     "clue.c4_echo_window"
+    ]
+   },
+   "output": "obs.writer"
+  },
+  {
+   "id": "combo.writer2",
+   "inputs": {
+    "all": [
+     "clue.c4_languages",
+     "clue.c4_bond_back"
+    ]
+   },
+   "output": "obs.writer"
+  },
+  {
+   "id": "combo.novel",
+   "inputs": {
+    "all": [
+     "clue.c4_burnt_page"
+    ],
+    "any": [
+     "clue.c4_rejected",
+     "clue.c4_echo_bench",
+     "clue.c4_pages"
+    ]
+   },
+   "output": "obs.novel"
+  },
+  {
+   "id": "combo.novel2",
+   "inputs": {
+    "all": [
+     "clue.c4_rejected",
+     "clue.c4_manuscript"
+    ]
+   },
+   "output": "obs.novel"
+  },
+  {
+   "id": "combo.critics",
+   "inputs": {
+    "all": [
+     "clue.c4_rejected"
+    ],
+    "any": [
+     "clue.c4_caricature",
+     "clue.c4_returned",
+     "clue.c4_notebook",
+     "clue.c4_article"
+    ]
+   },
+   "output": "obs.critics"
+  },
+  {
+   "id": "combo.critics2",
+   "inputs": {
+    "all": [
+     "clue.c4_article",
+     "clue.c4_echo_stairs"
+    ]
+   },
+   "output": "obs.critics"
+  },
+  {
+   "id": "combo.beloved",
+   "inputs": {
+    "all": [
+     "clue.c4_yellow"
+    ],
+    "any": [
+     "clue.c4_cap",
+     "clue.c4_echo_steps",
+     "clue.c4_cream",
+     "clue.c4_brooch"
+    ]
+   },
+   "output": "obs.beloved"
+  },
+  {
+   "id": "combo.beloved2",
+   "inputs": {
+    "all": [
+     "clue.c4_cap_back",
+     "clue.c4_echo_steps"
+    ]
+   },
+   "output": "obs.beloved"
+  },
+  {
+   "id": "combo.devil",
+   "inputs": {
+    "all": [
+     "clue.c4_cat"
+    ],
+    "any": [
+     "clue.c4_cane",
+     "clue.c4_poster",
+     "clue.c4_globe",
+     "clue.c4_echo_mirror",
+     "clue.c4_chess"
+    ]
+   },
+   "output": "obs.devil"
+  },
+  {
+   "id": "combo.devil2",
+   "inputs": {
+    "all": [
+     "clue.c4_cane",
+     "clue.c4_echo_bench"
+    ]
+   },
+   "output": "obs.devil"
+  },
+  {
+   "id": "combo.clinic",
+   "inputs": {
+    "all": [
+     "clue.c4_burnt"
+    ],
+    "any": [
+     "clue.c4_room118",
+     "clue.c4_echo_balcony",
+     "clue.c4_nurse"
+    ]
+   },
+   "output": "obs.clinic"
+  },
+  {
+   "id": "combo.clinic2",
+   "inputs": {
+    "all": [
+     "clue.c4_echo_balcony",
+     "clue.c4_room118"
+    ]
+   },
+   "output": "obs.clinic"
+  }
+ ],
+ "noMatch": "Эти улики друг с другом не складываются."
+}

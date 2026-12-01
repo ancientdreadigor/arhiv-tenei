@@ -1,0 +1,1096 @@
+{
+ "schemaVersion": 2,
+ "clues": [
+  {
+   "id": "clue.c6_calendar",
+   "card": {
+    "title": "Листок календаря на стене: май 1837 года",
+    "type": "text",
+    "desc": "1837. Май",
+    "where": "комната с видом на горы"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.era"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "era"
+  },
+  {
+   "id": "clue.c6_window",
+   "card": {
+    "title": "Из окна видны пятиглавая гора и снежная двуглавая вершина",
+    "type": "object",
+    "desc": "За окном зелёная гора, а дальше снежная вершина с двумя головами. Вид на пять гор с одной стороны и на снега с другой.",
+    "where": "комната с видом на горы"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "place"
+  },
+  {
+   "id": "clue.c6_uniform",
+   "card": {
+    "title": "Армейский сюртук с эполетами на спинке стула",
+    "type": "object",
+    "desc": "На спинке стула армейский сюртук с эполетами. Сукно хорошее, бельё на стуле безупречно белое.",
+    "where": "комната с видом на горы"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "officer"
+  },
+  {
+   "id": "clue.c6_burka",
+   "card": {
+    "title": "Бурка и косматая горская шапка на гвоздях",
+    "type": "object",
+    "desc": "На гвоздях чёрная бурка и косматая горская шапка. Он носит их, когда ездит в горы.",
+    "where": "комната с видом на горы"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0165"
+   ]
+  },
+  {
+   "id": "clue.c6_mirror",
+   "card": {
+    "title": "Зеркальце, щётки и духи: он очень следит за собой",
+    "type": "object",
+    "desc": "Зеркальце, щётки, флакон духов. Он очень следит за собой, хоть и уверяет, что ему всё равно.",
+    "where": "комната с видом на горы"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.character"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_taman",
+   "card": {
+    "title": "Сырой узелок под кроватью: память о ночи у контрабандистов",
+    "type": "object",
+    "desc": "Узелок из обрывка паруса: дешёвые бусы, чужой нож, морская трава. Память о ночи в приморском городке, где его чуть не утопили.",
+    "where": "комната с видом на горы"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.character"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0187"
+   ]
+  },
+  {
+   "id": "clue.c6_farewell",
+   "card": {
+    "title": "Прощальное письмо: она уезжает с мужем навсегда",
+    "type": "object",
+    "desc": "Письмо женской рукой со сломанной печатью: она уезжает с мужем навсегда и прощается.",
+    "where": "комната с видом на горы"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love",
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_farewell_back",
+   "card": {
+    "title": "Приписка на обороте: он никого не любил, кроме себя",
+    "type": "object"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love",
+    "slot.character"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_saddle",
+   "card": {
+    "title": "Черкесское седло с серебром: он ездит как горец",
+    "type": "object",
+    "desc": "Седло горской работы, с серебряной насечкой. Приезжий ездит как горец и этим гордится.",
+    "where": "двор у квартиры"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_stall",
+   "card": {
+    "title": "Пустое стойло, засохшая пена: коня загнали насмерть",
+    "type": "object",
+    "desc": "Стойло пустое, дверь настежь. На соломе засохшая пена: коня гнали без отдыха, и назад он не вернулся.",
+    "where": "двор у квартиры"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_echo_porch",
+   "card": {
+    "title": "Отзвук у конюшни: он гнал коня за уехавшей и плакал на дороге",
+    "type": "echo"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love",
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_courier",
+   "card": {
+    "title": "Голос во дворе: привезли записку, дама уехала ночью",
+    "type": "sound"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love",
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_cups",
+   "card": {
+    "title": "Стаканы на шнурках у кислого источника, рядом костыли больных",
+    "type": "object",
+    "desc": "Над тёплой кислой водой висят стаканы на шнурках. Утром у источника пьют воду по рецепту доктора и сплетничают.",
+    "where": "галерея у источника"
+   },
+   "location": "loc-b",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "place",
+   "redHerringFor": [
+    "w0153"
+   ],
+   "phases": [
+    "morning",
+    "day",
+    "evening"
+   ],
+   "phaseText": "Галерея пуста, стаканы убраны на ночь. Их выставляют к питью с утра до вечера."
+  },
+  {
+   "id": "clue.c6_list",
+   "card": {
+    "title": "Листок приезжих: офицер из столицы, княгиня с дочерью из Москвы",
+    "type": "text",
+    "desc": "Листок приезжих на воды за май. Из столицы офицер, переведённый в армейский полк, на квартиру у подошвы горы. Из Москвы княгиня с дочерью.",
+    "where": "галерея у источника"
+   },
+   "location": "loc-b",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place",
+    "slot.occupation"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_ban",
+   "card": {
+    "title": "Объявление на колонне: поединки запрещены, виновных разжалуют",
+    "type": "text",
+    "desc": "Объявление. Господам офицерам напоминается: поединки запрещены законом, виновные будут разжалованы в солдаты.",
+    "where": "галерея у источника"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.duel"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_echo_spring",
+   "card": {
+    "title": "Отзвук у источника: юнкер в солдатской шинели и московская барышня",
+    "type": "echo"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.rival"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "rival"
+  },
+  {
+   "id": "clue.c6_carve",
+   "card": {
+    "title": "В гроте вырезан год 1837",
+    "type": "text",
+    "desc": "Вырезано ножом: 1837, а под годом чьи-то буквы, стёртые ладонью.",
+    "where": "грот в скале"
+   },
+   "location": "loc-b",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.era"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_veil",
+   "card": {
+    "title": "На скамье в гроте забыта шляпка с густой вуалью",
+    "type": "object",
+    "desc": "На скамье забыта соломенная шляпка с густой тёмной вуалью. Под такой вуалью лица не узнать.",
+    "where": "грот в скале"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0180"
+   ]
+  },
+  {
+   "id": "clue.c6_echo_grotto",
+   "card": {
+    "title": "Отзвук в гроте: замужняя дама всё ещё любит его",
+    "type": "echo"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "love"
+  },
+  {
+   "id": "clue.c6_niche",
+   "card": {
+    "title": "Записка в глубине грота: муж увозит её на другие воды",
+    "type": "object",
+    "desc": "Записка женской рукой, без подписи: муж увозит меня на другие воды, приезжай туда, я буду ждать.",
+    "where": "грот в скале"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_ballbill",
+   "card": {
+    "title": "Афиша бала по подписке: музыка полкового оркестра",
+    "type": "text",
+    "desc": "Сегодня в зале большой бал для приезжих, вход по билетам. Играет полковой оркестр. Польский, вальс, мазурка, котильон.",
+    "where": "зал ресторации"
+   },
+   "location": "loc-c",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_glove",
+   "card": {
+    "title": "Маленькая бальная перчатка, обронённая во время мазурки",
+    "type": "object",
+    "desc": "Белая бальная перчатка, совсем маленькая. Её обронили во время мазурки.",
+    "where": "зал ресторации"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_carnet",
+   "card": {
+    "title": "Бальная книжечка: мазурка трижды за одним кавалером",
+    "type": "object",
+    "desc": "Бальная книжечка с костяной обложкой. Мазурка записана трижды подряд за одним и тем же кавалером.",
+    "where": "зал ресторации"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_carnet_back",
+   "card": {
+    "title": "На обороте книжечки: он танцует из жалости или смеётся?",
+    "type": "object",
+    "desc": "На последнем листке карандашом, девичьей рукой: он танцует со мной из жалости или смеётся надо мной?",
+    "where": "зал ресторации"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love",
+    "slot.character"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_stands",
+   "card": {
+    "title": "Пюпитры полкового оркестра: в городе стоят войска",
+    "type": "object",
+    "desc": "Пюпитры и стулья полкового оркестра. На балах здесь играют военные музыканты.",
+    "where": "зал ресторации"
+   },
+   "location": "loc-c",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.era"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_echo_hall",
+   "card": {
+    "title": "Отзвук в зале: он выручил барышню на балу, а теперь мучает",
+    "type": "echo"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_chalk",
+   "card": {
+    "title": "Мелом на сукне: у колонии в 4.30, пистолеты мои",
+    "type": "text",
+    "desc": "Мелом на сукне: у колонии в 4.30. Со мной двое. Пистолеты мои.",
+    "where": "задний номер"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.duel"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_echo_plot",
+   "card": {
+    "title": "Отзвук за столом: сговор, чтобы пистолет приезжего был без пули",
+    "type": "echo"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.duel",
+    "slot.rival"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "duel"
+  },
+  {
+   "id": "clue.c6_bottles",
+   "card": {
+    "title": "Пустые бутылки: здесь пили за то, чтобы проучить приезжего",
+    "type": "object",
+    "desc": "Пустые бутылки из-под шампанского и красного вина. Пили много и за что-то одно.",
+    "where": "задний номер"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.rival"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_epaulettes",
+   "card": {
+    "title": "Новые эполеты в картонке: юнкера только что произвели",
+    "type": "object",
+    "desc": "Открытая картонка, в ней новенькие золотые эполеты. Их только что прислали из мастерской.",
+    "where": "задний номер"
+   },
+   "location": "loc-c",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.rival"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "rival"
+  },
+  {
+   "id": "clue.c6_greatcoat",
+   "card": {
+    "title": "Толстая солдатская шинель, которую носили с гордостью",
+    "type": "object",
+    "desc": "Толстая серая солдатская шинель брошена на стул. Её хозяин носил её с гордостью, будто это знак особой судьбы.",
+    "where": "задний номер"
+   },
+   "location": "loc-c",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.rival"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0121"
+   ]
+  },
+  {
+   "id": "clue.c6_window_voice",
+   "card": {
+    "title": "Девичий голос за окном: он смеётся надо всеми и надо мной",
+    "type": "sound"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_shawls",
+   "card": {
+    "title": "С балкона замужней дамы свисают связанные шали",
+    "type": "object",
+    "desc": "С балкона второго этажа свисают две шали, связанные узлом. По ним ночью кто-то спускался вниз.",
+    "where": "сад под балконами"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "love"
+  },
+  {
+   "id": "clue.c6_prints",
+   "card": {
+    "title": "Следы сапог от балкона к калитке: за кем-то гнались",
+    "type": "object",
+    "desc": "От клумбы под балконом к калитке ведут следы сапог. Кто-то бежал, а за ним гнались.",
+    "where": "сад под балконами"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_echo_garden",
+   "card": {
+    "title": "Отзвук в саду: его поймать не смогли и решили оклеветать",
+    "type": "echo"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.rival",
+    "slot.duel"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_album",
+   "card": {
+    "title": "Стихи в альбоме барышни с подписью: солдат",
+    "type": "text",
+    "desc": "В альбоме, крупным почерком: стихи о том, что под грубой серой шинелью бьётся благородное сердце. Подпись: солдат.",
+    "where": "гостиная"
+   },
+   "location": "loc-d",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.rival"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_byron",
+   "card": {
+    "title": "На рояле томик английского поэта, модного в эти годы",
+    "type": "object",
+    "desc": "На рояле томик стихов английского поэта, с закладкой. Сейчас его читают все барышни.",
+    "where": "гостиная"
+   },
+   "location": "loc-d",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.era"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0101"
+   ]
+  },
+  {
+   "id": "clue.c6_echo_salon",
+   "card": {
+    "title": "Отзвук у пяльцев: мать барышни ждёт от него предложения",
+    "type": "echo"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_carafe",
+   "card": {
+    "title": "Графин кислой воды и рецепт: пить у источника по утрам",
+    "type": "object",
+    "desc": "Графин с кислой водой и рецепт: пить у источника по утрам, вечером ванны.",
+    "where": "гостиная"
+   },
+   "location": "loc-d",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_doctor",
+   "card": {
+    "title": "Записка доктора: он умён, насмешлив и ко всему равнодушен",
+    "type": "object",
+    "desc": "Записка доктора к хозяйке дома: про приезжего офицера в городе ходят нехорошие слухи, а сам он, кажется, ко всему равнодушен.",
+    "where": "гостиная"
+   },
+   "location": "loc-d",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.character",
+    "slot.occupation"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_rock",
+   "card": {
+    "title": "Ножом по камню в ущелье: всё испробовал, осталась одна скука",
+    "type": "text",
+    "desc": "Ножом по камню: всё на свете испробовал, и осталась одна скука",
+    "where": "дорога в ущелье"
+   },
+   "location": "loc-e",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.character"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "ennui"
+  },
+  {
+   "id": "clue.c6_colony",
+   "card": {
+    "title": "Вдали домики немецкой колонии у скалы",
+    "type": "object",
+    "desc": "Вдали белые домики немецкой колонии. Отсюда до скалы рукой подать.",
+    "where": "дорога в ущелье"
+   },
+   "location": "loc-e",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "phases": [
+    "morning",
+    "day"
+   ],
+   "phaseText": "В темноте дальних домиков не видно. Колонию у скалы видно в ясный день."
+  },
+  {
+   "id": "clue.c6_echo_gorge",
+   "card": {
+    "title": "Отзвук у ручья: площадка над обрывом на шесть шагов",
+    "type": "echo"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.duel"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "duel"
+  },
+  {
+   "id": "clue.c6_shot",
+   "card": {
+    "title": "Выстрел и голоса со скалы: шесть шагов, стреляют по жребию",
+    "type": "sound"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.duel"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_paces",
+   "card": {
+    "title": "Мелом на камне: черта, шесть шагов от края",
+    "type": "text",
+    "desc": "Мелом на камне черта. Шесть шагов отмерено от края.",
+    "where": "площадка над обрывом"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.duel"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0135"
+   ]
+  },
+  {
+   "id": "clue.c6_edge",
+   "card": {
+    "title": "Площадка над пропастью: упавший не уцелеет",
+    "type": "object",
+    "desc": "Площадка обрывается в пропасть. Внизу острые камни: упавший не уцелеет, а найти его будет трудно.",
+    "where": "площадка над обрывом"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.duel",
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_cap",
+   "card": {
+    "title": "Офицерская фуражка у самого края обрыва",
+    "type": "object",
+    "desc": "Офицерская фуражка лежит у самого края. Её владелец упал вниз.",
+    "where": "площадка над обрывом"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate",
+    "slot.rival"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_wad",
+   "card": {
+    "title": "Пыжи на камне: пистолеты заряжали здесь же",
+    "type": "object",
+    "desc": "Смятые бумажные пыжи. Пистолеты заряжали здесь же, на камне.",
+    "where": "площадка над обрывом"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate",
+    "slot.duel"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "fate"
+  },
+  {
+   "id": "clue.c6_echo_cliff",
+   "card": {
+    "title": "Отзвук на скале: он знал, что его пистолет пуст, и ждал признания",
+    "type": "echo"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.duel",
+    "slot.character"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_beshmet",
+   "card": {
+    "title": "В заколоченном сундучке шёлковый бешмет, бусы и прядь чёрных волос",
+    "type": "object",
+    "desc": "Шёлковый бешмет, бусы, маленькие туфли и прядь чёрных волос в платке. Вещи горской девушки, бережно сложенные.",
+    "where": "комната в крепости"
+   },
+   "location": "loc-f",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0112"
+   ]
+  },
+  {
+   "id": "clue.c6_echo_fort",
+   "card": {
+    "title": "Отзвук в крепости: дочь князя увезли, а ему скоро стало скучно",
+    "type": "echo"
+   },
+   "location": "loc-f",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love",
+    "slot.character"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_fort_wall",
+   "card": {
+    "title": "Углём на стене крепости: четыре месяца по дням",
+    "type": "text",
+    "desc": "Углём на стене палочки по дням. Четыре месяца, потом перестали считать.",
+    "where": "комната в крепости"
+   },
+   "location": "loc-f",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_cannon",
+   "card": {
+    "title": "Пушка на валу смотрит на горы: здесь идёт война",
+    "type": "object",
+    "desc": "Старая чугунная пушка смотрит на горы. Здесь стреляют не только на учениях.",
+    "where": "крепостной вал"
+   },
+   "location": "loc-f",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.era"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0102"
+   ]
+  },
+  {
+   "id": "clue.c6_order",
+   "card": {
+    "title": "Приказ: офицера с вод за происшествие перевести в крепость",
+    "type": "text",
+    "desc": "Приказ. Офицера, прибывшего с вод, за известное происшествие перевести в крепость за рекой.",
+    "where": "крепостной вал"
+   },
+   "location": "loc-f",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "fate"
+  },
+  {
+   "id": "clue.c6_grave",
+   "card": {
+    "title": "Камень у реки: полумесяц, а рядом крест",
+    "type": "text",
+    "desc": "На камне вырезан полумесяц, а рядом крест",
+    "where": "крепостной вал"
+   },
+   "location": "loc-f",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love",
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_echo_rampart",
+   "card": {
+    "title": "Отзвук у будки: спор о судьбе в казачьей станице",
+    "type": "echo"
+   },
+   "location": "loc-f",
+   "group": "intent",
+   "profileSlots": [
+    "slot.character",
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0127"
+   ]
+  },
+  {
+   "id": "clue.c6_persia",
+   "card": {
+    "title": "Подорожная в Персию, спрятанная под печью",
+    "type": "object",
+    "desc": "Подорожная на офицерское имя: выдана для поездки в Персию. Бумага новая, печать свежая.",
+    "where": "комната в крепости"
+   },
+   "location": "loc-f",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c6_scrap_hour",
+   "card": {
+    "title": "Клочок: «ящик с пистолетами в задней комнате ресторации; час встречи, что записан мелом на сукне»",
+    "type": "text",
+    "desc": "Под кустом у дорожки клочок бумаги, сложенный вдвое.",
+    "where": "сад под балконами"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [],
+   "provenance": "fiction_consistent",
+   "sourceRef": "invented",
+   "chain": true
+  },
+  {
+   "id": "clue.c6_unloaded",
+   "card": {
+    "title": "Один пистолет без пули: заговор против приезжего офицера",
+    "type": "object",
+    "desc": "Шомпол во втором стволе уходит до самого дна: пороха там на донышке, а пули нет. Первый заряжен по всем правилам. Кому-то предназначен пустой. Он…",
+    "where": "задний номер"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.duel"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "chain": true
+  },
+  {
+   "id": "clue.c6_scrap_word",
+   "card": {
+    "title": "Клочок: «дорожный сундук в квартире; последнее слово, вырезанное на камне в ущелье»",
+    "type": "text",
+    "desc": "У входа в грот на камнях клочок бумаги, придавленный галькой.",
+    "where": "грот в скале"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [],
+   "provenance": "fiction_consistent",
+   "sourceRef": "invented",
+   "chain": true
+  },
+  {
+   "id": "clue.c6_journal",
+   "card": {
+    "title": "Тетрадь: журнал, где хозяин разбирает себя без жалости",
+    "type": "object",
+    "desc": "Толстая тетрадь, исписанная ровным почерком. Хозяин записывает каждый свой шаг и каждую мысль и судит себя строже любого судьи: признаёт, что губит…",
+    "where": "комната с видом на горы"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.character"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "chain": true
+  }
+ ],
+ "observations": [
+  {
+   "id": "obs.spa",
+   "card": {
+    "title": "Это горный курорт на кислых водах, куда съезжается общество из обеих столиц",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.place"
+   ]
+  },
+  {
+   "id": "obs.officer",
+   "card": {
+    "title": "Хозяин комнаты офицер из столицы, переведённый служить на Кавказ",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.occupation"
+   ]
+  },
+  {
+   "id": "obs.ennui",
+   "card": {
+    "title": "Ему всё скучно, и он без жалости разбирает самого себя",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.character"
+   ]
+  },
+  {
+   "id": "obs.love",
+   "card": {
+    "title": "Его любят замужняя дама и молодая барышня, а он играет их чувствами",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.love"
+   ]
+  },
+  {
+   "id": "obs.rival",
+   "card": {
+    "title": "Его соперник юнкер в солдатской шинели, влюблённый в ту же барышню",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.rival"
+   ]
+  },
+  {
+   "id": "obs.duel",
+   "card": {
+    "title": "Ему готовят дуэль на шести шагах с незаряженным пистолетом",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.duel"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+/* v1.0: each level has its own interface, keyed by case.json theme.id on <body data-theme>. The colours come from the
+   theme vars (applyTheme), the icons from web/themes/<id>/*.svg (tools/theme-icons.py). Labels stay in aria-label and the
+   tooltip; tap targets are at least 44 px. "archive" is the neutral look of the level list. */
+@font-face { font-family: "Cormorant"; font-weight: 600; src: url("../fonts/CormorantGaramond-SemiBold.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Oswald"; font-weight: 600; src: url("../fonts/Oswald-SemiBold.woff2") format("woff2"); font-display: swap; }
+
+/* ---------- icon buttons, common shape ---------- */
+#hud { background: none; }
+#hud::before { content: ""; position: absolute; inset: 0 0 auto 0; height: calc(100% + 6px); z-index: -1; pointer-events: none;
+  background: linear-gradient(180deg, var(--hud-bg, rgba(10,8,6,.7)), rgba(0,0,0,0)); }
+.hud-btn.ib { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-width: 52px; min-height: 52px; padding: 5px 7px 4px;
+  background: var(--btn-face, rgba(14,12,10,.7)); color: var(--btn-ink, #e6dccb); border: 1px solid color-mix(in srgb, var(--btn-ink, #e6dccb) 35%, transparent);
+  box-shadow: 0 2px 6px rgba(0,0,0,.35); transition: transform .18s cubic-bezier(.3,1.6,.5,1), box-shadow .2s, background .2s, filter .2s; -webkit-tap-highlight-color: transparent; }
+.hud-btn.ib .ico { display: block; width: 28px; height: 28px; background: center / contain no-repeat; transition: transform .25s; pointer-events: none; }
+.hud-btn.ib .lbl { font-size: .72rem; line-height: 1; letter-spacing: .02em; white-space: nowrap; pointer-events: none; }
+.hud-btn.ib .count { position: absolute; top: -6px; right: -6px; margin: 0; min-width: 20px; height: 20px; line-height: 20px; padding: 0 5px; border-radius: 10px; font-size: .74rem;
+  background: var(--acc, #b48d4f); color: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.5); }
+.hud-btn.ib:hover { transform: translateY(-2px); filter: brightness(1.08); box-shadow: 0 5px 12px rgba(0,0,0,.4), 0 0 0 2px var(--acc-glow, rgba(214,176,98,.5)); }
+.hud-btn.ib:hover .ico { transform: rotate(-6deg) scale(1.06); }
+.hud-btn.ib:active { transform: translateY(1px) scale(.96); filter: brightness(.94); }
+.hud-btn.ib:focus-visible { outline: 2px solid var(--acc, #b48d4f); outline-offset: 2px; }
+#verbs .hud-btn.ib { background: var(--btn-face, rgba(14,12,10,.78)); border-style: solid; }
+#verbs .hud-btn.ib.on { background: var(--acc, #b48d4f); color: #fff8ea; }
+#verbs .hud-btn.ib.on .ico { filter: brightness(0) invert(1); }
+@media (max-width: 640px) {
+  .hud-btn.ib { min-width: 46px; min-height: 46px; padding: 4px; }
+  .hud-btn.ib .lbl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .hud-btn.ib .ico { width: 30px; height: 30px; }
+  #hud-btns { gap: 6px; justify-content: flex-end; }
+  #btn-menu.hud-btn.ib { position: static; height: auto; min-height: 46px; padding: 4px; }
+  #where { padding-right: 0; }
+}
+@media (max-width: 380px) { .hud-btn.ib { min-width: 44px; min-height: 44px; } }
+@media (hover: none) { .hud-btn.ib:hover { transform: none; box-shadow: 0 2px 6px rgba(0,0,0,.35); } }
+body[data-theme="petersburg"] #btn-think .ico { background-image: url("../themes/petersburg/think.svg"); }
+body[data-theme="petersburg"] #btn-pocket .ico { background-image: url("../themes/petersburg/pocket.svg"); }
+body[data-theme="petersburg"] #btn-board .ico { background-image: url("../themes/petersburg/board.svg"); }
+body[data-theme="petersburg"] #btn-journal .ico { background-image: url("../themes/petersburg/journal.svg"); }
+body[data-theme="petersburg"] #btn-menu .ico { background-image: url("../themes/petersburg/menu.svg"); }
+body[data-theme="petersburg"] #btn-look .ico { background-image: url("../themes/petersburg/look.svg"); }
+body[data-theme="winter"] #btn-think .ico { background-image: url("../themes/winter/think.svg"); }
+body[data-theme="winter"] #btn-pocket .ico { background-image: url("../themes/winter/pocket.svg"); }
+body[data-theme="winter"] #btn-board .ico { background-image: url("../themes/winter/board.svg"); }
+body[data-theme="winter"] #btn-journal .ico { background-image: url("../themes/winter/journal.svg"); }
+body[data-theme="winter"] #btn-menu .ico { background-image: url("../themes/winter/menu.svg"); }
+body[data-theme="winter"] #btn-look .ico { background-image: url("../themes/winter/look.svg"); }
+body[data-theme="karenina"] #btn-think .ico { background-image: url("../themes/karenina/think.svg"); }
+body[data-theme="karenina"] #btn-pocket .ico { background-image: url("../themes/karenina/pocket.svg"); }
+body[data-theme="karenina"] #btn-board .ico { background-image: url("../themes/karenina/board.svg"); }
+body[data-theme="karenina"] #btn-journal .ico { background-image: url("../themes/karenina/journal.svg"); }
+body[data-theme="karenina"] #btn-menu .ico { background-image: url("../themes/karenina/menu.svg"); }
+body[data-theme="karenina"] #btn-look .ico { background-image: url("../themes/karenina/look.svg"); }
+body[data-theme="master"] #btn-think .ico { background-image: url("../themes/master/think.svg"); }
+body[data-theme="master"] #btn-pocket .ico { background-image: url("../themes/master/pocket.svg"); }
+body[data-theme="master"] #btn-board .ico { background-image: url("../themes/master/board.svg"); }
+body[data-theme="master"] #btn-journal .ico { background-image: url("../themes/master/journal.svg"); }
+body[data-theme="master"] #btn-menu .ico { background-image: url("../themes/master/menu.svg"); }
+body[data-theme="master"] #btn-look .ico { background-image: url("../themes/master/look.svg"); }
+
+/* ---------- Петербург: ink on grey paper, tags tied with string ---------- */
+body[data-theme="petersburg"] .hud-btn.ib { border-radius: 2px; border: 1px solid #5c4a36; clip-path: polygon(0 0, 100% 0, 100% 86%, 92% 100%, 0 100%);
+  background: linear-gradient(180deg, #e3d8bd, #cfc2a2); box-shadow: inset 0 0 0 3px rgba(255,255,255,.18), 0 2px 5px rgba(0,0,0,.45); }
+body[data-theme="petersburg"] #where { font-family: var(--serif); letter-spacing: .02em; }
+body[data-theme="petersburg"] #where #loc-name { border-bottom: 1px solid rgba(239,228,200,.5); }
+body[data-theme="petersburg"] .sub { background: rgba(26,22,16,.86); border-left: 3px solid #7f8f96; }
+body[data-theme="petersburg"] #sheet-card { border: 1px solid #5c4a36; box-shadow: 0 0 0 5px #dcd2bc, 0 0 0 6px #5c4a36, 0 10px 40px rgba(0,0,0,.6); }
+body[data-theme="petersburg"] .toast { border-left-color: #7f8f96; }
+
+/* ---------- Зимняя ночь: carved wood and red embroidery ---------- */
+body[data-theme="winter"] .hud-btn.ib { border-radius: 12px; border: 2px solid #7a1c14; background: radial-gradient(circle at 50% 30%, #fbf3dc, #e8d8b4); box-shadow: inset 0 0 0 2px #f6ecd2, inset 0 0 0 3px rgba(179,53,43,.45), 0 3px 6px rgba(40,15,5,.45); }
+body[data-theme="winter"] #hud::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 8px; pointer-events: none; background: url("../assets/ui/tx-rushnyk.webp") center / auto 100% repeat-x; opacity: .9; }
+body[data-theme="winter"] #where { font-family: "Kurale", var(--serif); color: #3a1a10; text-shadow: none; background: rgba(240,230,208,.9); padding: 4px 10px; margin-top: 4px; border-bottom: 2px solid #b3352b; align-self: flex-start; }
+body[data-theme="winter"] #where #clock { color: #7a1c14; }
+body[data-theme="winter"] .sub { background: rgba(240,230,208,.94); color: #3a1a10; border-bottom: 3px solid #b3352b; }
+body[data-theme="winter"] .sub .who { color: #7a1c14; }
+body[data-theme="winter"] .sub.echo, body[data-theme="winter"] .sub.thought, body[data-theme="winter"] .sub.world { color: #4a2a1a; background: rgba(232,220,196,.94); }
+body[data-theme="winter"] .toast { border-left-color: #b3352b; }
+
+/* ---------- Каренина: green velvet, gilt cameo frames, the lorgnette ---------- */
+body[data-theme="karenina"] { --serif-head: "Cormorant", var(--serif); --head: "Cormorant", var(--serif); }
+body[data-theme="karenina"] #hud::before { background: linear-gradient(180deg, rgba(20,34,28,.92), rgba(20,34,28,.55) 70%, rgba(20,34,28,0)), url("../assets/ui/tx-damask.webp") 0 0 / 260px auto; -webkit-mask: linear-gradient(180deg, #000 55%, transparent); mask: linear-gradient(180deg, #000 55%, transparent); }
+body[data-theme="karenina"] .hud-btn.ib { border-radius: 50% / 46%; min-width: 56px; border: 1.5px solid #c8a45a; background: radial-gradient(ellipse at 50% 35%, #2b4a3c, #15281f 80%);
+  box-shadow: inset 0 0 0 3px #15281f, inset 0 0 0 4px rgba(232,207,138,.55), 0 3px 8px rgba(0,0,0,.55); color: #e8cf8a; }
+body[data-theme="karenina"] .hud-btn.ib .lbl { font-family: "Cormorant", var(--serif); font-weight: 600; font-size: .8rem; }
+body[data-theme="karenina"] .hud-btn.ib:hover { box-shadow: inset 0 0 0 3px #15281f, inset 0 0 0 4px #e8cf8a, 0 0 14px rgba(230,200,120,.55); }
+body[data-theme="karenina"] #where { font-family: "Cormorant", var(--serif); font-weight: 600; font-size: 1.1rem; color: #f3e7c6; letter-spacing: .03em; }
+body[data-theme="karenina"] #where #loc-name::before { content: "❦ "; color: #c8a45a; }
+body[data-theme="karenina"] .sub { background: rgba(20,34,28,.9); color: #f3e7c6; border: 1px solid rgba(200,164,90,.55); border-radius: 2px; box-shadow: inset 0 0 0 3px rgba(20,34,28,.9), inset 0 0 0 4px rgba(200,164,90,.25); }
+body[data-theme="karenina"] .sub .who { color: #c8a45a; font-variant: small-caps; }
+body[data-theme="karenina"] #sheet-card { background-color: #efe6d2; border: 2px solid #c8a45a; box-shadow: 0 0 0 6px #1d2a22, 0 0 0 7px #c8a45a, 0 12px 44px rgba(0,0,0,.65); }
+body[data-theme="karenina"] #sheet h2, body[data-theme="karenina"] #sheet h3 { font-family: "Cormorant", var(--serif); font-weight: 600; color: #6d1f2a; }
+body[data-theme="karenina"] .j-tab.on, body[data-theme="karenina"] .tab.on { background: #6d1f2a; color: #f3e7c6; }
+body[data-theme="karenina"] .toast { border-left-color: #6d1f2a; background: #efe6d2; }
+.bag-karenina .bag-flap { background-image: linear-gradient(rgba(20,34,28,.35), rgba(20,34,28,.7)), url("../assets/ui/tx-damask.webp"); border-bottom: 2px solid #c8a45a; }
+.bag-karenina .bag-flap b { font-family: "Cormorant", var(--serif); font-weight: 600; color: #e8cf8a; }
+.bag-karenina .bag-bed { background: radial-gradient(ellipse at 50% 15%, rgba(255,230,180,.16), rgba(0,0,0,.5) 85%), repeating-linear-gradient(135deg, #3b1a20 0 3px, #33161b 3px 6px); box-shadow: inset 0 10px 24px rgba(0,0,0,.65); }
+.bag-karenina .bi .tlbl { color: #f3e7c6; text-shadow: 0 1px 2px #000; }
+.board.theme-karenina .cork, .board.theme-karenina .cork-inner { background: url("../assets/ui/tx-baize.webp") 0 0 / 420px auto repeat, #1f3a2e; }
+.board.theme-karenina .cork { border-image: none; border: 14px solid #3a2414; box-shadow: inset 0 0 0 2px #c8a45a, inset 0 0 0 5px #3a2414, 0 8px 24px rgba(0,0,0,.5); }
+.board.theme-karenina .cork::after { background: radial-gradient(ellipse at 50% 0%, rgba(255,225,160,.2), transparent 55%), radial-gradient(ellipse at 50% 50%, transparent 50%, rgba(5,12,8,.6) 100%); }
+.board.theme-karenina .pin { background: radial-gradient(circle at 35% 30%, #fff1c4, #c8a45a 45%, #6b4e1c); }
+
+/* ---------- Полнолуние: 1930s poster, black and red slabs, a yellow moon ---------- */
+body[data-theme="master"] { --head: "Oswald", sans-serif; }
+body[data-theme="master"] #hud::before { background: linear-gradient(180deg, rgba(14,15,20,.94), rgba(14,15,20,.6) 70%, rgba(14,15,20,0)); }
+body[data-theme="master"] #hud::after { content: ""; position: absolute; left: 0; top: 0; width: 38%; height: 5px; background: #d23a2a; pointer-events: none; transform: skewX(-30deg); transform-origin: 0 0; }
+body[data-theme="master"] .hud-btn.ib { border-radius: 0; border: 2px solid #141518; background: #e8e2d4; color: #141518; box-shadow: 4px 4px 0 #d23a2a; }
+body[data-theme="master"] .hud-btn.ib .lbl { font-family: "Oswald", sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; font-size: .66rem; }
+body[data-theme="master"] .hud-btn.ib:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 #d23a2a; }
+body[data-theme="master"] .hud-btn.ib:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 #d23a2a; }
+body[data-theme="master"] .hud-btn.ib .count { border-radius: 0; background: #d23a2a; }
+body[data-theme="master"] #verbs .hud-btn.ib.on { background: #d23a2a; color: #fff; box-shadow: 4px 4px 0 #e9c46a; }
+body[data-theme="master"] #where { font-family: "Oswald", sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: #efe8d6; }
+body[data-theme="master"] #where #clock { color: #e9c46a; }
+body[data-theme="master"] .sub { background: rgba(14,15,20,.92); color: #efe8d6; border-left: 6px solid #d23a2a; }
+body[data-theme="master"] .sub .who { color: #e9c46a; font-family: "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .06em; }
+body[data-theme="master"] #sheet-card { background: #e8e2d4 url("../assets/ui/tx-paper30.webp") center / cover; border: 3px solid #141518; box-shadow: 10px 10px 0 #d23a2a, 0 12px 44px rgba(0,0,0,.6); }
+body[data-theme="master"] #sheet h2, body[data-theme="master"] #sheet h3 { font-family: "Oswald", sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: #141518; }
+body[data-theme="master"] .j-tab, body[data-theme="master"] .tab { border-radius: 0; }
+body[data-theme="master"] .j-tab.on, body[data-theme="master"] .tab.on { background: #141518; color: #e9c46a; }
+body[data-theme="master"] .toast { border-left: 6px solid #d23a2a; border-radius: 0; }
+.bag-master .bag-flap { background: #141518; border-bottom: 5px solid #d23a2a; }
+.bag-master .bag-flap b { font-family: "Oswald", sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: #e9c46a; }
+.bag-master .bag-bed { background: radial-gradient(ellipse at 50% 15%, rgba(255,240,200,.12), rgba(0,0,0,.5) 85%), repeating-linear-gradient(0deg, #3a2a20 0 2px, #33251c 2px 4px); box-shadow: inset 0 10px 24px rgba(0,0,0,.65); }
+.bag-master .bi .tlbl { color: #efe8d6; text-shadow: 0 1px 2px #000; }
+.board.theme-master .cork, .board.theme-master .cork-inner { background: url("../assets/ui/tx-plaster.webp") 0 0 / 460px auto repeat, #8f8a80; }
+.board.theme-master .cork { border-image: none; border: 12px solid #141518; box-shadow: inset 0 0 0 3px #d23a2a, 0 8px 24px rgba(0,0,0,.5); }
+.board.theme-master .cork::after { background: radial-gradient(ellipse at 75% 0%, rgba(233,196,106,.22), transparent 50%), radial-gradient(ellipse at 50% 50%, transparent 50%, rgba(8,10,20,.6) 100%); }
+.board.theme-master .pin { background: radial-gradient(circle at 35% 30%, #ff9a8a, #d23a2a 45%, #6a140c); border-radius: 0; }
+
+/* ---------- the level list: neutral archive ---------- */
+body[data-theme="archive"] .start-bg { filter: brightness(.25) grayscale(.6) blur(2px); }
+body[data-theme="archive"] .case-card { background: rgba(18,17,16,.72); border-color: rgba(220,214,204,.28); }
+body[data-theme="archive"] .case-card:hover, body[data-theme="archive"] .case-card:focus-visible { border-color: rgba(220,214,204,.7); background: rgba(30,28,26,.8); }

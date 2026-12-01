@@ -1,0 +1,161 @@
+{
+ "schemaVersion": 2,
+ "sounds": [
+  {
+   "id": "audio.echo_table",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c5_echo_table",
+   "who": "Голоса за столом",
+   "lines": [
+    "(шлепок карт, хриплый смех)",
+    "...новый старик всех жалеет. Каждому подберёт словечко, мягкое, как стелька...",
+    "...а мне его жалость не нужна. Скажи как есть, а я уж сам разберусь."
+   ]
+  },
+  {
+   "id": "audio.echo_curtain",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c5_echo_curtain",
+   "who": "Слабый женский голос за занавеской",
+   "lines": [
+    "(тяжёлый кашель)",
+    "...дедушка, а там, после, меня никто не будет мучить?..",
+    "...говоришь, отдохну там. Хорошо бы. Я за всю жизнь ни разу не отдыхала."
+   ]
+  },
+  {
+   "id": "audio.echo_organ",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c5_echo_organ",
+   "who": "Голоса в трактире",
+   "lines": [
+    "(шарманка тянет тюремную песню)",
+    "...ночлежный актёр опять плачет, стихи вспоминает и не может вспомнить...",
+    "...говорит, старик ему сказал: есть лечебница для пьющих, даром лечат. Вылечится и опять на сцену."
+   ]
+  },
+  {
+   "id": "audio.echo_door",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c5_echo_door",
+   "who": "Голоса за дверью",
+   "lines": [
+    "(злой шёпот, звякают ключи)",
+    "...опять вниз бегала? Я всё вижу, мне всё видно...",
+    "...отстань ты. Лучше масла в лампадку подлей, раз ты такой святой."
+   ]
+  },
+  {
+   "id": "audio.echo_plot",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c5_echo_plot",
+   "who": "Шёпот хозяйки за портьерой",
+   "lines": [
+    "(шорох, быстрый горячий шёпот)",
+    "...избавь меня от него. Денег дам, и сестру отдам за тебя, только освободи...",
+    "...ты ловкий, у тебя получится. А я потом тебя выручу, вот увидишь."
+   ]
+  },
+  {
+   "id": "audio.echo_bench",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c5_echo_bench",
+   "who": "Голоса на лавке",
+   "lines": [
+    "(шелест бурьяна)",
+    "...уходи ты отсюда, парень, и девушку забери. В дальний край ступай, там земли много и рабочие руки нужны...",
+    "...а за меня не держись. Я везде только мимо прохожу."
+   ]
+  },
+  {
+   "id": "audio.echo_waste",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c5_echo_waste",
+   "who": "Голоса на пустыре",
+   "lines": [
+    "(ветер в бурьяне, далёкая гармонь)",
+    "...а старик где? Во время драки тут вертелся, а потом как сквозь землю...",
+    "...ушёл ночью. Ему что, он прохожий. А нам тут оставаться."
+   ]
+  },
+  {
+   "id": "audio.echo_cell",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c5_echo_cell",
+   "who": "Голос из-за стены камеры",
+   "lines": [
+    "(капает вода с потолка)",
+    "...сам виноват, знаю. Она меня подбивала, а я и рад был сорваться...",
+    "...а старик говорил: бери девушку, уходи, начни заново. Не успел я."
+   ]
+  },
+  {
+   "id": "audio.echo_road",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c5_echo_road",
+   "who": "Старческий голос на дороге",
+   "lines": [
+    "(далёкий колокол, ветер над полем)",
+    "...пойду дальше. Там тоже люди, тоже маются, и им кто-нибудь нужен...",
+    "...я никого не обманывал, я жалел. Кому от веры легче, тому и ладно."
+   ]
+  }
+ ],
+ "sfx": [
+  "sfx.steps",
+  "sfx.wind",
+  "sfx.drawer",
+  "sfx.paper",
+  "sfx.door",
+  "sfx.knock",
+  "sfx.bells",
+  "sfx.fire",
+  "sfx.creak"
+ ],
+ "ambience": [
+  "amb.cellar",
+  "amb.waste",
+  "amb.street",
+  "amb.tavern",
+  "amb.room",
+  "amb.yard",
+  "amb.clinic",
+  "amb.night"
+ ]
+}

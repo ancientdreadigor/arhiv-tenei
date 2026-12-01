@@ -1,0 +1,770 @@
+{
+ "schemaVersion": 2,
+ "accept": {
+  "slot.era": {
+   "stems": [
+    {
+     "n": 8,
+     "h": "46a84b2e28d87b19"
+    },
+    {
+     "n": 9,
+     "h": "633233a50056beb8"
+    },
+    {
+     "n": 5,
+     "h": "640456ac4d7b5b62"
+    },
+    {
+     "n": 10,
+     "h": "546930715dc893ba"
+    },
+    {
+     "n": 6,
+     "h": "c1a4b551c7f185cc"
+    },
+    {
+     "n": 9,
+     "h": "a92ed3bbb4cc4d23"
+    },
+    {
+     "n": 6,
+     "h": "c1a48baa57e021f0"
+    }
+   ],
+   "numbers": [
+    [
+     1762,
+     1796
+    ],
+    [
+     18,
+     18
+    ]
+   ]
+  },
+  "slot.place": {
+   "stems": [
+    {
+     "n": 8,
+     "h": "ba1f0b490ff78b4e"
+    },
+    {
+     "n": 6,
+     "h": "6193e5d3a4b2db9e"
+    },
+    {
+     "n": 6,
+     "h": "65a6c0c876179119"
+    },
+    {
+     "n": 7,
+     "h": "109322f36fd388b6"
+    },
+    {
+     "n": 5,
+     "h": "4f14c27779d8199a"
+    },
+    {
+     "n": 4,
+     "h": "fd6f1d6dcf820d55"
+    },
+    {
+     "n": 6,
+     "h": "1a569adf22ec5f83"
+    },
+    {
+     "n": 5,
+     "h": "d8310fff94a26710"
+    },
+    {
+     "n": 5,
+     "h": "39a009b4af3a1063"
+    },
+    {
+     "n": 6,
+     "h": "211135b1cb1a3332"
+    }
+   ]
+  },
+  "slot.season": {
+   "stems": [
+    {
+     "n": 3,
+     "h": "cb5b44fd55e60591"
+    },
+    {
+     "n": 4,
+     "h": "f4f53447155ee981"
+    },
+    {
+     "n": 7,
+     "h": "1bc603ab2d7f4a42"
+    },
+    {
+     "n": 5,
+     "h": "5c84c8a91155f432"
+    },
+    {
+     "n": 5,
+     "h": "7e54293a426d1290"
+    },
+    {
+     "n": 5,
+     "h": "21ba80564ec114d0"
+    },
+    {
+     "n": 5,
+     "h": "fc55d269d979071c"
+    },
+    {
+     "n": 5,
+     "h": "9c2c068cfc361853"
+    },
+    {
+     "n": 4,
+     "h": "1b80f923e273125b"
+    }
+   ]
+  },
+  "slot.occupation": {
+   "stems": [
+    {
+     "n": 4,
+     "h": "b2349d0ea9025414"
+    },
+    {
+     "n": 6,
+     "h": "952e3de74e1c5929"
+    },
+    {
+     "n": 5,
+     "h": "7f71bc09f7ae15c9"
+    },
+    {
+     "n": 7,
+     "h": "5d2b6e4ca37342e7"
+    },
+    {
+     "n": 6,
+     "h": "7f67c3ec165bd7e7"
+    },
+    {
+     "n": 7,
+     "h": "cc363d6a7d85bbe1"
+    },
+    {
+     "n": 8,
+     "h": "8619e351c6915ef0"
+    }
+   ]
+  },
+  "slot.estate": {
+   "stems": [
+    {
+     "n": 5,
+     "h": "3ba3de5bf6717736"
+    },
+    {
+     "n": 5,
+     "h": "bfd4fff7f48ef7ad"
+    },
+    {
+     "n": 8,
+     "h": "f93c99fdc598d203"
+    },
+    {
+     "n": 5,
+     "h": "4f1d9630c283a80e"
+    },
+    {
+     "n": 9,
+     "h": "04090be47b71bdc7"
+    },
+    {
+     "n": 8,
+     "h": "384924db372b0286"
+    },
+    {
+     "n": 6,
+     "h": "62944c31fecec5f7"
+    },
+    {
+     "n": 7,
+     "h": "e84498b3c2f5f8b7"
+    }
+   ]
+  },
+  "slot.goal": {
+   "stems": [
+    {
+     "n": 7,
+     "h": "8c77e34695ac125a"
+    },
+    {
+     "n": 7,
+     "h": "ebbc417395e54653"
+    },
+    {
+     "n": 6,
+     "h": "a73c166885dcd392"
+    },
+    {
+     "n": 4,
+     "h": "d915a0d2eae65b43"
+    },
+    {
+     "n": 4,
+     "h": "03efd421b02a5e6e"
+    },
+    {
+     "n": 4,
+     "h": "36fe2cae3b30f1a5"
+    },
+    {
+     "n": 4,
+     "h": "695a8078adbe1602"
+    },
+    {
+     "n": 5,
+     "h": "d94e1ca246a88462"
+    },
+    {
+     "n": 6,
+     "h": "10e18f354c3906aa"
+    },
+    {
+     "n": 6,
+     "h": "793dfd090447f1fa"
+    },
+    {
+     "n": 8,
+     "h": "b5aebef88273af9e"
+    }
+   ]
+  },
+  "slot.obstacle": {
+   "stems": [
+    {
+     "n": 5,
+     "h": "29d1dc9255acc5ca"
+    },
+    {
+     "n": 6,
+     "h": "d0b4a9a92bf2f6d1"
+    },
+    {
+     "n": 6,
+     "h": "90e584a4f93a1bd2"
+    },
+    {
+     "n": 6,
+     "h": "0e4536d645c3d591"
+    },
+    {
+     "n": 5,
+     "h": "d03a92bda0630228"
+    },
+    {
+     "n": 5,
+     "h": "33eef0e927cb7335"
+    },
+    {
+     "n": 8,
+     "h": "bc52ba9b2a5e6c43"
+    },
+    {
+     "n": 4,
+     "h": "5c8f8f7527da3987"
+    },
+    {
+     "n": 6,
+     "h": "2dad7c95c4af37bf"
+    }
+   ]
+  },
+  "slot.helper": {
+   "stems": [
+    {
+     "n": 4,
+     "h": "5c8f8f7527da3987"
+    },
+    {
+     "n": 4,
+     "h": "018d74c3bbaa1b84"
+    },
+    {
+     "n": 6,
+     "h": "2dad7c95c4af37bf"
+    },
+    {
+     "n": 3,
+     "h": "cfd8f05b0ca35c7a"
+    },
+    {
+     "n": 6,
+     "h": "04f310a1f02f2c84"
+    },
+    {
+     "n": 5,
+     "h": "4727703516a41dfd"
+    },
+    {
+     "n": 7,
+     "h": "146ca28386ec732a"
+    },
+    {
+     "n": 6,
+     "h": "fc507d447713e264"
+    },
+    {
+     "n": 5,
+     "h": "a01d78cbd7b05ec1"
+    }
+   ]
+  },
+  "slot.journey": {
+   "stems": [
+    {
+     "n": 9,
+     "h": "03339e966067c905"
+    },
+    {
+     "n": 6,
+     "h": "ac9cb407f09ee39a"
+    },
+    {
+     "n": 6,
+     "h": "c1a4b551c7f185cc"
+    },
+    {
+     "n": 6,
+     "h": "9d6d1f86d878d89d"
+    },
+    {
+     "n": 4,
+     "h": "8aa50c790e983e52"
+    },
+    {
+     "n": 5,
+     "h": "918108d1fe39191e"
+    },
+    {
+     "n": 5,
+     "h": "5b887c45f13c0cbc"
+    },
+    {
+     "n": 5,
+     "h": "3e9f5f32da1e0876"
+    },
+    {
+     "n": 5,
+     "h": "b4693b9d3b0ca373"
+    }
+   ]
+  },
+  "slot.character": {
+   "stems": [
+    {
+     "n": 5,
+     "h": "365f36fa781e4c5b"
+    },
+    {
+     "n": 5,
+     "h": "5336d251a94ab18b"
+    },
+    {
+     "n": 4,
+     "h": "2df1478a0ab0c0ac"
+    },
+    {
+     "n": 5,
+     "h": "4e82fea7dcc29a5b"
+    },
+    {
+     "n": 5,
+     "h": "c34c5e952e148aec"
+    },
+    {
+     "n": 9,
+     "h": "c82e82c6eb27d52e"
+    },
+    {
+     "n": 5,
+     "h": "10840ae214152351"
+    },
+    {
+     "n": 9,
+     "h": "4a213e89d7dd057f"
+    },
+    {
+     "n": 4,
+     "h": "a0234e07b5d65f2f"
+    },
+    {
+     "n": 5,
+     "h": "02df13bba75c0d5e"
+    },
+    {
+     "n": 4,
+     "h": "730cb04d43fd1565"
+    }
+   ]
+  }
+ },
+ "slots": [
+  {
+   "id": "slot.era",
+   "label": "Время",
+   "placeholder": "например, век или царствование",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.coin",
+     "clue.coin_monogram",
+     "clue.zaporozh_pipe",
+     "clue.illumination",
+     "clue.echo_court",
+     "obs.empress"
+    ]
+   },
+   "question": "Какое время? Век, царствование."
+  },
+  {
+   "id": "slot.place",
+   "label": "Край",
+   "placeholder": "например, край, губерния",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.icon_corner",
+     "clue.echo_carols",
+     "clue.lubok",
+     "clue.fair_ribbons",
+     "clue.poltava_order",
+     "clue.carolers",
+     "clue.carol_ban"
+    ]
+   },
+   "question": "Где это? Край, селение."
+  },
+  {
+   "id": "slot.season",
+   "label": "Пора",
+   "placeholder": "например, время года, праздник",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.supper_table",
+     "clue.echo_carols",
+     "clue.kutya",
+     "clue.moon_bright",
+     "clue.carolers",
+     "clue.candles",
+     "clue.carol_ban",
+     "obs.eve"
+    ]
+   },
+   "question": "Какое время года и какой праздник?"
+  },
+  {
+   "id": "slot.occupation",
+   "label": "Ремесло",
+   "placeholder": "например, ремесло",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.big_boots",
+     "clue.same_hand",
+     "clue.coal_pocket",
+     "clue.sack_coal",
+     "clue.horseshoe_sign",
+     "clue.hammer",
+     "clue.bent_horseshoe",
+     "clue.poltava_order",
+     "clue.icon_boards",
+     "clue.brushes",
+     "clue.fresco",
+     "clue.evangelist",
+     "clue.echo_pond",
+     "obs.smith",
+     "obs.painter"
+    ]
+   },
+   "question": "Чем занимается хозяин этого мира?"
+  },
+  {
+   "id": "slot.estate",
+   "label": "Сословие",
+   "placeholder": "например, сословие",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.lubok",
+     "clue.coal_pocket"
+    ]
+   },
+   "question": "Какого он сословия?"
+  },
+  {
+   "id": "slot.goal",
+   "label": "Цель",
+   "placeholder": "например, чего он хочет",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.foot_measure",
+     "clue.shoe_sketch",
+     "clue.shoe_note",
+     "clue.mirror",
+     "clue.echo_condition",
+     "clue.prints_window",
+     "clue.slippers",
+     "obs.slippers"
+    ]
+   },
+   "question": "Чего он добивается?"
+  },
+  {
+   "id": "slot.obstacle",
+   "label": "Препятствие",
+   "placeholder": "например, что мешает",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.sack_coal",
+     "clue.mirror",
+     "clue.echo_condition",
+     "clue.girls_gossip",
+     "clue.icehole",
+     "clue.echo_pond",
+     "obs.slippers"
+    ]
+   },
+   "question": "Что стоит у него на пути?"
+  },
+  {
+   "id": "slot.helper",
+   "label": "Помощник",
+   "placeholder": "например, кто помогает",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.chimney_soot",
+     "clue.broom",
+     "clue.small_sack",
+     "clue.hoof_dark",
+     "clue.voice_dark",
+     "clue.forge_ash",
+     "clue.devil_sketch",
+     "clue.moon_gone",
+     "clue.hoof_out",
+     "clue.echo_patsyuk",
+     "clue.varenyky",
+     "clue.zaporozh_pipe",
+     "clue.herbs_dark",
+     "obs.ride"
+    ]
+   },
+   "question": "Кто или что ему помогает? Есть ли тут сверхъестественное?"
+  },
+  {
+   "id": "slot.journey",
+   "label": "Путь",
+   "placeholder": "например, куда он отправится",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.shoe_note",
+     "clue.echo_condition",
+     "clue.echo_patsyuk",
+     "clue.verst",
+     "clue.illumination",
+     "clue.slippers",
+     "clue.echo_court",
+     "obs.ride",
+     "obs.empress"
+    ]
+   },
+   "question": "Куда лежит его путь?"
+  },
+  {
+   "id": "slot.character",
+   "label": "Нрав",
+   "placeholder": "например, черты характера",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.big_boots",
+     "clue.hammer",
+     "clue.bent_horseshoe",
+     "clue.icon_boards",
+     "clue.devil_sketch",
+     "clue.prints_window",
+     "clue.fresco",
+     "clue.icehole",
+     "obs.smith",
+     "obs.painter"
+    ]
+   },
+   "question": "Каков он нравом?"
+  }
+ ],
+ "board": {
+  "schemaVersion": 1,
+  "questions": [
+   {
+    "id": "night",
+    "step": 1,
+    "slot": "slot.season",
+    "prompt": "Какая это ночь?",
+    "lead": "Что стоит в печи и чего ждут за окном? Какой это праздник?",
+    "options": [
+     "clue.hammer",
+     "clue.coin",
+     "clue.kutya"
+    ],
+    "hash": "ce7db505f72b59d407f90bea95e194bd2275b9cab6aac673bbe02fbd22ef19d1",
+    "seal": "6bYO/o8A70rdVmFZlYe1C9gXAtnIUepgjrr0cJwidxaSxsbce11F/nJP2N63dfWfnHsJg+44lLL+8sf2sOJCsUIjEtd57CQCrBh9nR5VYSJ4TZbn2KXyXZmhXtakl5LIfSiBM/D79a6NCXngZ6gGlj2my/k9jWuCL//A",
+    "miss": {
+     "clue.hammer": "Молот лежит в кузне всегда, в любой день года. Он не скажет, какой это праздник и какая ночь.",
+     "clue.coin": "Монета помнит царствование, а не канун праздника. По ней не узнать, что стоит в печи и что поют за окном."
+    },
+    "seek": "Загляните в печь и послушайте улицу: праздничная еда и песни скажут, какая это ночь, не молот и не монета."
+   },
+   {
+    "id": "reign",
+    "step": 2,
+    "slot": "slot.era",
+    "prompt": "Когда это? Чьё царствование?",
+    "lead": "Посмотрите, чей знак на монете, а не сколько она стоит.",
+    "options": [
+     "clue.supper_table",
+     "clue.coin_monogram",
+     "clue.big_boots"
+    ],
+    "hash": "4f97340d725dd850a5c3862f02a801e6f758654abacfc9868e14f676d355e245",
+    "seal": "z7adPZNl00SsUQx0XQkv9lgjvPNyvw9oYZxOYawyrX/lGYgcfOAxTAH7LdEa7tt0k8b0bIjRqqEUhTyT+TF6K9tQgQNp+AFwqwvslQ8zjZ0Bto2f7N1/gz+FRgP2GhPJpTNOF7QrouJSs7QiREOOCh7D6FH/M/CCWItWvZzvLIGN1/nfHzsmlMIbcFCq",
+    "miss": {
+     "clue.big_boots": "Большие сапоги говорят о росте и работе, но не о том, чей вензель на монете и чьё теперь царствование.",
+     "clue.supper_table": "Стол к ужину накрывают и при императрице, и при любом другом дворе. Ужин не держит год."
+    },
+    "seek": "Осмотрите монету с обеих сторон. Ищите вензель и корону, а не сапоги и не ужин."
+   },
+   {
+    "id": "craft",
+    "step": 3,
+    "slot": "slot.occupation",
+    "prompt": "Чем занят хозяин хаты?",
+    "lead": "Чья рука расписала доски и чьи это инструменты?",
+    "options": [
+     "clue.small_sack",
+     "clue.icon_boards",
+     "clue.moon_bright"
+    ],
+    "hash": "06a02c1820e9b1e6d21703f0f8a1f896f2264fc7983e81e44b4c835129ba5d74",
+    "seal": "v+zBTh/i8Mv6/3vRUFqgdnFojabLXY92mJWbeo7vx2+3wplwrTnGC6T7/BAnQf7dg72WHzazlk4WBHHoueWch1jIprS8/XciD0cJytBeV3dCBL4YXx9I2DvVDE9kjzfHRZZ6s5LYCHKmpcE=",
+    "miss": {
+     "clue.moon_bright": "Ясная луна освещает ночь, но не называет ремесло. По небу не узнать, чем занят хозяин хаты.",
+     "clue.small_sack": "Мешочек может быть у кого угодно. Сам по себе он не докажет, что хозяин кузнец и режет доски под образа."
+    },
+    "seek": "Сходите в кузню: доски под образа, наковальня и инструмент на стене скажут ремесло, не луна и не мешок."
+   },
+   {
+    "id": "temper",
+    "step": 4,
+    "slot": "slot.character",
+    "prompt": "Каков он нравом?",
+    "lead": "Кто может разогнуть подкову руками и всё же браться за кисть?",
+    "options": [
+     "clue.bent_horseshoe",
+     "clue.lubok",
+     "clue.candles"
+    ],
+    "hash": "1a99c5200f61e279cdc9c9841d3b32a99901d5470c0215e2a18c6fb0ef09dc63",
+    "seal": "AaBBVLwT39EIuQC4bUpPPfw8ZTu1DR6wWBc+PVktWPcbBWulYP8F6WjP+2bVleuBrFk8TSTSG1hUO4bzvbWZcBUYleLiWD7eM9w0Sr3vMAXh+T8In0T/Z+H7NHqKIjsNG7oYJMyKjmG//w==",
+    "miss": {
+     "clue.candles": "Свечи горят в любой хате в праздник. Они не скажут, крут ли хозяин и как он гнёт подкову.",
+     "clue.lubok": "Картинка на стене украшает угол, но не открывает нрав. Лубок не спорит и не куётся."
+    },
+    "seek": "Посмотрите, как он гнёт железо: следы нрава на подкове, не на свечах и не на картинке в углу."
+   },
+   {
+    "id": "wish",
+    "step": 5,
+    "slot": "slot.goal",
+    "prompt": "Чего он добивается?",
+    "lead": "Чья ножка обведена углём и что для неё нарисовано?",
+    "options": [
+     "clue.shoe_sketch",
+     "clue.forge_ash",
+     "clue.carolers"
+    ],
+    "hash": "5eb1879d095935e9b352c687f19ebd070f9a7d2b7379a0d7e76937d40b7acaea",
+    "seal": "sCjDVdFqm0K8J1lIYJ4GeESWa1VzV681YQ0HxNVeChJvCE+mTsfAn3FZx9CnOuhNxPwLJEL4Qy9p9XTICs+eXCwcz/mOU7AybghBuWcI/B+/8sqMnYzm/fVNK+xHdtS8TT31RByJFKqLLZKTdCJ+IS5dfHVFYAiCmMvlora5gMJW9DBa",
+    "miss": {
+     "clue.forge_ash": "Зола в горне говорит, что кузница работала, а не о том, чего он добивается и для кого куёт.",
+     "clue.carolers": "Колядки за окном рисуют ночь, а не его желание. Песня не держит чертёж туфельки."
+    },
+    "seek": "В дальнем углу кузни ищите чертёж или пару, ради которой он работает, а не золу и не колядки."
+   },
+   {
+    "id": "wall",
+    "step": 6,
+    "slot": "slot.obstacle",
+    "prompt": "Что стоит у него на пути?",
+    "lead": "Кто над ним смеётся и что ему велено добыть?",
+    "options": [
+     "clue.girls_gossip",
+     "clue.horseshoe_sign",
+     "clue.coin"
+    ],
+    "hash": "8ede84c0d060eeb527af3514db03a1aeb83ae83b13d4dd87cc8e2722e874fc18",
+    "seal": "RdSnK28xfTCLU6A/btl8uhGxt7JNF0hzq1eGNDud4VmQllcpbWCIdOzu03U6xM4X8b3i8DluB4YY2/bGgcEbhX7EoTK3Q5RHV1qjuKwdjEY4asCQpXN1sLqZeg2Z/TAf0ToOASVo6+FF6x91s4d63oqEGDv/V0tJIc07D2IrtPRbXSEFN47xkGZKC+vL1RP4Qt4oIiUWj3eUxKyM",
+    "miss": {
+     "clue.horseshoe_sign": "Подкова над дверью оберегает дом, но не ставит ему преграду. Это знак двора, не людская молва.",
+     "clue.coin": "Монета не сплетничает. Она не расскажет, что девушки говорят у окна и что стоит у него на пути."
+    },
+    "seek": "Постойте у светлого окна и прислушайтесь к тому, что говорят девушки, а не к подкове над дверью."
+   },
+   {
+    "id": "aid",
+    "step": 7,
+    "slot": "slot.helper",
+    "prompt": "Кто ему помогает? Есть ли тут нечистая сила?",
+    "lead": "Чьи следы тянутся от мешков к двери?",
+    "options": [
+     "clue.brushes",
+     "clue.hoof_dark",
+     "clue.supper_table"
+    ],
+    "hash": "35716a4e32b0d6b9b1bcae7124d2fa489a00e50474ac1c0a89d93cbfd0d98a0c",
+    "seal": "QJDpobHJ13idPmtKnSITv/RnV4qLtLLfC5TPDMzI485NUGMp887jkL+KpM7jVD+v5Cxx0WEDIVS8pUb7BCVpjrDiZ679TRJ9uk2PHLTh2W4Df3Bg45Ghbxn0Z2sq9VZRGJvVH3jyoVnF2KRNKdSno2/SoJbDgNW8w8c=",
+    "miss": {
+     "clue.supper_table": "Ужин на столе говорит о празднике, а не о помощи. Скатерть не оставляет нечеловечьего следа.",
+     "clue.brushes": "Кисти принадлежат работе по дереву, не чудесной силе. Ими не открывают дорогу ночью."
+    },
+    "seek": "Ищите следы, которые оставляют не только люди: мешок в сенях и снег у крайней хаты, не ужин и не кисти."
+   },
+   {
+    "id": "road",
+    "step": 8,
+    "slot": "slot.journey",
+    "prompt": "Куда лежит его путь?",
+    "lead": "Где носят такие башмачки и какая дорога туда ведёт?",
+    "options": [
+     "clue.same_hand",
+     "clue.verst",
+     "clue.kutya"
+    ],
+    "hash": "df114809d61bb2f32e9247140c6e2584b27112ecb6ccac7d62298a9324e51322",
+    "seal": "i9tphH9ePQ3WhSlKpDXqy6j03ukLYJ4cn2Wce+7+YGI9ILLUtax+jUTHlysUFY9mRdAsLvmc5KKBkZQ2hyr/1/Q+p0KiwkHv4j0ryopbWXqj/0GghaQ6ZBz1YBsDTU5Qz9nMss2A+0WIW70dug==",
+    "miss": {
+     "clue.kutya": "Кутья в печи называет ночь, а не направление пути. Каша не стоит у версты на тракте.",
+     "clue.same_hand": "Один почерк на двух вещах говорит, что их делал один человек, а не о том, куда лежит дорога."
+    },
+    "seek": "Ищите верстовой столб и знак тракта за селом, а не кутью в печи и не почерк на вещах."
+   }
+  ]
+ }
+}

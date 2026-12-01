@@ -1,0 +1,39 @@
+{
+ "schemaVersion": 1,
+ "chains": [
+  {
+   "id": "ch.hour",
+   "steps": [
+    {
+     "clue": "clue.c6_scrap_hour"
+    },
+    {
+     "clue": "clue.c6_chalk"
+    },
+    {
+     "opened": "o.pistolcase"
+    },
+    {
+     "clue": "clue.c6_unloaded"
+    }
+   ]
+  },
+  {
+   "id": "ch.word",
+   "steps": [
+    {
+     "clue": "clue.c6_scrap_word"
+    },
+    {
+     "clue": "clue.c6_rock"
+    },
+    {
+     "opened": "o.travelchest"
+    },
+    {
+     "clue": "clue.c6_journal"
+    }
+   ]
+  }
+ ]
+}

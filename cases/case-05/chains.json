@@ -1,0 +1,39 @@
+{
+ "schemaVersion": 1,
+ "chains": [
+  {
+   "id": "ch.debt",
+   "steps": [
+    {
+     "clue": "clue.c5_scrap_debt"
+    },
+    {
+     "clue": "clue.c5_debts"
+    },
+    {
+     "opened": "o.cashbox"
+    },
+    {
+     "clue": "clue.c5_watch"
+    }
+   ]
+  },
+  {
+   "id": "ch.land",
+   "steps": [
+    {
+     "clue": "clue.c5_scrap_land"
+    },
+    {
+     "clue": "clue.c5_fence"
+    },
+    {
+     "opened": "o.tinchest"
+    },
+    {
+     "clue": "clue.c5_parable"
+    }
+   ]
+  }
+ ]
+}

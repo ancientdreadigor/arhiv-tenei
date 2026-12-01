@@ -1,0 +1,120 @@
+{
+ "schemaVersion": 2,
+ "id": "case-01",
+ "series": "Архив теней",
+ "number": 1,
+ "title": "Комната без хозяина",
+ "ageRating": "16+",
+ "notice": "Это место из классического литературного произведения. Часть деталей придумана для игры, но не противоречит ни книге, ни истории. Всё раскроется после вашего ответа.",
+ "ageNotice": "16+. Мрачные темы: нищета, пьянство, мысли о насилии. Сцен насилия нет.",
+ "frame": "Вы хранитель «Архива теней». Здесь хранятся слепки мест из великих книг. У этой папки потерялась подпись: известно только, что место взято из классической книги. Войдите в слепок, осмотритесь и восстановите подпись: какое это произведение и чей это мир.",
+ "startNode": "a.center",
+ "startTime": 840,
+ "endTime": 1410,
+ "realSecPerGameMin": 12,
+ "timeCost": {
+  "move": 1,
+  "location": 5,
+  "read": 3,
+  "inspect": 1,
+  "wait": 30
+ },
+ "answerSalt": "c01-5e8a1f2b9d",
+ "answerHash": "sha256:9d677284f6d645ac261de815eff321a18f6966fa60db05079b613bf6e313f571",
+ "workHash": "sha256:6710ddea888f4a513b51c20035d4999d079326cb0c62b97bc2ded8dce11ca520",
+ "debrief": "debrief.enc",
+ "files": [
+  "locations",
+  "hotspots",
+  "items",
+  "documents",
+  "audio",
+  "presences",
+  "clues",
+  "combos",
+  "profile",
+  "events",
+  "hints",
+  "finale",
+  "chains"
+ ],
+ "theme": {
+  "id": "petersburg",
+  "pocket": "Сумка",
+  "board": "Доска",
+  "journal": "Журнал",
+  "think": "Подумать",
+  "look": "Осмотреть",
+  "transition": "ink",
+  "music": {
+   "inside": "pb-room",
+   "outside": "pb-street"
+  },
+  "art": "raw 1860s city realism: ochre, yellow wallpaper, grey-green light, cramped stairs, pen and ink",
+  "vars": {
+   "--acc": "#b48d4f",
+   "--acc-glow": "rgba(214,176,98,.75)",
+   "--acc2": "#7f8f96",
+   "--frame": "#2c2117",
+   "--paper": "#dcd2bc",
+   "--hud-bg": "rgba(26,22,16,.82)",
+   "--hud-ink": "#efe4c8",
+   "--btn-face": "#d9cdb0",
+   "--btn-ink": "#2b2219"
+  },
+  "card": {
+   "kind": "dossier",
+   "label": "Опись",
+   "vars": {
+    "board-bg": "#2a2018",
+    "board-ink": "#efe4c8",
+    "card-bg": "#e4d9bf",
+    "card-ink": "#2b2219",
+    "card-edge": "#8a7350",
+    "card-acc": "#3d5a73",
+    "card-font": "\"Old Standard\", Georgia, serif",
+    "q-bg": "#f1e8d2",
+    "q-ink": "#1f1811"
+   }
+  }
+ },
+ "dayCycle": {
+  "phases": [
+   {
+    "id": "morning",
+    "from": 300
+   },
+   {
+    "id": "day",
+    "from": 660
+   },
+   {
+    "id": "evening",
+    "from": 1080
+   },
+   {
+    "id": "night",
+    "from": 1380
+   }
+  ],
+  "wake": 360,
+  "nightCap": 1680,
+  "light": {
+   "morning": "morning",
+   "day": "day",
+   "evening": "evening",
+   "night": "whitenight"
+  },
+  "sleep": {
+   "obj": "o.sofa",
+   "node": "a.sofa",
+   "label": "Лечь на софу до утра",
+   "text": "Вы ложитесь на софу и укрываетесь старым пальто. Сон тяжёлый, без снов. Будит ранний свет над крышами."
+  },
+  "sleepFrom": [
+   "day",
+   "evening",
+   "night"
+  ]
+ }
+}

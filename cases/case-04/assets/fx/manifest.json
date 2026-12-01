@@ -1,0 +1,12 @@
+{
+ "spr-mm-letters": {
+  "file": "spr-mm-letters.webp",
+  "w": 560,
+  "h": 411
+ },
+ "spr-scrap": {
+  "file": "spr-scrap.webp",
+  "w": 560,
+  "h": 468
+ }
+}

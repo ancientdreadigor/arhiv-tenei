@@ -1,0 +1,138 @@
+{
+ "schemaVersion": 2,
+ "combos": [
+  {
+   "id": "combo.sew",
+   "inputs": {
+    "all": [
+     "clue.needle_thread",
+     "clue.torn_shirt"
+    ]
+   },
+   "output": "obs.sew_inside"
+  },
+  {
+   "id": "combo.sew2",
+   "inputs": {
+    "all": [
+     "clue.loop_sketch"
+    ],
+    "any": [
+     "clue.needle_thread",
+     "clue.torn_shirt"
+    ]
+   },
+   "output": "obs.sew_inside"
+  },
+  {
+   "id": "combo.pledge",
+   "inputs": {
+    "all": [
+     "obs.sew_inside",
+     "clue.fake_pledge"
+    ]
+   },
+   "output": "obs.pledge_visit"
+  },
+  {
+   "id": "combo.door",
+   "inputs": {
+    "all": [
+     "clue.tin_bell_door"
+    ],
+    "any": [
+     "clue.pawn_note",
+     "obs.pawning",
+     "clue.echo_keys"
+    ]
+   },
+   "output": "obs.lender_door"
+  },
+  {
+   "id": "combo.seven",
+   "inputs": {
+    "all": [
+     "clue.tin_bell_door"
+    ],
+    "any": [
+     "clue.stall_voices",
+     "clue.echo_stall"
+    ]
+   },
+   "output": "obs.alone_seven"
+  },
+  {
+   "id": "combo.seven2",
+   "inputs": {
+    "all": [
+     "obs.lender_door"
+    ],
+    "any": [
+     "clue.stall_voices",
+     "clue.echo_stall"
+    ]
+   },
+   "output": "obs.alone_seven"
+  },
+  {
+   "id": "combo.great",
+   "inputs": {
+    "all": [
+     "clue.drafts"
+    ],
+    "any": [
+     "clue.lithograph",
+     "clue.print_stall"
+    ]
+   },
+   "output": "obs.great_men"
+  },
+  {
+   "id": "combo.july",
+   "inputs": {
+    "all": [
+     "clue.calendar"
+    ],
+    "any": [
+     "clue.newspaper",
+     "clue.old_newspapers_f"
+    ]
+   },
+   "output": "obs.july_1865",
+   "lockSlots": {
+    "slot.year": "1865",
+    "slot.season": "начало июля"
+   }
+  },
+  {
+   "id": "combo.pawning",
+   "inputs": {
+    "all": [
+     "clue.pawn_note"
+    ],
+    "any": [
+     "clue.coins",
+     "clue.letter",
+     "clue.teapot",
+     "clue.servant_voice",
+     "clue.landlady_voice"
+    ]
+   },
+   "output": "obs.pawning"
+  },
+  {
+   "id": "combo.heavy",
+   "inputs": {
+    "all": [
+     "obs.sew_inside"
+    ],
+    "any": [
+     "clue.axe_kitchen",
+     "clue.axe_lodge"
+    ]
+   },
+   "output": "obs.loop_heavy"
+  }
+ ],
+ "noMatch": "Связи между этим не видно. Пока."
+}

@@ -1,0 +1,624 @@
+{
+ "schemaVersion": 2,
+ "slots": [
+  {
+   "id": "slot.year",
+   "label": "Год",
+   "placeholder": "например, 1820",
+   "type": "number",
+   "confirm": {
+    "anyTwo": [
+     "clue.calendar",
+     "clue.newspaper",
+     "clue.journal_1865",
+     "clue.old_papers_1864",
+     "clue.old_newspapers_f",
+     "obs.july_1865",
+     "clue.postmark"
+    ]
+   },
+   "question": "Какой год?"
+  },
+  {
+   "id": "slot.season",
+   "label": "Время года",
+   "placeholder": "сезон, месяц",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.calendar",
+     "clue.newspaper",
+     "clue.window_view",
+     "clue.street_heat",
+     "clue.yard_well",
+     "clue.organ_grinder",
+     "clue.old_newspapers_f",
+     "obs.july_1865"
+    ]
+   },
+   "question": "Какое время года?"
+  },
+  {
+   "id": "slot.city",
+   "label": "Город",
+   "placeholder": "где это",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.newspaper",
+     "clue.letter",
+     "clue.square_view",
+     "clue.signs",
+     "clue.window_view",
+     "clue.street_heat",
+     "clue.organ_grinder",
+     "clue.yard_well",
+     "clue.old_newspapers_f"
+    ]
+   },
+   "question": "Какой город?"
+  },
+  {
+   "id": "slot.district",
+   "label": "Район",
+   "placeholder": "какая часть города",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.square_view",
+     "clue.signs",
+     "clue.street_heat",
+     "clue.litho_back"
+    ]
+   },
+   "question": "Какая часть города?"
+  },
+  {
+   "id": "slot.age",
+   "label": "Возраст хозяина",
+   "placeholder": "сколько ему лет",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.lecture_notes",
+     "clue.letter",
+     "clue.sofa_coat"
+    ]
+   },
+   "question": "Сколько ему лет?"
+  },
+  {
+   "id": "slot.occupation",
+   "label": "Занятие",
+   "placeholder": "чем он занят или был занят",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.lecture_notes",
+     "clue.letter",
+     "clue.sofa_coat",
+     "clue.dusty_books"
+    ]
+   },
+   "question": "Чем он занят?"
+  },
+  {
+   "id": "slot.means",
+   "label": "Достаток",
+   "placeholder": "как он живёт",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.room_size",
+     "clue.sofa_coat",
+     "clue.coins",
+     "clue.pawn_note",
+     "clue.landlady_voice",
+     "clue.servant_voice",
+     "clue.teapot",
+     "clue.top_floor",
+     "clue.wallpaper",
+     "clue.echo_sofa",
+     "obs.pawning",
+     "clue.pawn_ticket"
+    ]
+   },
+   "question": "Как он живёт?"
+  },
+  {
+   "id": "slot.family",
+   "label": "Семья",
+   "placeholder": "кто у него есть",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.letter",
+     "clue.pawn_note",
+     "clue.postmark"
+    ]
+   },
+   "question": "Кто его семья?"
+  },
+  {
+   "id": "slot.intent",
+   "label": "Замысел",
+   "placeholder": "что он задумал",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.fake_pledge",
+     "clue.loop_sketch",
+     "clue.drafts",
+     "clue.echo_partition",
+     "clue.stall_voices",
+     "clue.echo_stall",
+     "obs.sew_inside",
+     "obs.pledge_visit",
+     "obs.loop_heavy",
+     "obs.alone_seven"
+    ]
+   },
+   "question": "Что он задумал?"
+  },
+  {
+   "id": "slot.linked",
+   "label": "Связанное место",
+   "placeholder": "куда и к кому он ходит",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.route",
+     "clue.tin_bell_door",
+     "clue.pawn_note",
+     "clue.echo_keys",
+     "clue.big_house",
+     "clue.echo_partition",
+     "clue.stall_voices",
+     "clue.echo_stall",
+     "obs.lender_door",
+     "obs.pawning",
+     "clue.pawn_ticket"
+    ]
+   },
+   "question": "Куда и к кому он ходит?"
+  }
+ ],
+ "accept": {
+  "slot.year": {
+   "numbers": [
+    [
+     1865,
+     1865
+    ]
+   ]
+  },
+  "slot.season": {
+   "stems": [
+    {
+     "n": 3,
+     "h": "73e2a656712e6230"
+    },
+    {
+     "n": 3,
+     "h": "9b5936e3bc5919cb"
+    },
+    {
+     "n": 3,
+     "h": "4530db88a2017df2"
+    },
+    {
+     "n": 5,
+     "h": "51bff8e68c95fe9a"
+    }
+   ]
+  },
+  "slot.city": {
+   "stems": [
+    {
+     "n": 6,
+     "h": "17a2f8b2694b96cf"
+    },
+    {
+     "n": 3,
+     "h": "4d4eb960b6742aa3"
+    },
+    {
+     "n": 5,
+     "h": "335a44e1a0e845ca"
+    },
+    {
+     "n": 6,
+     "h": "91f87aeb2f8756eb"
+    },
+    {
+     "n": 7,
+     "h": "2051a92ad95a2109"
+    },
+    {
+     "n": 9,
+     "h": "0c161f432379c2eb"
+    }
+   ]
+  },
+  "slot.district": {
+   "stems": [
+    {
+     "n": 4,
+     "h": "677c01fbe3898b0f"
+    },
+    {
+     "n": 6,
+     "h": "7e8acc1718037d4b"
+    },
+    {
+     "n": 3,
+     "h": "b3b9c995e5bdb41c"
+    },
+    {
+     "n": 4,
+     "h": "1e60e7aad96729a2"
+    },
+    {
+     "n": 5,
+     "h": "6d8bcbc4e4e4d109"
+    },
+    {
+     "n": 6,
+     "h": "56b13ba29c84e7ee"
+    },
+    {
+     "n": 6,
+     "h": "7432fc181ad05598"
+    },
+    {
+     "n": 4,
+     "h": "1152585a64fd3d93"
+    }
+   ]
+  },
+  "slot.age": {
+   "stems": [
+    {
+     "n": 5,
+     "h": "a7816eddc6fd5588"
+    },
+    {
+     "n": 2,
+     "h": "5350da5621e92826"
+    },
+    {
+     "n": 7,
+     "h": "43722bc3e3f72502"
+    },
+    {
+     "n": 4,
+     "h": "38bc70c0fc4541c2"
+    }
+   ],
+   "numbers": [
+    [
+     18,
+     30
+    ]
+   ]
+  },
+  "slot.occupation": {
+   "stems": [
+    {
+     "n": 4,
+     "h": "38bc70c0fc4541c2"
+    },
+    {
+     "n": 5,
+     "h": "33392f85f6f43647"
+    },
+    {
+     "n": 4,
+     "h": "f9e8935cdd95bcd2"
+    },
+    {
+     "n": 8,
+     "h": "5f4bc0014e8f1558"
+    },
+    {
+     "n": 9,
+     "h": "457319bc650760d0"
+    },
+    {
+     "n": 9,
+     "h": "386bc300d4c75b16"
+    },
+    {
+     "n": 6,
+     "h": "a73c8ac57c4d330b"
+    }
+   ]
+  },
+  "slot.means": {
+   "stems": [
+    {
+     "n": 4,
+     "h": "1152585a64fd3d93"
+    },
+    {
+     "n": 4,
+     "h": "8821156a7edbb061"
+    },
+    {
+     "n": 3,
+     "h": "40453b9b9b784c04"
+    },
+    {
+     "n": 4,
+     "h": "b8d01d9b5809ef38"
+    },
+    {
+     "n": 4,
+     "h": "58bc21900c797932"
+    },
+    {
+     "n": 6,
+     "h": "34612e569803d232"
+    },
+    {
+     "n": 5,
+     "h": "9e6ff3089292de36"
+    },
+    {
+     "n": 6,
+     "h": "0528682bdfb46202"
+    },
+    {
+     "n": 5,
+     "h": "9c8a7c14cd760a6c"
+    }
+   ]
+  },
+  "slot.family": {
+   "stems": [
+    {
+     "n": 3,
+     "h": "a3cac064101b82e6"
+    },
+    {
+     "n": 5,
+     "h": "1a7a3d250d7439cc"
+    },
+    {
+     "n": 4,
+     "h": "dafe5d111e79a1a1"
+    }
+   ]
+  },
+  "slot.intent": {
+   "stems": [
+    {
+     "n": 4,
+     "h": "725d4ed01b6d9a6a"
+    },
+    {
+     "n": 4,
+     "h": "ea35aa06493bb780"
+    },
+    {
+     "n": 4,
+     "h": "3aced1ce8b4f43b1"
+    },
+    {
+     "n": 4,
+     "h": "dabfd68ffb455af5"
+    },
+    {
+     "n": 4,
+     "h": "b87766644de3485b"
+    },
+    {
+     "n": 5,
+     "h": "1fe87efa25697e5f"
+    },
+    {
+     "n": 7,
+     "h": "8df06b0f05b03fd2"
+    },
+    {
+     "n": 6,
+     "h": "ace88ae44e1c664f"
+    },
+    {
+     "n": 7,
+     "h": "7d200f61d978b19b"
+    },
+    {
+     "n": 8,
+     "h": "b23b5a08a1bf2c3e"
+    },
+    {
+     "n": 5,
+     "h": "e9c8c329343b5916"
+    },
+    {
+     "n": 7,
+     "h": "3de7fd2013953ba6"
+    },
+    {
+     "n": 6,
+     "h": "390835ebc066d009"
+    }
+   ]
+  },
+  "slot.linked": {
+   "stems": [
+    {
+     "n": 7,
+     "h": "7d200f61d978b19b"
+    },
+    {
+     "n": 8,
+     "h": "b23b5a08a1bf2c3e"
+    },
+    {
+     "n": 6,
+     "h": "ace88ae44e1c664f"
+    },
+    {
+     "n": 6,
+     "h": "6d6246483a329229"
+    },
+    {
+     "n": 7,
+     "h": "6f90a5533f25c472"
+    },
+    {
+     "n": 5,
+     "h": "cfa72c4138a4c4d0"
+    },
+    {
+     "n": 7,
+     "h": "cc65b98555374855"
+    },
+    {
+     "n": 7,
+     "h": "f83daee663075d97"
+    }
+   ]
+  }
+ },
+ "board": {
+  "schemaVersion": 1,
+  "questions": [
+   {
+    "id": "when",
+    "step": 1,
+    "slot": "slot.year",
+    "prompt": "Когда это происходит?",
+    "lead": "Ищите бумагу, на которой стоит точная дата, а не просто старую вещь.",
+    "options": [
+     "clue.teapot",
+     "clue.newspaper",
+     "clue.wallpaper"
+    ],
+    "hash": "27fdb3899d96892b375ccd0d8ed7e0190be969dd2688e3ab7b5db4b46bc8d908",
+    "seal": "c99vqtI/DqUinN2jDbsZgYvpDUuLkcRR7oE3f4ZFM4kzlweKW9DvibW6iG5f+jgEQs2/BEHhaxSLhgCR8CvOnhYfmc4pNSJd1ETnmFy5LH90oDZqrVI54Vzi88ANYmUEWqA/K7tXO2r9SZFzopBCHAA=",
+    "miss": {
+     "clue.wallpaper": "Обои выцвели давно, дата на них не стоит. Они говорят о бедности комнаты, но не о годе.",
+     "clue.teapot": "Чайник мог служить много лет. Посуда не держит календарь и не скажет, какой теперь год."
+    },
+    "seek": "Ищите на стене у двери печатный лист и свежую газету: на них стоит точная дата, не просто следы старости."
+   },
+   {
+    "id": "where",
+    "step": 2,
+    "slot": "slot.city",
+    "prompt": "В каком городе он живёт?",
+    "lead": "Выйдите на улицу: что там видно и слышно? Большой это город или маленький?",
+    "options": [
+     "clue.coins",
+     "clue.dusty_books",
+     "clue.street_heat"
+    ],
+    "hash": "ad02cbeee547d5aa1edaec758cd26f3215fe4d4382d3d720b21084afe8c42239",
+    "seal": "Yd5BzP3DCll+t8wdPswfflG8UNlbyML5CKYsfSfH3OLvuQkYzcyxaax5l/NuISKcpkpa9WI3BICfmdREp2bgQ6cEu2QJh5fy5ThzVlkHVywptL6yui1a/93aOFR4nlOP+q92YDlWsNxZTsmFqsSDPMZ6PKQEGAO0DXoJYRX4BzB7w5ISOAe/RJbmOere33tpDDWtzNjneEx9kkf1i+11g2dokHJd2766qSYx2Gbp4clkTg==",
+    "miss": {
+     "clue.coins": "Семь копеек говорят о нужде, но не о городе. Медь одинакова в любом уезде.",
+     "clue.dusty_books": "Пыльные книги молчат о том, за каким окном они лежат. По ним не узнать улицу и город."
+    },
+    "seek": "Выйдите за ворота и осмотрите улицу: жара, известь, вывески и толпа скажут, большой это город или нет."
+   },
+   {
+    "id": "who",
+    "step": 3,
+    "slot": "slot.occupation",
+    "prompt": "Чем он занят?",
+    "lead": "Что он когда-то делал каждый день, а потом бросил?",
+    "options": [
+     "clue.axe_kitchen",
+     "clue.lecture_notes",
+     "clue.calendar"
+    ],
+    "hash": "ccbc5d3aeffe5cbb0eefa31ec2cfd75e0e24ec8f1fb5a6c01e52f967e3b8abd4",
+    "seal": "UDKCxq0b9vvuSy5TUsii+oWysfsNGFNV/v24YN3Ygv15UDSfs05XMpgbsQx1P95zbUHjfGVB9iO+xwF5epyIlemS+AvsfT1cQE7m1XgTOlVIFtLXliW+9oONy2l9uDkPdaBKOzwYd35OhgqENwBblNcXotRnt3kUAGUs1qYJxyQYc3fvyPQ+Cdy5rlXJyddC4w==",
+    "miss": {
+     "clue.calendar": "Табель называет год и месяц, а не занятие. Календарь не учит и не служит дипломом.",
+     "clue.axe_kitchen": "Топор на хозяйкиной кухне принадлежит дому, а не ему. Это чужой инструмент, не ремесло хозяина комнаты."
+    },
+    "seek": "На столе под пылью лежат тетради. Откройте то, что когда-то было учёбой, а не календарь и не кухню."
+   },
+   {
+    "id": "how",
+    "step": 4,
+    "slot": "slot.means",
+    "prompt": "Как он живёт?",
+    "lead": "Сколько у него места и денег? Хватает ли на жизнь?",
+    "options": [
+     "clue.room_size",
+     "clue.needle_thread",
+     "clue.window_view"
+    ],
+    "hash": "9ff073461f1e20532603da52c3c6fbe4324d4cc907b53fab0fe09afaf9d6656b",
+    "seal": "FThTOWixsDB3dd1G15CwBWIUqfVdaXQ433QSfn9XStd0yPXdE8Go3s/cFOYautg1MMd9CWUfMCwjkIQUf+UizqCPfJzNJjr/ZV1wusEyVjTohcPLbrimj85Hx4FzLQEQYKVaIEmMalAj9rkK1AQS1I7p3lq+v44=",
+    "miss": {
+     "clue.window_view": "Вид из окна рисует город, а не тесноту этой каморки. Крыши не измеряют, как он живёт внутри.",
+     "clue.needle_thread": "Иголка и нитки говорят о какой-то работе руками, но не о размере комнаты и не о деньгах на жизнь."
+    },
+    "seek": "Измерьте саму комнату: сколько шагов от стены до стены и как низко потолок, а не вид из окна."
+   },
+   {
+    "id": "kin",
+    "step": 5,
+    "slot": "slot.family",
+    "prompt": "Кто его близкие и где они?",
+    "lead": "Кто пишет ему издалека и чем ради него жертвует?",
+    "options": [
+     "clue.letter",
+     "clue.axe_lodge",
+     "clue.signs"
+    ],
+    "hash": "9f1fb356eaf3556cfc0e8428cbc7b8e80a13caf7803af56d109d504252e815ae",
+    "seal": "PtoHEkM3TZ31FsyJ28GTMIXrYaJ9Sz012yYtp0nVhCC1G4mul4ot0cuifYzvnVDF26OUuN/mN0XJytm4Wd2iWMXjTiXk3ONVvPigTN/4udo3bhjZT6UaRPNmee/zbRbYI4OA0+zFn7xNG5zXy+sWJJvvuguDHI1EkRwwHKTGdswwjopTVHI4O2i2nhe2JzeX/bA3bdM=",
+    "miss": {
+     "clue.signs": "Вывески питейных домов рисуют улицу, а не родных. Это чужие двери, не письмо из дома.",
+     "clue.axe_lodge": "Топор под лавкой в дворницкой принадлежит сторожу дома. Он не расскажет, кто пишет хозяину комнаты."
+    },
+    "seek": "Ищите письмо, пришедшее издалека. Его держат в комнате, а не на вывесках улицы и не в дворницкой."
+   },
+   {
+    "id": "path",
+    "step": 6,
+    "slot": "slot.linked",
+    "prompt": "Куда и к кому он ходит?",
+    "lead": "Есть ли записанный путь: сколько шагов, куда, на какой этаж?",
+    "options": [
+     "clue.teapot",
+     "clue.window_view",
+     "clue.route"
+    ],
+    "hash": "f65d801b8661890a398fc98a686037f4095ded0b9ff65085460db0ed2140148b",
+    "seal": "ZBNe8q//NOr1HEOw/7DKSyniTPoUhUrU404CvJdS0nYB8kuCzS/RXdP2yJL+2eTsKqxwNXOB+YRt8qZGXONvoQPzm/D7l+CsLTbytSZm6GDbUk4aXlwlgHlsldXfGMCZq5UAk6GNlKxvdBRhhtIrwPxauRdTfwzsOBI1kn/5+Hw5PUPJrBczxX1I5N4WFf6y4nQHGQxp",
+    "miss": {
+     "clue.teapot": "Чай, принесённый из жалости, говорит о нужде, а не о маршруте. Посуда не считает шаги.",
+     "clue.window_view": "Из окна видны крыши и колокол, но не путь к чужому дому. Вид не заменяет запись маршрута."
+    },
+    "seek": "Переберите мелкие бумажки на столе: там бывает записан счёт шагов и этаж, не вид из окна."
+   },
+   {
+    "id": "plan",
+    "step": 7,
+    "slot": "slot.intent",
+    "prompt": "Что он задумал?",
+    "lead": "Сложите то, что он прячет и шьёт. Для чего это может понадобиться?",
+    "options": [
+     "clue.coins",
+     "clue.loop_sketch",
+     "clue.signs"
+    ],
+    "hash": "be5c2f33fadb6104ace9c6475336202eaad66e9b7e705145b3c226122e7ba757",
+    "seal": "Fjl6FdEqfzdfFWSu0A8Mo05nLp2617YlpDqQ0HWHZw/t6vKoewzEwvV1ihrnHxIJNGoM3yUIG8CR9iGuxNCBMNq8pztuJJXDFfnCiDseuqOBNHaalv9XAB8/4Y1CnXB5Sw0MGTBreDZFO3mSfKOBJD9tLhLUsGXVBiaufdOBx0pbSHnaLOTXIuW8QIsAJUmhVKn114Zw0Ex2QodvQDUSPUfUGjOrXIo=",
+    "miss": {
+     "clue.signs": "Вывески трактиров рисуют квартал, а не замысел. Это фон улицы, не то, что он шьёт и прячет.",
+     "clue.coins": "Медяки на подоконнике говорят о бедности, а не о петле под пальто. Деньги сами по себе ещё не замысел."
+    },
+    "seek": "Сложите то, что он прячет и шьёт. Ищите петлю и набросок, а не вывески и не медяки на окне."
+   }
+  ]
+ }
+}

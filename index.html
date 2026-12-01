@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#0e0c0a">
+<meta name="description" content="Архив теней. Браузерный литературный квест-угадывание.">
+<title>Архив теней</title>
+<link rel="preload" href="fonts/OldStandard-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/v4.css">
+<link rel="stylesheet" href="css/v5.css">
+<link rel="stylesheet" href="css/v10.css">
+<link rel="stylesheet" href="css/themes.css">
+<link rel="stylesheet" href="css/v11.css">
+<link rel="stylesheet" href="css/v12.css">
+  <link rel="stylesheet" href="css/v13.css">
+<link rel="stylesheet" href="css/theme-dno.css">
+<link rel="stylesheet" href="css/theme-kavkaz.css">
+</head>
+<body>
+<div id="app">
+  <section id="start" class="screen" aria-label="Начало">
+    <div class="start-bg" aria-hidden="true"></div>
+    <div class="start-inner">
+      <p class="series">Архив теней</p>
+      <div id="case-pick">
+        <p class="pick-lead">Выберите уровень.</p>
+        <div id="case-list"></div>
+        <p class="age"><span class="badge">16+</span> <span>Игра для взрослых и старших подростков.</span></p>
+      </div>
+      <div id="case-info">
+      <h1 id="case-title"></h1>
+      <p class="case-num" id="case-num"></p>
+      <p class="age"><span class="badge">16+</span> <span id="age-notice"></span></p>
+      <p id="case-notice" class="notice"></p>
+      <p id="case-frame" class="frame"></p>
+      <div class="start-btns">
+        <button id="btn-continue" class="btn hidden">Продолжить</button>
+        <button id="btn-new" class="btn primary">Войти в слепок</button>
+        <button id="btn-howto" class="btn ghost">Как играть</button>
+        <button id="btn-settings" class="btn ghost">Настройки</button>
+        <button id="btn-cases" class="btn ghost">Другие дела</button>
+      </div>
+      </div>
+      <p class="small muted">Версия 1.3</p>
+    </div>
+  </section>
+
+  <section id="game" class="screen hidden" aria-label="Игра">
+    <div id="viewport" tabindex="0" aria-label="Сцена: проведите, чтобы осмотреться; нажмите, чтобы рассмотреть; стрелки ведут ближе">
+      <div id="scene-bg" aria-hidden="true"></div>
+      <div id="stage">
+        <img id="scene-img" alt="" draggable="false">
+        <img id="scene-img-next" alt="" draggable="false">
+        <div id="light"></div>
+        <div id="writing-layer" aria-hidden="true"></div>
+        <div id="presence-layer"></div>
+      </div>
+      <div id="hold-ring" class="hidden"></div>
+      <div id="fx-layer"></div>
+    </div>
+    <div id="nav"><div id="arrow-layer"></div><div id="edge-arrows"></div></div>
+    <header id="hud">
+      <div id="where"><span id="loc-name"></span><span id="node-sub"></span><span id="clock"></span></div>
+      <div id="hud-btns">
+        <button id="btn-think" class="hud-btn ib" type="button" title="Подумать" aria-label="Подумать"><span class="ico" aria-hidden="true"></span><span class="lbl">Подумать</span></button>
+        <button id="btn-pocket" class="hud-btn ib" type="button" title="Найденные вещи" aria-label="Сумка"><span class="ico" aria-hidden="true"></span><span class="lbl">Сумка</span><span class="count" id="pocket-count"></span></button>
+        <button id="btn-board" class="hud-btn ib" type="button" title="Доска улик" aria-label="Доска"><span class="ico" aria-hidden="true"></span><span class="lbl">Доска</span><span class="count" id="board-count"></span></button>
+        <button id="btn-journal" class="hud-btn ib" type="button" title="Журнал" aria-label="Журнал"><span class="ico" aria-hidden="true"></span><span class="lbl">Журнал</span></button>
+        <button id="btn-menu" class="hud-btn ib" type="button" title="Меню" aria-label="Меню"><span class="ico" aria-hidden="true"></span><span class="lbl">Меню</span></button>
+      </div>
+    </header>
+    <div id="verbs" role="group" aria-label="Приближение">
+      <button id="btn-look" class="hud-btn ib verb" type="button" title="Осмотреть: приблизить и рассмотреть надписи" aria-label="Осмотреть" aria-pressed="false"><span class="ico" aria-hidden="true"></span><span class="lbl">Осмотреть</span></button>
+    </div>
+    <button id="fab" type="button" aria-label="Действия" aria-expanded="false" aria-controls="hud-btns"><span class="fab-ico" aria-hidden="true"><i></i><i></i><i></i></span><span class="count" id="fab-count"></span></button>
+    <div id="hand" class="hidden" aria-live="polite"></div>
+    <div id="pocket" class="hidden" aria-label="Вещи"></div>
+    <div id="subs" aria-live="polite"></div>
+    <div id="toast" aria-live="polite"></div>
+    <div id="trans" aria-hidden="true"></div>
+  </section>
+
+  <div id="sheet" class="hidden" role="dialog" aria-modal="true">
+    <div id="sheet-card">
+      <button id="sheet-close" class="sheet-close" aria-label="Закрыть">×</button>
+      <div id="sheet-body"></div>
+    </div>
+  </div>
+  <div id="steps" class="hidden"><div class="steps-inner"><p class="steps-label">Шаги</p><p id="steps-n">0</p><p class="small muted">Нажмите, чтобы пропустить</p></div></div>
+  <div id="lvl-trans" class="hidden" aria-hidden="true"><div class="lt-curtain"></div><div class="lt-motif"></div><div class="lt-text"><p class="lt-num"></p><p class="lt-title"></p></div></div>
+  <div id="boot" class="boot">Загрузка…</div>
+</div>
+<noscript>Для игры нужен JavaScript.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

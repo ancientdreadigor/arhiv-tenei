@@ -1,0 +1,53 @@
+{
+ "kaganets": {
+  "w": 738,
+  "h": 656,
+  "file": "kaganets.webp",
+  "thumb": "kaganets-t.webp",
+  "cut": "kaganets-cut.webp",
+  "cutW": 640,
+  "cutH": 500
+ },
+ "ognivo": {
+  "w": 932,
+  "h": 696,
+  "file": "ognivo.webp",
+  "thumb": "ognivo-t.webp",
+  "cut": "ognivo-cut.webp",
+  "cutW": 640,
+  "cutH": 417
+ },
+ "key": {
+  "w": 779,
+  "h": 696,
+  "file": "key.webp",
+  "thumb": "key-t.webp",
+  "cut": "key-cut.webp",
+  "cutW": 640,
+  "cutH": 567
+ },
+ "kocherga": {
+  "w": 922,
+  "h": 758,
+  "file": "kocherga.webp",
+  "thumb": "kocherga-t.webp",
+  "cut": "kocherga-cut.webp",
+  "cutW": 640,
+  "cutH": 508
+ },
+ "coin": {
+  "w": 656,
+  "h": 676,
+  "file": "coin.webp",
+  "thumb": "coin-t.webp",
+  "cut": "coin-cut.webp",
+  "cutW": 634,
+  "cutH": 640
+ },
+ "lubok": {
+  "w": 838,
+  "h": 922,
+  "file": "lubok.webp",
+  "thumb": "lubok-t.webp"
+ }
+}

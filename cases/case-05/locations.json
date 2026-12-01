@@ -1,0 +1,580 @@
+{
+ "schemaVersion": 2,
+ "locations": [
+  {
+   "id": "loc-a",
+   "title": "Ночлежка"
+  },
+  {
+   "id": "loc-b",
+   "title": "Хозяйская половина"
+  },
+  {
+   "id": "loc-c",
+   "title": "Двор и пустырь"
+  },
+  {
+   "id": "loc-d",
+   "title": "Улица"
+  },
+  {
+   "id": "loc-e",
+   "title": "Участок"
+  },
+  {
+   "id": "loc-f",
+   "title": "Дорога"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "d.street",
+   "location": "loc-d",
+   "kind": "frame",
+   "asset": "scene/img-0541",
+   "subtitle": "улица у спуска",
+   "exits": [
+    {
+     "to": "a.cellar",
+     "label": "Вниз, в подвал",
+     "arrow": {
+      "spot": [
+       0.49,
+       0.62
+      ]
+     }
+    },
+    {
+     "to": "d.tavern",
+     "label": "В трактир",
+     "arrow": {
+      "spot": [
+       0.69,
+       0.56
+      ]
+     }
+    },
+    {
+     "to": "c.yard",
+     "label": "Во двор",
+     "arrow": {
+      "edge": "left"
+     }
+    },
+    {
+     "to": "e.desk",
+     "label": "В участок",
+     "arrow": {
+      "edge": "right"
+     },
+     "cond": {
+      "phase": [
+       "day",
+       "evening"
+      ],
+      "_dc": true
+     },
+     "lockedText": "Дверь участка заперта. Ночью и спозаранку с улицы не пускают, приём днём и вечером.",
+     "_dcText": true
+    }
+   ],
+   "ambience": "amb.street",
+   "provenance": "book",
+   "enterThought": "Мокрая улица на окраине, ночь после дождя. Под домом светится дверь в подвал. Чей это мир?",
+   "fx": "drip",
+   "writings": [
+    {
+     "id": "w5.sign",
+     "at": [
+      0.49,
+      0.37
+     ],
+     "w": 0.15,
+     "size": 7,
+     "rot": 0,
+     "style": "sign",
+     "text": "Ночлежная квартира. Нары три копейки, на печи пятак. Пьяных не пускать, в долг не держать.",
+     "clue": "clue.c5_sign"
+    },
+    {
+     "id": "w5.booth",
+     "at": [
+      0.14,
+      0.62
+     ],
+     "w": 0.05,
+     "size": 6,
+     "rot": 0,
+     "style": "enamel",
+     "text": "Пост № 3"
+    }
+   ]
+  },
+  {
+   "id": "d.tavern",
+   "location": "loc-d",
+   "kind": "frame",
+   "asset": "scene/img-0542",
+   "subtitle": "трактир",
+   "exits": [
+    {
+     "to": "d.street",
+     "label": "На улицу",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.tavern",
+   "provenance": "book",
+   "fx": "smoke flicker",
+   "writings": [
+    {
+     "id": "w5.chalk_t",
+     "at": [
+      0.73,
+      0.4
+     ],
+     "w": 0.14,
+     "size": 7,
+     "rot": -2,
+     "style": "chalk",
+     "text": "Мелом на доске: водка, селёдка, щи. Ночлежникам в долг не наливать."
+    },
+    {
+     "id": "w5.playbill",
+     "at": [
+      0.92,
+      0.36
+     ],
+     "w": 0.09,
+     "size": 6,
+     "rot": 1,
+     "style": "poster",
+     "text": "Городской театр. Трагедия о датском принце. В роли могильщика артист столичной сцены. Бенефис.",
+     "clue": "clue.c5_playbill"
+    }
+   ]
+  },
+  {
+   "id": "a.cellar",
+   "location": "loc-a",
+   "kind": "frame",
+   "asset": "scene/img-0511",
+   "subtitle": "подвал под сводами",
+   "exits": [
+    {
+     "to": "a.kitchen",
+     "label": "За перегородку",
+     "arrow": {
+      "spot": [
+       0.31,
+       0.5
+      ]
+     }
+    },
+    {
+     "to": "b.stair",
+     "label": "К хозяйской двери",
+     "arrow": {
+      "spot": [
+       0.62,
+       0.42
+      ]
+     }
+    },
+    {
+     "to": "a.bunks",
+     "label": "К нарам",
+     "arrow": {
+      "edge": "left"
+     }
+    },
+    {
+     "to": "c.yard",
+     "label": "Во двор",
+     "arrow": {
+      "edge": "right"
+     }
+    },
+    {
+     "to": "d.street",
+     "label": "Наверх, на улицу",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.cellar",
+   "provenance": "book",
+   "enterThought": "Подвал похож на пещеру. Своды чёрные от копоти, под потолком коптит лампа. Здесь ночуют те, кому больше некуда идти.",
+   "fx": "flicker dust drip",
+   "writings": [
+    {
+     "id": "w5.respect",
+     "at": [
+      0.46,
+      0.4
+     ],
+     "w": 0.11,
+     "size": 7,
+     "rot": -4,
+     "style": "chalk",
+     "text": "Кто-то вывел мелом по своду: человека надо уважать, а жалость его только унижает",
+     "clue": "clue.c5_respect"
+    },
+    {
+     "id": "w5.rules",
+     "at": [
+      0.76,
+      0.5
+     ],
+     "w": 0.06,
+     "size": 6,
+     "rot": 0,
+     "style": "notice",
+     "text": "Не плевать, не сорить, за угол платить вперёд. Хозяин."
+    }
+   ]
+  },
+  {
+   "id": "a.bunks",
+   "location": "loc-a",
+   "kind": "frame",
+   "asset": "scene/img-0512",
+   "subtitle": "нары",
+   "exits": [
+    {
+     "to": "a.cellar",
+     "label": "К столу",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.cellar",
+   "provenance": "book",
+   "fx": "flicker dust",
+   "writings": [
+    {
+     "id": "w5.plank",
+     "at": [
+      0.5,
+      0.12
+     ],
+     "w": 0.1,
+     "size": 6,
+     "rot": 3,
+     "style": "scratch",
+     "text": "Нацарапано на доске нар: сплю тут третью зиму, и ничего"
+    }
+   ]
+  },
+  {
+   "id": "a.kitchen",
+   "location": "loc-a",
+   "kind": "frame",
+   "asset": "scene/img-0513",
+   "subtitle": "кухня за перегородкой",
+   "exits": [
+    {
+     "to": "a.cellar",
+     "label": "В подвал",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.cellar",
+   "provenance": "book",
+   "fx": "embers smoke"
+  },
+  {
+   "id": "b.stair",
+   "location": "loc-b",
+   "kind": "frame",
+   "asset": "scene/img-0521",
+   "subtitle": "у хозяйской двери",
+   "exits": [
+    {
+     "to": "b.room",
+     "label": "В хозяйскую комнату",
+     "arrow": {
+      "spot": [
+       0.63,
+       0.45
+      ]
+     }
+    },
+    {
+     "to": "a.cellar",
+     "label": "Вниз, в подвал",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.cellar",
+   "provenance": "book",
+   "enterThought": "Узкий проход. Под дверью хозяина красный отсвет лампадки. В двери прорезан глазок.",
+   "fx": "flicker",
+   "writings": [
+    {
+     "id": "w5.debts",
+     "at": [
+      0.22,
+      0.42
+     ],
+     "w": 0.12,
+     "size": 7,
+     "rot": -2,
+     "style": "chalk",
+     "text": "Мелом столбиком: долги за углы. Слесарь 240 коп. Картузник 80. Торговка 35. Актёр, сапоги в залоге.",
+     "clue": "clue.c5_debts"
+    }
+   ]
+  },
+  {
+   "id": "b.room",
+   "location": "loc-b",
+   "kind": "frame",
+   "asset": "scene/img-0522",
+   "subtitle": "хозяйская комната",
+   "exits": [
+    {
+     "to": "b.stair",
+     "label": "В проход",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.room",
+   "provenance": "book",
+   "fx": "flicker"
+  },
+  {
+   "id": "c.yard",
+   "location": "loc-c",
+   "kind": "frame",
+   "asset": "scene/img-0531",
+   "subtitle": "двор",
+   "exits": [
+    {
+     "to": "a.cellar",
+     "label": "В подвал",
+     "arrow": {
+      "spot": [
+       0.68,
+       0.55
+      ]
+     }
+    },
+    {
+     "to": "c.waste",
+     "label": "На пустырь",
+     "arrow": {
+      "edge": "right"
+     }
+    },
+    {
+     "to": "d.street",
+     "label": "На улицу",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.yard",
+   "provenance": "book",
+   "enterThought": "Тесный двор между глухой стеной и сараями. Бурьян, дрова, лужи. Сюда выходят курить и ругаться.",
+   "fx": "drip",
+   "writings": [
+    {
+     "id": "w5.coal",
+     "at": [
+      0.2,
+      0.38
+     ],
+     "w": 0.12,
+     "size": 7,
+     "rot": -3,
+     "style": "chalk",
+     "text": "Углём, кривыми буквами: старик говорит, что зря никто не родится и всякий человек на что-нибудь годен",
+     "clue": "clue.c5_wall_y"
+    }
+   ]
+  },
+  {
+   "id": "c.waste",
+   "location": "loc-c",
+   "kind": "frame",
+   "asset": "scene/img-0532",
+   "subtitle": "пустырь",
+   "exits": [
+    {
+     "to": "c.yard",
+     "label": "Во двор",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "f.road",
+     "label": "На дорогу за город",
+     "arrow": {
+      "edge": "right"
+     },
+     "cond": {
+      "flag": "road.open"
+     }
+    }
+   ],
+   "ambience": "amb.waste",
+   "provenance": "book",
+   "enterThought": "Пустырь за домами. Бурьян по пояс, сухое дерево, яма. Сюда никто не ходит без нужды.",
+   "fx": "dust",
+   "writings": [
+    {
+     "id": "w5.fence",
+     "at": [
+      0.16,
+      0.43
+     ],
+     "w": 0.11,
+     "size": 7,
+     "rot": 2,
+     "style": "scratch",
+     "text": "Гвоздём по доскам: где-то за горами живут одной правдой, и зовут то место праведная земля",
+     "clue": "clue.c5_fence"
+    }
+   ]
+  },
+  {
+   "id": "e.desk",
+   "location": "loc-e",
+   "kind": "frame",
+   "asset": "scene/img-0551",
+   "subtitle": "участок",
+   "exits": [
+    {
+     "to": "e.cell",
+     "label": "В камеру",
+     "arrow": {
+      "spot": [
+       0.85,
+       0.45
+      ]
+     }
+    },
+    {
+     "to": "d.street",
+     "label": "На улицу",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.room",
+   "provenance": "book",
+   "enterThought": "Полицейский участок. Пахнет сургучом и мокрыми шинелями. Дежурного нет на месте.",
+   "fx": "flicker",
+   "writings": [
+    {
+     "id": "w5.wanted",
+     "at": [
+      0.47,
+      0.24
+     ],
+     "w": 0.11,
+     "size": 6,
+     "rot": 0,
+     "style": "notice",
+     "text": "Розыск. Старик пришлый, без паспорта, с котомкой и жестяным чайником. Называет себя по-разному. Пропал в ночь драки в ночлежке. Нужен как свидетель.",
+     "clue": "clue.c5_wanted"
+    },
+    {
+     "id": "w5.calendar",
+     "at": [
+      0.62,
+      0.31
+     ],
+     "w": 0.05,
+     "size": 7,
+     "rot": 0,
+     "style": "card",
+     "text": "1902. Март",
+     "clue": "clue.c5_calendar"
+    }
+   ]
+  },
+  {
+   "id": "e.cell",
+   "location": "loc-e",
+   "kind": "frame",
+   "asset": "scene/img-0552",
+   "subtitle": "камера",
+   "exits": [
+    {
+     "to": "e.desk",
+     "label": "В дежурную",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.clinic",
+   "provenance": "book",
+   "fx": "drip moon",
+   "writings": [
+    {
+     "id": "w5.scratch",
+     "at": [
+      0.52,
+      0.47
+     ],
+     "w": 0.1,
+     "size": 7,
+     "rot": -3,
+     "style": "scratch",
+     "text": "Нацарапано: старик звал в далёкий край начать сначала. А вышла казённая дорога.",
+     "clue": "clue.c5_scratch"
+    }
+   ]
+  },
+  {
+   "id": "f.road",
+   "location": "loc-f",
+   "kind": "frame",
+   "asset": "scene/img-0561",
+   "subtitle": "дорога за город",
+   "exits": [
+    {
+     "to": "c.waste",
+     "label": "Назад, к пустырю",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.night",
+   "provenance": "book",
+   "enterThought": "Рассвет. Разбитая дорога уходит от города к реке. У верстового столба кто-то бросил свои вещи.",
+   "fx": "dust",
+   "writings": [
+    {
+     "id": "w5.verst",
+     "at": [
+      0.13,
+      0.17
+     ],
+     "w": 0.07,
+     "size": 6,
+     "rot": -4,
+     "style": "enamel",
+     "text": "До губернского города 40 вёрст"
+    }
+   ]
+  }
+ ]
+}

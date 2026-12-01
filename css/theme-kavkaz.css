@@ -1,0 +1,113 @@
+/* v1.3, level 6 «Шесть шагов»: a spa town under the Caucasus in the 1830s. Pale mountain blue, snow peaks, white colonnades,
+   garnet and silver of an officer's uniform; silver braid icons, journal-leaf cards on a map of the mountains, a mountain mist
+   between places. Keyed by <body data-theme="kavkaz"> (case.json theme.id). Ambient extras: mist drifting low over the scene
+   (data-fx ~ mist), the shared moonlight, dust motes, candle flicker, drips and smoke.
+   Every motion here is off with prefers-reduced-motion and the calm setting (the #ambient layer itself is hidden there too). */
+@font-face { font-family: "Prata"; src: url("../fonts/Prata-Regular.woff2") format("woff2"); font-display: swap; }
+
+body[data-theme="kavkaz"] { --head: "Prata", "PT Serif", serif; --serif-head: "Prata", "PT Serif", serif; }
+
+/* ---------- HUD: a strip of night sky with a silver braid, buttons like uniform cloth with a garnet piping ---------- */
+body[data-theme="kavkaz"] #btn-think .ico { background-image: url("../themes/kavkaz/think.svg"); }
+body[data-theme="kavkaz"] #btn-pocket .ico { background-image: url("../themes/kavkaz/pocket.svg"); }
+body[data-theme="kavkaz"] #btn-board .ico { background-image: url("../themes/kavkaz/board.svg"); }
+body[data-theme="kavkaz"] #btn-journal .ico { background-image: url("../themes/kavkaz/journal.svg"); }
+body[data-theme="kavkaz"] #btn-menu .ico { background-image: url("../themes/kavkaz/menu.svg"); }
+body[data-theme="kavkaz"] #btn-look .ico { background-image: url("../themes/kavkaz/look.svg"); }
+body[data-theme="kavkaz"] #hud::before { background: linear-gradient(180deg, rgba(14,20,28,.94), rgba(18,28,40,.6) 70%, rgba(18,28,40,0)); }
+body[data-theme="kavkaz"] #hud::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px; pointer-events: none;
+  background: repeating-linear-gradient(90deg, rgba(223,230,238,.55) 0 6px, rgba(176,40,63,.6) 6px 8px); }
+body[data-theme="kavkaz"] .hud-btn.ib { border-radius: 4px; border: 1px solid #0b1118; color: #e3cc95;
+  background: linear-gradient(180deg, rgba(220,235,255,.07), rgba(0,0,0,.25)), #1d2a36;
+  box-shadow: inset 0 0 0 1px rgba(223,230,238,.18), inset 0 -2px 0 #b0283f, 0 2px 6px rgba(0,0,0,.55); }
+body[data-theme="kavkaz"] .hud-btn.ib .lbl { font-family: "Prata", var(--serif); font-size: .78rem; letter-spacing: .03em; }
+body[data-theme="kavkaz"] .hud-btn.ib:hover { box-shadow: inset 0 0 0 1px rgba(223,230,238,.35), inset 0 -2px 0 #d2405a, 0 0 14px rgba(143,176,200,.45); filter: brightness(1.12); }
+body[data-theme="kavkaz"] .hud-btn.ib .count { border-radius: 50%; background: #b0283f; }
+body[data-theme="kavkaz"] #verbs .hud-btn.ib.on { background: linear-gradient(180deg, #e9e3d4, #b9c6d3); color: #141c26; box-shadow: inset 0 -2px 0 #b0283f, 0 0 12px rgba(223,230,238,.5); }
+body[data-theme="kavkaz"] #where { font-family: "Prata", var(--serif); font-size: 1.05rem; color: #ebe4d2; letter-spacing: .02em; text-shadow: 0 1px 3px #000, 0 0 12px rgba(0,0,0,.8); }
+body[data-theme="kavkaz"] #where #clock { color: #c9a86a; }
+body[data-theme="kavkaz"] #where #loc-name { border-bottom: 1px dotted rgba(143,176,200,.6); }
+
+/* ---------- subtitles: a leaf of a journal with a garnet margin ---------- */
+body[data-theme="kavkaz"] .sub { background: linear-gradient(180deg, rgba(20,30,42,.94), rgba(14,20,28,.94)); color: #ebe4d2; border-left: 3px solid #b0283f; border-radius: 2px; }
+body[data-theme="kavkaz"] .sub .who { color: #a9c3d8; font-family: "Prata", var(--serif); letter-spacing: .03em; }
+body[data-theme="kavkaz"] .sub.echo { font-style: italic; color: #d9dfe6; }
+
+/* ---------- sheets: a clean journal page with a ruled margin ---------- */
+body[data-theme="kavkaz"] #sheet-card { background: linear-gradient(90deg, transparent 0 34px, rgba(176,40,63,.35) 34px 35px, transparent 35px),
+  radial-gradient(ellipse at 50% 0%, rgba(255,255,255,.35), transparent 60%), #e9e1cf url("../assets/ui/tx-paper30.webp") center / cover; background-blend-mode: normal, normal, multiply;
+  border: 1px solid #5c6d80; box-shadow: 0 0 0 5px #16202a, 0 0 0 6px #8fa3b7, 0 14px 46px rgba(0,0,0,.7); }
+body[data-theme="kavkaz"] #sheet h2, body[data-theme="kavkaz"] #sheet h3 { font-family: "Prata", var(--serif); color: #1c2430; letter-spacing: .01em; }
+body[data-theme="kavkaz"] .j-tab.on, body[data-theme="kavkaz"] .tab.on { background: #1d2a36; color: #e3cc95; }
+body[data-theme="kavkaz"] .toast { border-left-color: #b0283f; background: #16202a; color: #ebe4d2; }
+
+/* ---------- the sabretache (pocket): dark blue cloth, silver braid, a garnet field ---------- */
+.bag-kavkaz .bag-flap { background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(0,0,0,.2)), #1f2f45;
+  border-bottom: 3px double #dfe6ee; box-shadow: inset 0 0 0 4px #1f2f45, inset 0 0 0 5px rgba(223,230,238,.45); }
+.bag-kavkaz .bag-flap b { font-family: "Prata", var(--serif); font-size: 1.1rem; color: #ebe4d2; text-shadow: 0 1px 2px #000; }
+.bag-kavkaz .bag-bed { background: radial-gradient(ellipse at 50% 15%, rgba(176,40,63,.28), rgba(0,0,0,.55) 85%), #2a1820; box-shadow: inset 0 10px 24px rgba(0,0,0,.7); }
+.bag-kavkaz .bi .tlbl { color: #ebe4d2; text-shadow: 0 1px 2px #000; font-family: "Prata", var(--serif); }
+
+/* ---------- the board: an old map of the mountains, journal leaves, silver pins ---------- */
+.board.theme-kavkaz .cork, .board.theme-kavkaz .cork-inner { background:
+  repeating-linear-gradient(0deg, rgba(143,176,200,.08) 0 1px, transparent 1px 48px), repeating-linear-gradient(90deg, rgba(143,176,200,.08) 0 1px, transparent 1px 48px),
+  linear-gradient(170deg, #1e2c3a, #16202a 60%, #121a22); }
+.board.theme-kavkaz .cork { border-image: none; border: 10px solid #0e151c; box-shadow: inset 0 0 0 2px #7d8fa3, 0 8px 24px rgba(0,0,0,.6); }
+.board.theme-kavkaz .cork::after { background: radial-gradient(ellipse at 50% 0%, rgba(223,230,238,.12), transparent 50%), radial-gradient(ellipse at 50% 50%, transparent 50%, rgba(4,8,12,.6) 100%); }
+.board.theme-kavkaz .pin { background: radial-gradient(circle at 35% 30%, #ffffff, #b9c6d3 45%, #4f5e6e); border-radius: 50%; }
+.b11.bk-journal .b-body { position: relative; background:
+    radial-gradient(ellipse 60% 30% at 50% 100%, rgba(143,176,200,.12), transparent 70%),
+  linear-gradient(170deg, #1e2c3a, var(--board-bg) 60%); }
+.b11.bk-journal .b-body::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 90px; pointer-events: none; opacity: .35;
+  background: linear-gradient(to top right, transparent 49.5%, rgba(223,230,238,.25) 50%, transparent 50.5%) 0 100% / 180px 90px repeat-x,
+    linear-gradient(to top left, transparent 49.5%, rgba(223,230,238,.25) 50%, transparent 50.5%) 90px 100% / 180px 90px repeat-x; }
+.b11.bk-journal .ccard, .b11.bk-journal .bopt { border: 1px solid color-mix(in srgb, var(--card-edge) 60%, transparent); border-radius: 1px;
+  background: linear-gradient(90deg, transparent 0 7px, rgba(176,40,63,.4) 7px 8px, transparent 8px),
+    repeating-linear-gradient(180deg, transparent 0 21px, rgba(90,120,150,.16) 21px 22px), var(--card-bg);
+  box-shadow: 1px 3px 6px rgba(0,0,0,.45); }
+.b11.bk-journal .ccard:nth-child(3n+1) { transform: rotate(-.5deg); }
+.b11.bk-journal .ccard:nth-child(3n+2) { transform: rotate(.4deg); }
+.b11.bk-journal .cc-title { font-family: "Prata", var(--serif); font-size: .96rem; font-weight: normal; line-height: 1.32; }
+.b11.bk-journal .cc-type { background: var(--card-acc); border-radius: 1px; }
+.b11.bk-journal .bq { border: 1px solid #7d8fa3; border-radius: 2px; box-shadow: 0 0 0 3px rgba(22,32,42,.6), 2px 4px 0 rgba(0,0,0,.3); }
+.b11.bk-journal .bq-q, .b11.bk-journal .bq h4 { font-family: "Prata", var(--serif); }
+
+/* ---------- between places: a cloud of mountain mist rolls across ---------- */
+#trans.tr-mist { background: radial-gradient(ellipse 60% 40% at 20% 60%, rgba(226,233,240,.96) 0 35%, transparent 70%), radial-gradient(ellipse 55% 45% at 75% 40%, rgba(214,224,234,.96) 0 30%, transparent 70%),
+  radial-gradient(ellipse at 50% 50%, rgba(200,214,228,.95) 0 45%, rgba(200,214,228,.6) 70%, transparent 92%); filter: blur(12px); }
+#trans.tr-mist.on { animation: trMist 1.35s cubic-bezier(.45,0,.3,1) forwards; }
+@keyframes trMist { 0% { opacity: 0; transform: translateX(-28%) scale(1.1); } 35% { opacity: 1; transform: translateX(-4%) scale(1.35); } 60% { opacity: 1; transform: translateX(4%) scale(1.4); } 100% { opacity: 0; transform: translateX(26%) scale(1.5); } }
+
+/* ---------- the level curtain: night over the peaks, the snow catches the first light ---------- */
+#lvl-trans.lt-mist .lt-curtain { background: linear-gradient(180deg, #0e151c, #1a2734 55%, #2a3a4c); }
+#lvl-trans.lt-mist.lt-in .lt-curtain { animation-name: ltMistIn; animation-duration: .55s; }
+@keyframes ltMistIn { from { opacity: 0; filter: blur(14px); } to { opacity: 1; filter: blur(0); } }
+#lvl-trans.lt-mist .lt-motif { background:
+  linear-gradient(to top right, transparent 49.6%, rgba(233,227,212,.85) 50%, rgba(233,227,212,.85) 52%, transparent 52.5%) 22% 78% / 30% 26% no-repeat,
+  linear-gradient(to top left, transparent 49.6%, rgba(233,227,212,.85) 50%, rgba(233,227,212,.85) 52%, transparent 52.5%) 51.9% 78% / 30% 26% no-repeat,
+  linear-gradient(to top right, transparent 49.6%, rgba(201,168,106,.7) 50%, rgba(201,168,106,.7) 51.5%, transparent 52%) 52% 80% / 26% 22% no-repeat,
+  linear-gradient(to top left, transparent 49.6%, rgba(201,168,106,.7) 50%, rgba(201,168,106,.7) 51.5%, transparent 52%) 77.8% 80% / 26% 22% no-repeat,
+  radial-gradient(ellipse 70% 20% at 50% 88%, rgba(214,224,234,.5), transparent 70%); animation: ltPeaks 2.4s ease-out both; }
+@keyframes ltPeaks { 0% { opacity: 0; transform: translateY(4%); } 40% { opacity: .6; } 100% { opacity: 1; transform: none; } }
+#lvl-trans.lt-mist.lt-out .lt-curtain { animation-name: ltMistAway; animation-duration: .8s; animation-timing-function: cubic-bezier(.5,0,.3,1); }
+#lvl-trans.lt-mist.lt-out .lt-motif { animation: ltOutFade .5s ease both; }
+@keyframes ltMistAway { from { opacity: 1; filter: blur(0); transform: none; } to { opacity: 0; filter: blur(18px); transform: scale(1.08); } }
+#lvl-trans.lt-mist .lt-title { font-family: "Prata", var(--serif); letter-spacing: .04em; color: #ebe4d2; }
+#lvl-trans.lt-mist .lt-num { color: #c9a86a; }
+
+/* ---------- ambient: low mountain mist, a cool candle, the shared moonlight ---------- */
+#ambient[data-fx~="mist"]::before { content: ""; position: absolute; left: -30%; bottom: -6%; width: 160%; height: 45%; pointer-events: none; filter: blur(16px);
+  background: radial-gradient(ellipse 22% 40% at 20% 70%, rgba(230,236,242,.22), transparent 70%), radial-gradient(ellipse 26% 45% at 55% 75%, rgba(225,232,240,.2), transparent 70%),
+    radial-gradient(ellipse 20% 35% at 85% 65%, rgba(230,236,242,.18), transparent 70%); animation: kvMist 26s ease-in-out infinite alternate; }
+@keyframes kvMist { from { transform: translate3d(-6%, 0, 0); opacity: .75; } 50% { opacity: 1; } to { transform: translate3d(8%, -3%, 0); opacity: .8; } }
+body[data-theme="kavkaz"] #ambient .flicker { background: radial-gradient(ellipse 60% 55% at 50% 30%, rgba(255,214,150,.12), transparent 70%), radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(4,8,14,.3) 100%);
+  animation: kvCandle 6.1s ease-in-out infinite; }
+@keyframes kvCandle { 0%, 100% { opacity: .9; } 18% { opacity: .7; } 22% { opacity: .95; } 47% { opacity: .82; } 63% { opacity: 1; } 80% { opacity: .72; } }
+body[data-theme="kavkaz"] #ambient .dust { background: rgba(230,236,242,.6); box-shadow: 0 0 4px rgba(200,214,228,.35); }
+body[data-theme="kavkaz"] #viewport:has(#ambient[data-fx~='flicker']) #light { animation: candle 4.8s ease-in-out infinite; }
+
+/* ---------- reduced motion and calm: keep the look, stop the motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  #trans.tr-mist, #lvl-trans.lt-mist *, body[data-theme="kavkaz"] #ambient *, body[data-theme="kavkaz"] #light, .b11.bk-journal .ccard { animation: none !important; transition: none !important; }
+}
+body.calm[data-theme="kavkaz"] #light, body.calm #lvl-trans.lt-mist *, body.calm #trans.tr-mist { animation: none !important; }

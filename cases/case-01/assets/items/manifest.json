@@ -1,0 +1,50 @@
+{
+ "candle": {
+  "w": 850,
+  "h": 850,
+  "file": "candle.webp",
+  "thumb": "candle-t.webp",
+  "cut": "candle-cut.webp",
+  "cutW": 640,
+  "cutH": 459
+ },
+ "matches": {
+  "w": 902,
+  "h": 861,
+  "file": "matches.webp",
+  "thumb": "matches-t.webp",
+  "cut": "matches-cut.webp",
+  "cutW": 640,
+  "cutH": 447
+ },
+ "key": {
+  "w": 778,
+  "h": 778,
+  "file": "key.webp",
+  "thumb": "key-t.webp",
+  "cut": "key-cut.webp",
+  "cutW": 640,
+  "cutH": 569
+ },
+ "knife": {
+  "w": 902,
+  "h": 881,
+  "file": "knife.webp",
+  "thumb": "knife-t.webp",
+  "cut": "knife-cut.webp",
+  "cutW": 640,
+  "cutH": 423
+ },
+ "litho": {
+  "w": 708,
+  "h": 1014,
+  "file": "litho.webp",
+  "thumb": "litho-t.webp"
+ },
+ "parcel": {
+  "w": 716,
+  "h": 648,
+  "file": "parcel.webp",
+  "thumb": "parcel-t.webp"
+ }
+}

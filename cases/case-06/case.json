@@ -1,0 +1,127 @@
+{
+ "schemaVersion": 2,
+ "id": "case-06",
+ "series": "Архив теней",
+ "number": 6,
+ "title": "Шесть шагов",
+ "ageRating": "16+",
+ "notice": "Это место из классического литературного произведения. Часть деталей придумана для игры, но не противоречит книге. Всё раскроется после вашего ответа.",
+ "ageNotice": "16+. Дуэль и гибель человека, жестокая любовная игра, война за кадром. Сцен насилия нет.",
+ "frame": "Эта папка в «Архиве теней» пахнет серой кислых источников и порохом. Внутри слепок горного курорта, ущелья и пограничной крепости в первой половине позапрошлого века. Осмотритесь и восстановите подпись: какое это произведение и чей это мир.",
+ "startNode": "b.spring",
+ "startTime": 1140,
+ "endTime": 1440,
+ "realSecPerGameMin": 12,
+ "timeCost": {
+  "move": 1,
+  "location": 6,
+  "read": 3,
+  "inspect": 1,
+  "wait": 30
+ },
+ "answerSalt": "c06-8a2f7c1e93",
+ "answerHash": "sha256:b9cb45138f1123148a856418e636efe10dd9419b0f6c3f021e4583f7077c18e9",
+ "workHash": "sha256:31fa15a75b3c0e374c541806481b8ca436e468bc6cb6928ca318272ff2687d7a",
+ "debrief": "debrief.enc",
+ "files": [
+  "locations",
+  "hotspots",
+  "items",
+  "documents",
+  "audio",
+  "presences",
+  "clues",
+  "combos",
+  "profile",
+  "events",
+  "hints",
+  "finale",
+  "chains"
+ ],
+ "theme": {
+  "id": "kavkaz",
+  "pocket": "Ташка",
+  "board": "Доска",
+  "journal": "Журнал",
+  "think": "Подумать",
+  "look": "Осмотреть",
+  "transition": "mist",
+  "music": {
+   "inside": "kv-room",
+   "outside": "kv-mount",
+   "insideAmb": [
+    "amb.room",
+    "amb.grotto",
+    "amb.ball",
+    "amb.salon",
+    "amb.fort"
+   ]
+  },
+  "art": "1830s Caucasus spa town: pale mountain blue, snow peaks, white colonnades, garnet and silver officer details, candlelit interiors, romantic oil",
+  "vars": {
+   "--acc": "#c9a86a",
+   "--acc-glow": "rgba(220,200,150,.7)",
+   "--acc2": "#8fb0c8",
+   "--frame": "#121a22",
+   "--paper": "#e9e1cf",
+   "--hud-bg": "rgba(14,20,28,.9)",
+   "--hud-ink": "#e9e3d4",
+   "--btn-face": "#1d2a36",
+   "--btn-ink": "#e3cc95"
+  },
+  "card": {
+   "kind": "journal",
+   "label": "Листок журнала",
+   "vars": {
+    "board-bg": "#16202a",
+    "board-ink": "#ebe4d2",
+    "card-bg": "#f0e9d8",
+    "card-ink": "#1c2430",
+    "card-edge": "#7d8fa3",
+    "card-acc": "#8a2236",
+    "card-font": "\"Prata\", \"PT Serif\", Georgia, serif",
+    "q-bg": "#f6f1e4",
+    "q-ink": "#141c26"
+   }
+  }
+ },
+ "dayCycle": {
+  "phases": [
+   {
+    "id": "morning",
+    "from": 300
+   },
+   {
+    "id": "day",
+    "from": 600
+   },
+   {
+    "id": "evening",
+    "from": 1020
+   },
+   {
+    "id": "night",
+    "from": 1320
+   }
+  ],
+  "wake": 330,
+  "nightCap": 1710,
+  "light": {
+   "morning": "morning",
+   "day": "day",
+   "evening": "dusk",
+   "night": "night"
+  },
+  "sleep": {
+   "obj": "o.bed",
+   "node": "a.room",
+   "label": "Лечь на походную кровать до утра",
+   "text": "Вы ложитесь на походную кровать. За окном шумит горный ручей. Будит розовый свет на снежных вершинах."
+  },
+  "sleepFrom": [
+   "day",
+   "evening",
+   "night"
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 2,
+ "events": [
+  {
+   "id": "ev.moon_gone",
+   "when": {
+    "time": {
+     "minGte": 1230
+    }
+   },
+   "do": [
+    {
+     "flag": "moon.gone"
+    },
+    {
+     "notice": "С неба пропал месяц. Стало темно, поднимается метель."
+    }
+   ]
+  },
+  {
+   "id": "ev.road",
+   "when": {
+    "any": [
+     {
+      "clue": "clue.echo_patsyuk"
+     },
+     {
+      "obs": "obs.ride"
+     }
+    ]
+   },
+   "do": [
+    {
+     "flag": "road.open"
+    },
+    {
+     "notice": "Теперь понятно, куда ведут следы. С края села открылась дальняя дорога."
+    }
+   ]
+  }
+ ],
+ "lighting": [
+  {
+   "fromMin": 0,
+   "mode": "dusk"
+  },
+  {
+   "fromMin": 1080,
+   "mode": "night"
+  },
+  {
+   "fromMin": 1230,
+   "mode": "moonless"
+  }
+ ]
+}

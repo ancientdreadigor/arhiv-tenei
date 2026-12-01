@@ -1,0 +1,1467 @@
+{
+ "schemaVersion": 2,
+ "hotspots": [
+  {
+   "id": "hs.0001",
+   "node": "d.street",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.03,
+     0.14,
+     0.21,
+     0.72
+    ]
+   },
+   "onClick": {
+    "inspect": "o.booth"
+   }
+  },
+  {
+   "id": "hs.0002",
+   "node": "d.street",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.29,
+     0.11,
+     0.07,
+     0.75
+    ]
+   },
+   "onClick": {
+    "inspect": "o.lamppost"
+   }
+  },
+  {
+   "id": "hs.0003",
+   "node": "d.street",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.82,
+     0.17,
+     0.06,
+     0.25
+    ]
+   },
+   "onClick": {
+    "inspect": "o.church"
+   }
+  },
+  {
+   "id": "hs.0004",
+   "node": "d.street",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.89,
+     0.58,
+     0.11,
+     0.3
+    ]
+   },
+   "onClick": {
+    "inspect": "o.wheel"
+   }
+  },
+  {
+   "id": "hs.0005",
+   "node": "d.street",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.4,
+     0.78,
+     0.38,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.puddles"
+   }
+  },
+  {
+   "id": "hs.0006",
+   "node": "d.tavern",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.36,
+     0.21,
+     0.28
+    ]
+   },
+   "onClick": {
+    "inspect": "o.bottles"
+   }
+  },
+  {
+   "id": "hs.0007",
+   "node": "d.tavern",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.07,
+     0.66,
+     0.08,
+     0.08
+    ]
+   },
+   "onClick": {
+    "inspect": "o.matchbox"
+   }
+  },
+  {
+   "id": "hs.0008",
+   "node": "d.tavern",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.18,
+     0.61,
+     0.07,
+     0.08
+    ]
+   },
+   "onClick": {
+    "inspect": "o.bell"
+   }
+  },
+  {
+   "id": "hs.0009",
+   "node": "d.tavern",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.23,
+     0.35,
+     0.19,
+     0.27
+    ]
+   },
+   "onClick": {
+    "inspect": "o.organ"
+   },
+   "echo": {
+    "audio": "audio.echo_organ",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "Шарманка тянет что-то тюремное."
+  },
+  {
+   "id": "hs.0010",
+   "node": "d.tavern",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.43,
+     0.68,
+     0.28,
+     0.16
+    ]
+   },
+   "onClick": {
+    "inspect": "o.newspaper"
+   }
+  },
+  {
+   "id": "hs.0011",
+   "node": "d.tavern",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.73,
+     0.5,
+     0.13,
+     0.42
+    ]
+   },
+   "onClick": {
+    "inspect": "o.guitar"
+   }
+  },
+  {
+   "id": "hs.0012",
+   "node": "a.cellar",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.17,
+     0.25,
+     0.75
+    ]
+   },
+   "onClick": {
+    "inspect": "o.stove"
+   }
+  },
+  {
+   "id": "hs.0013",
+   "node": "a.cellar",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.14,
+     0.43,
+     0.09,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.pot"
+   }
+  },
+  {
+   "id": "hs.0014",
+   "node": "a.cellar",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.42,
+     0.2,
+     0.09,
+     0.15
+    ]
+   },
+   "onClick": {
+    "inspect": "o.lamp_hang"
+   }
+  },
+  {
+   "id": "hs.0015",
+   "node": "a.cellar",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.44,
+     0.55,
+     0.1,
+     0.16
+    ]
+   },
+   "onClick": {
+    "inspect": "o.kettle_t"
+   },
+   "echo": {
+    "audio": "audio.echo_table",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "За столом будто только что шлёпали картами."
+  },
+  {
+   "id": "hs.0016",
+   "node": "a.cellar",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.5,
+     0.7,
+     0.09,
+     0.07
+    ]
+   },
+   "onClick": {
+    "inspect": "o.cards"
+   }
+  },
+  {
+   "id": "hs.0017",
+   "node": "a.cellar",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.6,
+     0.63,
+     0.05,
+     0.08
+    ]
+   },
+   "onClick": {
+    "inspect": "o.mug"
+   }
+  },
+  {
+   "id": "hs.0018",
+   "node": "a.cellar",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.83,
+     0.12,
+     0.15,
+     0.3
+    ]
+   },
+   "onClick": {
+    "inspect": "o.window_c"
+   }
+  },
+  {
+   "id": "hs.0019",
+   "node": "a.cellar",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.84,
+     0.58,
+     0.16,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.caps"
+   }
+  },
+  {
+   "id": "hs.0020",
+   "node": "a.cellar",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.78,
+     0.73,
+     0.13,
+     0.13
+    ]
+   },
+   "onClick": {
+    "inspect": "o.capbench"
+   }
+  },
+  {
+   "id": "hs.0021",
+   "node": "a.bunks",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.02,
+     0.37,
+     0.19,
+     0.57
+    ]
+   },
+   "onClick": {
+    "inspect": "o.curtain"
+   },
+   "echo": {
+    "audio": "audio.echo_curtain",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "За занавеской кто-то тяжело дышит."
+  },
+  {
+   "id": "hs.0022",
+   "node": "a.bunks",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.23,
+     0.75,
+     0.11,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.cup"
+   }
+  },
+  {
+   "id": "hs.0023",
+   "node": "a.bunks",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.07,
+     0.22,
+     0.25,
+     0.13
+    ]
+   },
+   "onClick": {
+    "inspect": "o.upper"
+   }
+  },
+  {
+   "id": "hs.0024",
+   "node": "a.bunks",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.37,
+     0.56,
+     0.26,
+     0.17
+    ]
+   },
+   "onClick": {
+    "inspect": "o.lower"
+   }
+  },
+  {
+   "id": "hs.0025",
+   "node": "a.bunks",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.36,
+     0.8,
+     0.28,
+     0.17
+    ]
+   },
+   "onClick": {
+    "inspect": "o.under_bunks"
+   }
+  },
+  {
+   "id": "hs.0026",
+   "node": "a.bunks",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.67,
+     0.22,
+     0.11,
+     0.24
+    ]
+   },
+   "onClick": {
+    "inspect": "o.bundle"
+   }
+  },
+  {
+   "id": "hs.0027",
+   "node": "a.bunks",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.76,
+     0.36,
+     0.07,
+     0.12
+    ]
+   },
+   "onClick": {
+    "inspect": "o.kettle_b"
+   }
+  },
+  {
+   "id": "hs.0028",
+   "node": "a.bunks",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.67,
+     0.68,
+     0.32,
+     0.22
+    ]
+   },
+   "onClick": {
+    "inspect": "o.vice"
+   }
+  },
+  {
+   "id": "hs.0029",
+   "node": "a.bunks",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.89,
+     0.43,
+     0.1,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.candle_b"
+   }
+  },
+  {
+   "id": "hs.0030",
+   "node": "a.bunks",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.78,
+     0.08,
+     0.07,
+     0.17
+    ]
+   },
+   "onClick": {
+    "inspect": "o.window_b"
+   }
+  },
+  {
+   "id": "hs.0031",
+   "node": "a.kitchen",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.03,
+     0.08,
+     0.24,
+     0.62
+    ]
+   },
+   "onClick": {
+    "inspect": "o.frockcoat"
+   }
+  },
+  {
+   "id": "hs.0032",
+   "node": "a.kitchen",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.26,
+     0.22,
+     0.1,
+     0.14
+    ]
+   },
+   "onClick": {
+    "inspect": "o.jars"
+   }
+  },
+  {
+   "id": "hs.0033",
+   "node": "a.kitchen",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.36,
+     0.11,
+     0.06,
+     0.24
+    ]
+   },
+   "onClick": {
+    "inspect": "o.lamp_shelf"
+   }
+  },
+  {
+   "id": "hs.0034",
+   "node": "a.kitchen",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.28,
+     0.57,
+     0.22,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.dumplings"
+   }
+  },
+  {
+   "id": "hs.0035",
+   "node": "a.kitchen",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.44,
+     0.48,
+     0.12,
+     0.18
+    ]
+   },
+   "onClick": {
+    "inspect": "o.pot_k"
+   }
+  },
+  {
+   "id": "hs.0036",
+   "node": "a.kitchen",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.55,
+     0.3,
+     0.11,
+     0.33
+    ]
+   },
+   "onClick": {
+    "inspect": "o.samovar"
+   }
+  },
+  {
+   "id": "hs.0037",
+   "node": "a.kitchen",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.6,
+     0.68,
+     0.15,
+     0.12
+    ]
+   },
+   "onClick": {
+    "inspect": "o.book"
+   }
+  },
+  {
+   "id": "hs.0038",
+   "node": "a.kitchen",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.84,
+     0.53,
+     0.16,
+     0.4
+    ]
+   },
+   "onClick": {
+    "inspect": "o.trunk"
+   }
+  },
+  {
+   "id": "hs.0039",
+   "node": "a.kitchen",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.7,
+     0.3,
+     0.15,
+     0.36
+    ]
+   },
+   "onClick": {
+    "inspect": "o.oven"
+   }
+  },
+  {
+   "id": "hs.0040",
+   "node": "b.stair",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.6,
+     0.18,
+     0.07,
+     0.07
+    ]
+   },
+   "onClick": {
+    "inspect": "o.peephole"
+   }
+  },
+  {
+   "id": "hs.0041",
+   "node": "b.stair",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.53,
+     0.04,
+     0.21,
+     0.5
+    ]
+   },
+   "onClick": {
+    "inspect": "o.door_h"
+   },
+   "echo": {
+    "audio": "audio.echo_door",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "За дверью злой шёпот."
+  },
+  {
+   "id": "hs.0042",
+   "node": "b.stair",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.56,
+     0.56,
+     0.18,
+     0.05
+    ]
+   },
+   "onClick": {
+    "inspect": "o.redlight"
+   }
+  },
+  {
+   "id": "hs.0043",
+   "node": "b.stair",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.86,
+     0.09,
+     0.07,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.hook"
+   }
+  },
+  {
+   "id": "hs.0044",
+   "node": "b.stair",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.83,
+     0.46,
+     0.07,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.candle_s"
+   }
+  },
+  {
+   "id": "hs.0045",
+   "node": "b.stair",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.79,
+     0.62,
+     0.18,
+     0.34
+    ]
+   },
+   "onClick": {
+    "inspect": "o.bucket"
+   }
+  },
+  {
+   "id": "hs.0046",
+   "node": "b.room",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.05,
+     0.02,
+     0.13,
+     0.43
+    ]
+   },
+   "onClick": {
+    "inspect": "o.icon"
+   }
+  },
+  {
+   "id": "hs.0047",
+   "node": "b.room",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.45,
+     0.28,
+     0.47
+    ]
+   },
+   "onClick": {
+    "inspect": "o.bed_h"
+   }
+  },
+  {
+   "id": "hs.0048",
+   "node": "b.room",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.29,
+     0.56,
+     0.11,
+     0.14
+    ]
+   },
+   "onClick": {
+    "inspect": "o.abacus"
+   }
+  },
+  {
+   "id": "hs.0049",
+   "node": "b.room",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.37,
+     0.63,
+     0.18,
+     0.14
+    ]
+   },
+   "onClick": {
+    "inspect": "o.ledger"
+   }
+  },
+  {
+   "id": "hs.0050",
+   "node": "b.room",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.42,
+     0.35,
+     0.1,
+     0.26
+    ]
+   },
+   "onClick": {
+    "inspect": "o.samovar_h"
+   }
+  },
+  {
+   "id": "hs.0051",
+   "node": "b.room",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.54,
+     0.52,
+     0.22,
+     0.28
+    ]
+   },
+   "onClick": {
+    "inspect": "o.dresser"
+   }
+  },
+  {
+   "id": "hs.0052",
+   "node": "b.room",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.64,
+     0.09,
+     0.1,
+     0.25
+    ]
+   },
+   "onClick": {
+    "inspect": "o.mirror"
+   }
+  },
+  {
+   "id": "hs.0053",
+   "node": "b.room",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.78,
+     0.03,
+     0.21,
+     0.8
+    ]
+   },
+   "onClick": {
+    "inspect": "o.curtain_h"
+   },
+   "echo": {
+    "audio": "audio.echo_plot",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "За портьерой шепчутся двое."
+  },
+  {
+   "id": "hs.0054",
+   "node": "c.yard",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.6,
+     0.29,
+     0.32
+    ]
+   },
+   "onClick": {
+    "inspect": "o.logs"
+   }
+  },
+  {
+   "id": "hs.0055",
+   "node": "c.yard",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.2,
+     0.5,
+     0.25,
+     0.24
+    ]
+   },
+   "onClick": {
+    "inspect": "o.sledge"
+   }
+  },
+  {
+   "id": "hs.0056",
+   "node": "c.yard",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.41,
+     0.23,
+     0.11,
+     0.38
+    ]
+   },
+   "onClick": {
+    "inspect": "o.shed"
+   }
+  },
+  {
+   "id": "hs.0057",
+   "node": "c.yard",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.73,
+     0.45,
+     0.19,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.bench_y"
+   },
+   "echo": {
+    "audio": "audio.echo_bench",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "На лавке будто кто-то только что сидел и говорил вполголоса."
+  },
+  {
+   "id": "hs.0058",
+   "node": "c.yard",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.8,
+     0.71,
+     0.17,
+     0.22
+    ]
+   },
+   "onClick": {
+    "inspect": "o.barrel"
+   }
+  },
+  {
+   "id": "hs.0059",
+   "node": "c.yard",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.4,
+     0.8,
+     0.12,
+     0.14
+    ]
+   },
+   "onClick": {
+    "inspect": "o.puddle"
+   }
+  },
+  {
+   "id": "hs.0060",
+   "node": "c.waste",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.34,
+     0.07,
+     0.15,
+     0.55
+    ]
+   },
+   "onClick": {
+    "inspect": "o.tree"
+   }
+  },
+  {
+   "id": "hs.0061",
+   "node": "c.waste",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.3,
+     0.66,
+     0.13,
+     0.14
+    ]
+   },
+   "onClick": {
+    "inspect": "o.wig"
+   }
+  },
+  {
+   "id": "hs.0062",
+   "node": "c.waste",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.21,
+     0.75,
+     0.13,
+     0.15
+    ]
+   },
+   "onClick": {
+    "inspect": "o.paper_w"
+   }
+  },
+  {
+   "id": "hs.0063",
+   "node": "c.waste",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.36,
+     0.77,
+     0.13,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.bottle"
+   }
+  },
+  {
+   "id": "hs.0064",
+   "node": "c.waste",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.62,
+     0.52,
+     0.32,
+     0.22
+    ]
+   },
+   "onClick": {
+    "inspect": "o.pit"
+   },
+   "echo": {
+    "audio": "audio.echo_waste",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "Над ямой свистит ветер."
+  },
+  {
+   "id": "hs.0065",
+   "node": "c.waste",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.6,
+     0.31,
+     0.3,
+     0.16
+    ]
+   },
+   "onClick": {
+    "inspect": "o.town"
+   }
+  },
+  {
+   "id": "hs.0066",
+   "node": "c.waste",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.65,
+     0.13,
+     0.07,
+     0.11
+    ]
+   },
+   "onClick": {
+    "inspect": "o.moon"
+   }
+  },
+  {
+   "id": "hs.0067",
+   "node": "e.desk",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.04,
+     0.17,
+     0.6
+    ]
+   },
+   "onClick": {
+    "inspect": "o.cap_coat"
+   }
+  },
+  {
+   "id": "hs.0068",
+   "node": "e.desk",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.17,
+     0.18,
+     0.21,
+     0.66
+    ]
+   },
+   "onClick": {
+    "inspect": "o.cabinet"
+   }
+  },
+  {
+   "id": "hs.0069",
+   "node": "e.desk",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.44,
+     0.6,
+     0.15,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.register"
+   }
+  },
+  {
+   "id": "hs.0070",
+   "node": "e.desk",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.59,
+     0.64,
+     0.11,
+     0.09
+    ]
+   },
+   "onClick": {
+    "inspect": "o.knife_e"
+   }
+  },
+  {
+   "id": "hs.0071",
+   "node": "e.desk",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.67,
+     0.18,
+     0.06,
+     0.3
+    ]
+   },
+   "onClick": {
+    "inspect": "o.keys_e"
+   }
+  },
+  {
+   "id": "hs.0072",
+   "node": "e.desk",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.94,
+     0.2,
+     0.06,
+     0.55
+    ]
+   },
+   "onClick": {
+    "inspect": "o.sabre"
+   }
+  },
+  {
+   "id": "hs.0073",
+   "node": "e.cell",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.55,
+     0.44,
+     0.42
+    ]
+   },
+   "onClick": {
+    "inspect": "o.plank_bed"
+   }
+  },
+  {
+   "id": "hs.0074",
+   "node": "e.cell",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.1,
+     0.6,
+     0.13,
+     0.12
+    ]
+   },
+   "onClick": {
+    "inspect": "o.cap_cell"
+   }
+  },
+  {
+   "id": "hs.0075",
+   "node": "e.cell",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.33,
+     0.03,
+     0.16,
+     0.25
+    ]
+   },
+   "onClick": {
+    "inspect": "o.window_cell"
+   },
+   "echo": {
+    "audio": "audio.echo_cell",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "С потолка капает. Кто-то вздыхает за стеной."
+  },
+  {
+   "id": "hs.0076",
+   "node": "e.cell",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.63,
+     0.71,
+     0.16,
+     0.14
+    ]
+   },
+   "onClick": {
+    "inspect": "o.mug_bread"
+   }
+  },
+  {
+   "id": "hs.0077",
+   "node": "e.cell",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.84,
+     0.18,
+     0.16,
+     0.62
+    ]
+   },
+   "onClick": {
+    "inspect": "o.dark_corner"
+   }
+  },
+  {
+   "id": "hs.0078",
+   "node": "f.road",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.08,
+     0.1,
+     0.1,
+     0.4
+    ]
+   },
+   "onClick": {
+    "inspect": "o.milestone"
+   }
+  },
+  {
+   "id": "hs.0079",
+   "node": "f.road",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.15,
+     0.56,
+     0.18,
+     0.3
+    ]
+   },
+   "onClick": {
+    "inspect": "o.staff"
+   }
+  },
+  {
+   "id": "hs.0080",
+   "node": "f.road",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.2,
+     0.7,
+     0.08,
+     0.11
+    ]
+   },
+   "onClick": {
+    "inspect": "o.kettle_r"
+   }
+  },
+  {
+   "id": "hs.0081",
+   "node": "f.road",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.33,
+     0.62,
+     0.3,
+     0.33
+    ]
+   },
+   "onClick": {
+    "inspect": "o.road"
+   }
+  },
+  {
+   "id": "hs.0082",
+   "node": "f.road",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.54,
+     0.1,
+     0.15,
+     0.45
+    ]
+   },
+   "onClick": {
+    "inspect": "o.birches"
+   },
+   "echo": {
+    "audio": "audio.echo_road",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "Берёзы шумят, будто кто-то говорит вполголоса."
+  },
+  {
+   "id": "hs.0083",
+   "node": "f.road",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.69,
+     0.33,
+     0.05,
+     0.25
+    ]
+   },
+   "onClick": {
+    "inspect": "o.cross"
+   }
+  },
+  {
+   "id": "hs.0084",
+   "node": "f.road",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.76,
+     0.38,
+     0.24,
+     0.14
+    ]
+   },
+   "onClick": {
+    "inspect": "o.river"
+   }
+  },
+  {
+   "id": "hs.0085",
+   "node": "d.tavern",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.52,
+     0.85,
+     0.08,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.tavern_scrap"
+   }
+  },
+  {
+   "id": "hs.0086",
+   "node": "b.room",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.59,
+     0.37,
+     0.13,
+     0.13
+    ]
+   },
+   "onClick": {
+    "inspect": "o.cashbox"
+   }
+  },
+  {
+   "id": "hs.0087",
+   "node": "c.yard",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.54,
+     0.63,
+     0.08,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.yard_scrap"
+   }
+  },
+  {
+   "id": "hs.0088",
+   "node": "a.bunks",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.64,
+     0.44,
+     0.09,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.tinchest"
+   }
+  }
+ ]
+}

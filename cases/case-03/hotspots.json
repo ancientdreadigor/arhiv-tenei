@@ -1,0 +1,1349 @@
+{
+ "schemaVersion": 2,
+ "hotspots": [
+  {
+   "id": "hs.0001",
+   "node": "a.salon",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.31,
+     0.79,
+     0.13,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.letter_tray"
+   }
+  },
+  {
+   "id": "hs.0002",
+   "node": "a.salon",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.45,
+     0.79,
+     0.11,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.fan"
+   }
+  },
+  {
+   "id": "hs.0003",
+   "node": "a.salon",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.24,
+     0.16,
+     0.11,
+     0.25
+    ]
+   },
+   "onClick": {
+    "inspect": "o.portrait"
+   }
+  },
+  {
+   "id": "hs.0004",
+   "node": "a.salon",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.09,
+     0.47,
+     0.27,
+     0.27
+    ]
+   },
+   "onClick": {
+    "inspect": "o.piano"
+   }
+  },
+  {
+   "id": "hs.0005",
+   "node": "a.salon",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.43,
+     0.1,
+     0.17,
+     0.25
+    ]
+   },
+   "onClick": {
+    "inspect": "o.mirror"
+   },
+   "echo": {
+    "audio": "audio.echo_salon",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "В зеркале дрожат огни люстры."
+  },
+  {
+   "id": "hs.0006",
+   "node": "a.salon",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.49,
+     0.35,
+     0.06,
+     0.12
+    ]
+   },
+   "onClick": {
+    "inspect": "o.clock"
+   }
+  },
+  {
+   "id": "hs.0007",
+   "node": "a.salon",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.42,
+     0.5,
+     0.2,
+     0.24
+    ]
+   },
+   "onClick": {
+    "inspect": "o.fireplace"
+   }
+  },
+  {
+   "id": "hs.0008",
+   "node": "a.salon",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.36,
+     0.56,
+     0.08,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.samovar"
+   }
+  },
+  {
+   "id": "hs.0009",
+   "node": "a.salon",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.69,
+     0.56,
+     0.24,
+     0.4
+    ]
+   },
+   "onClick": {
+    "inspect": "o.shawl"
+   }
+  },
+  {
+   "id": "hs.0010",
+   "node": "a.salon",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.82,
+     0.06,
+     0.14,
+     0.5
+    ]
+   },
+   "onClick": {
+    "inspect": "o.window_salon"
+   }
+  },
+  {
+   "id": "hs.0011",
+   "node": "a.boudoir",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.13,
+     0.62,
+     0.19,
+     0.15
+    ]
+   },
+   "onClick": {
+    "inspect": "o.novel_b"
+   }
+  },
+  {
+   "id": "hs.0012",
+   "node": "a.boudoir",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.015,
+     0.57,
+     0.06,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.vial"
+   }
+  },
+  {
+   "id": "hs.0013",
+   "node": "a.boudoir",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.065,
+     0.66,
+     0.04,
+     0.11
+    ]
+   },
+   "onClick": {
+    "inspect": "o.candle_b"
+   }
+  },
+  {
+   "id": "hs.0014",
+   "node": "a.boudoir",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.46,
+     0.11,
+     0.15,
+     0.36
+    ]
+   },
+   "onClick": {
+    "inspect": "o.mirror_b"
+   }
+  },
+  {
+   "id": "hs.0015",
+   "node": "a.boudoir",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.385,
+     0.37,
+     0.08,
+     0.14
+    ]
+   },
+   "onClick": {
+    "inspect": "o.perfume"
+   }
+  },
+  {
+   "id": "hs.0016",
+   "node": "a.boudoir",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.57,
+     0.42,
+     0.12,
+     0.13
+    ]
+   },
+   "onClick": {
+    "inspect": "o.casket"
+   }
+  },
+  {
+   "id": "hs.0017",
+   "node": "a.boudoir",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.68,
+     0.24,
+     0.32,
+     0.36
+    ]
+   },
+   "onClick": {
+    "inspect": "o.bureau"
+   }
+  },
+  {
+   "id": "hs.0018",
+   "node": "a.boudoir",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.88,
+     0.38,
+     0.12,
+     0.22
+    ]
+   },
+   "onClick": {
+    "inspect": "o.violets"
+   }
+  },
+  {
+   "id": "hs.0019",
+   "node": "a.nursery",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.13,
+     0.03,
+     0.32,
+     0.72
+    ]
+   },
+   "onClick": {
+    "inspect": "o.bed"
+   }
+  },
+  {
+   "id": "hs.0020",
+   "node": "a.nursery",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.04,
+     0.63,
+     0.18,
+     0.34
+    ]
+   },
+   "onClick": {
+    "inspect": "o.sailor"
+   }
+  },
+  {
+   "id": "hs.0021",
+   "node": "a.nursery",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.43,
+     0.68,
+     0.26,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.toytrain"
+   }
+  },
+  {
+   "id": "hs.0022",
+   "node": "a.nursery",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.32,
+     0.09,
+     0.1,
+     0.24
+    ]
+   },
+   "onClick": {
+    "inspect": "o.miniature"
+   }
+  },
+  {
+   "id": "hs.0023",
+   "node": "a.nursery",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.76,
+     0.44,
+     0.24,
+     0.42
+    ]
+   },
+   "onClick": {
+    "inspect": "o.rockinghorse"
+   }
+  },
+  {
+   "id": "hs.0024",
+   "node": "a.nursery",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.69,
+     0.0,
+     0.23,
+     0.53
+    ]
+   },
+   "onClick": {
+    "inspect": "o.window_n"
+   },
+   "echo": {
+    "audio": "audio.echo_nursery",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "За стеклом морозный узор."
+  },
+  {
+   "id": "hs.0025",
+   "node": "a.study",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.1,
+     0.0,
+     0.35,
+     0.56
+    ]
+   },
+   "onClick": {
+    "inspect": "o.bookcase"
+   }
+  },
+  {
+   "id": "hs.0026",
+   "node": "a.study",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.26,
+     0.55,
+     0.33,
+     0.22
+    ]
+   },
+   "onClick": {
+    "inspect": "o.reports"
+   }
+  },
+  {
+   "id": "hs.0027",
+   "node": "a.study",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.41,
+     0.74,
+     0.09,
+     0.06
+    ]
+   },
+   "onClick": {
+    "inspect": "o.pincenez"
+   }
+  },
+  {
+   "id": "hs.0028",
+   "node": "a.study",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.59,
+     0.67,
+     0.13,
+     0.09
+    ]
+   },
+   "onClick": {
+    "inspect": "o.envelope"
+   }
+  },
+  {
+   "id": "hs.0029",
+   "node": "a.study",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.73,
+     0.33,
+     0.09,
+     0.17
+    ]
+   },
+   "onClick": {
+    "inspect": "o.clock_s"
+   }
+  },
+  {
+   "id": "hs.0030",
+   "node": "a.study",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.84,
+     0.41,
+     0.08,
+     0.11
+    ]
+   },
+   "onClick": {
+    "inspect": "o.order"
+   }
+  },
+  {
+   "id": "hs.0031",
+   "node": "a.study",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.56,
+     0.4,
+     0.09,
+     0.28
+    ]
+   },
+   "onClick": {
+    "inspect": "o.lamp_s"
+   }
+  },
+  {
+   "id": "hs.0032",
+   "node": "b.platform",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.22,
+     0.3,
+     0.6
+    ]
+   },
+   "onClick": {
+    "inspect": "o.loco"
+   }
+  },
+  {
+   "id": "hs.0033",
+   "node": "b.platform",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.71,
+     0.21,
+     0.09,
+     0.17
+    ]
+   },
+   "onClick": {
+    "inspect": "o.bell"
+   }
+  },
+  {
+   "id": "hs.0034",
+   "node": "b.platform",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.15,
+     0.62,
+     0.3,
+     0.22
+    ]
+   },
+   "onClick": {
+    "inspect": "o.wheels"
+   },
+   "echo": {
+    "audio": "audio.echo_platform",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "Пар стелется по рельсам."
+  },
+  {
+   "id": "hs.0035",
+   "node": "b.platform",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.64,
+     0.05,
+     0.07,
+     0.85
+    ]
+   },
+   "onClick": {
+    "inspect": "o.gaslamp"
+   }
+  },
+  {
+   "id": "hs.0036",
+   "node": "b.waiting",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.06,
+     0.33,
+     0.14,
+     0.33
+    ]
+   },
+   "onClick": {
+    "inspect": "o.samovar_w"
+   }
+  },
+  {
+   "id": "hs.0037",
+   "node": "b.waiting",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.22,
+     0.47,
+     0.12,
+     0.14
+    ]
+   },
+   "onClick": {
+    "inspect": "o.pies"
+   }
+  },
+  {
+   "id": "hs.0038",
+   "node": "b.waiting",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.59,
+     0.17,
+     0.08,
+     0.19
+    ]
+   },
+   "onClick": {
+    "inspect": "o.clock_w"
+   }
+  },
+  {
+   "id": "hs.0039",
+   "node": "b.waiting",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.54,
+     0.73,
+     0.08,
+     0.06
+    ]
+   },
+   "onClick": {
+    "inspect": "o.newspaper"
+   }
+  },
+  {
+   "id": "hs.0040",
+   "node": "b.waiting",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.63,
+     0.73,
+     0.08,
+     0.07
+    ]
+   },
+   "onClick": {
+    "inspect": "o.glove"
+   }
+  },
+  {
+   "id": "hs.0041",
+   "node": "b.waiting",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.73,
+     0.45,
+     0.12,
+     0.4
+    ]
+   },
+   "onClick": {
+    "inspect": "o.rack"
+   }
+  },
+  {
+   "id": "hs.0042",
+   "node": "b.waiting",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.84,
+     0.05,
+     0.15,
+     0.62
+    ]
+   },
+   "onClick": {
+    "inspect": "o.window_w"
+   }
+  },
+  {
+   "id": "hs.0043",
+   "node": "b.carriage",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.16,
+     0.62,
+     0.14,
+     0.22
+    ]
+   },
+   "onClick": {
+    "inspect": "o.redbag"
+   }
+  },
+  {
+   "id": "hs.0044",
+   "node": "b.carriage",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.25,
+     0.15,
+     0.4
+    ]
+   },
+   "onClick": {
+    "inspect": "o.plaid"
+   }
+  },
+  {
+   "id": "hs.0045",
+   "node": "b.carriage",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.37,
+     0.03,
+     0.26,
+     0.45
+    ]
+   },
+   "onClick": {
+    "inspect": "o.window_c"
+   },
+   "echo": {
+    "audio": "audio.echo_carriage",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "За окном метель, ничего не видно."
+  },
+  {
+   "id": "hs.0046",
+   "node": "b.carriage",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.58,
+     0.0,
+     0.14,
+     0.33
+    ]
+   },
+   "onClick": {
+    "inspect": "o.lantern"
+   }
+  },
+  {
+   "id": "hs.0047",
+   "node": "b.carriage",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.42,
+     0.52,
+     0.16,
+     0.13
+    ]
+   },
+   "onClick": {
+    "inspect": "o.novel_c"
+   }
+  },
+  {
+   "id": "hs.0048",
+   "node": "b.carriage",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.49,
+     0.58,
+     0.16,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.knife_table"
+   }
+  },
+  {
+   "id": "hs.0049",
+   "node": "b.carriage",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.7,
+     0.6,
+     0.29,
+     0.28
+    ]
+   },
+   "onClick": {
+    "inspect": "o.muff"
+   }
+  },
+  {
+   "id": "hs.0050",
+   "node": "b.carriage",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.66,
+     0.88,
+     0.34,
+     0.12
+    ]
+   },
+   "onClick": {
+    "inspect": "o.under_seat"
+   }
+  },
+  {
+   "id": "hs.0051",
+   "node": "c.stand",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.11,
+     0.65,
+     0.22,
+     0.28
+    ]
+   },
+   "onClick": {
+    "inspect": "o.parasol"
+   }
+  },
+  {
+   "id": "hs.0052",
+   "node": "c.stand",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.36,
+     0.42,
+     0.42,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.course"
+   },
+   "echo": {
+    "audio": "audio.echo_race",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "Над полем ещё висит пыль."
+  },
+  {
+   "id": "hs.0053",
+   "node": "c.stand",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.3,
+     0.38,
+     0.5,
+     0.06
+    ]
+   },
+   "onClick": {
+    "inspect": "o.tents"
+   }
+  },
+  {
+   "id": "hs.0054",
+   "node": "c.stand",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.75,
+     0.0,
+     0.25,
+     0.18
+    ]
+   },
+   "onClick": {
+    "inspect": "o.awning"
+   }
+  },
+  {
+   "id": "hs.0055",
+   "node": "c.stable",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.25,
+     0.08,
+     0.06,
+     0.25
+    ]
+   },
+   "onClick": {
+    "inspect": "o.lantern_s"
+   }
+  },
+  {
+   "id": "hs.0056",
+   "node": "c.stable",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.37,
+     0.27,
+     0.19,
+     0.36
+    ]
+   },
+   "onClick": {
+    "inspect": "o.saddle"
+   }
+  },
+  {
+   "id": "hs.0057",
+   "node": "c.stable",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.35,
+     0.64,
+     0.25,
+     0.28
+    ]
+   },
+   "onClick": {
+    "inspect": "o.bar"
+   }
+  },
+  {
+   "id": "hs.0058",
+   "node": "c.stable",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.62,
+     0.17,
+     0.12,
+     0.58
+    ]
+   },
+   "onClick": {
+    "inspect": "o.tack"
+   }
+  },
+  {
+   "id": "hs.0059",
+   "node": "c.stable",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.05,
+     0.17,
+     0.65
+    ]
+   },
+   "onClick": {
+    "inspect": "o.stall"
+   }
+  },
+  {
+   "id": "hs.0060",
+   "node": "c.stable",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.78,
+     0.13,
+     0.18,
+     0.75
+    ]
+   },
+   "onClick": {
+    "inspect": "o.stable_door"
+   }
+  },
+  {
+   "id": "hs.0061",
+   "node": "d.box",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.48,
+     0.23,
+     0.34
+    ]
+   },
+   "onClick": {
+    "inspect": "o.feathers"
+   }
+  },
+  {
+   "id": "hs.0062",
+   "node": "d.box",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.3,
+     0.58,
+     0.13,
+     0.14
+    ]
+   },
+   "onClick": {
+    "inspect": "o.glasses"
+   }
+  },
+  {
+   "id": "hs.0063",
+   "node": "d.box",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.43,
+     0.6,
+     0.21,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.programme"
+   }
+  },
+  {
+   "id": "hs.0064",
+   "node": "d.box",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.18,
+     0.3,
+     0.17,
+     0.22
+    ]
+   },
+   "onClick": {
+    "inspect": "o.stage"
+   },
+   "echo": {
+    "audio": "audio.echo_box",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "Со сцены льётся ария, а в зале шепчутся."
+  },
+  {
+   "id": "hs.0065",
+   "node": "d.box",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.69,
+     0.18,
+     0.18,
+     0.52
+    ]
+   },
+   "onClick": {
+    "inspect": "o.cloak"
+   }
+  },
+  {
+   "id": "hs.0066",
+   "node": "d.box",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.3,
+     0.05,
+     0.3,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.tiers"
+   }
+  },
+  {
+   "id": "hs.0067",
+   "node": "e.terrace",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.12,
+     0.47,
+     0.2,
+     0.48
+    ]
+   },
+   "onClick": {
+    "inspect": "o.habit"
+   }
+  },
+  {
+   "id": "hs.0068",
+   "node": "e.terrace",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.29,
+     0.68,
+     0.14,
+     0.18
+    ]
+   },
+   "onClick": {
+    "inspect": "o.teaset"
+   }
+  },
+  {
+   "id": "hs.0069",
+   "node": "e.terrace",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.45,
+     0.67,
+     0.15,
+     0.12
+    ]
+   },
+   "onClick": {
+    "inspect": "o.magazines"
+   }
+  },
+  {
+   "id": "hs.0070",
+   "node": "e.terrace",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.45,
+     0.79,
+     0.24,
+     0.19
+    ]
+   },
+   "onClick": {
+    "inspect": "o.plans"
+   }
+  },
+  {
+   "id": "hs.0071",
+   "node": "e.terrace",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.79,
+     0.47,
+     0.13,
+     0.28
+    ]
+   },
+   "onClick": {
+    "inspect": "o.roses"
+   }
+  },
+  {
+   "id": "hs.0072",
+   "node": "e.terrace",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.7,
+     0.16,
+     0.2,
+     0.18
+    ]
+   },
+   "onClick": {
+    "inspect": "o.building"
+   },
+   "echo": {
+    "audio": "audio.echo_terrace",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "Из парка тянет сыростью и розами."
+  },
+  {
+   "id": "hs.0073",
+   "node": "f.station",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.58,
+     0.18,
+     0.34
+    ]
+   },
+   "onClick": {
+    "inspect": "o.bench_bag"
+   }
+  },
+  {
+   "id": "hs.0074",
+   "node": "f.station",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.3,
+     0.6,
+     0.35,
+     0.4
+    ]
+   },
+   "onClick": {
+    "inspect": "o.tracks"
+   },
+   "echo": {
+    "audio": "audio.echo_station",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "Рельсы ещё гудят от ушедшего поезда."
+  },
+  {
+   "id": "hs.0075",
+   "node": "f.station",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.51,
+     0.25,
+     0.05,
+     0.43
+    ]
+   },
+   "onClick": {
+    "inspect": "o.signal"
+   }
+  },
+  {
+   "id": "hs.0076",
+   "node": "f.station",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.8,
+     0.34,
+     0.08,
+     0.24
+    ]
+   },
+   "onClick": {
+    "inspect": "o.window_st"
+   }
+  },
+  {
+   "id": "hs.0077",
+   "node": "f.station",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.6,
+     0.1,
+     0.2,
+     0.5
+    ]
+   },
+   "onClick": {
+    "inspect": "o.lilac"
+   }
+  },
+  {
+   "id": "hs.0078",
+   "node": "b.waiting",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.49,
+     0.85,
+     0.08,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.waiting_scrap"
+   }
+  },
+  {
+   "id": "hs.0079",
+   "node": "b.carriage",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.74,
+     0.14,
+     0.23,
+     0.19
+    ]
+   },
+   "onClick": {
+    "inspect": "o.necessaire"
+   }
+  },
+  {
+   "id": "hs.0080",
+   "node": "c.stable",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.6,
+     0.78,
+     0.08,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.stable_scrap"
+   }
+  },
+  {
+   "id": "hs.0081",
+   "node": "e.terrace",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.69,
+     0.61,
+     0.12,
+     0.16
+    ]
+   },
+   "onClick": {
+    "inspect": "o.terrace_casket"
+   }
+  }
+ ]
+}

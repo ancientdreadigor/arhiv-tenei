@@ -1,0 +1,37 @@
+{
+ "cl-drawer-closed": {
+  "file": "cl-drawer-closed.webp",
+  "w": 960,
+  "h": 720
+ },
+ "cl-drawer-open": {
+  "file": "cl-drawer-open.webp",
+  "w": 960,
+  "h": 720
+ },
+ "cl-greatcoat-pocket": {
+  "file": "cl-greatcoat-pocket.webp",
+  "w": 960,
+  "h": 720
+ },
+ "spr-match": {
+  "file": "spr-match.webp",
+  "w": 560,
+  "h": 439
+ },
+ "spr-scrap": {
+  "file": "spr-scrap.webp",
+  "w": 560,
+  "h": 468
+ },
+ "spr-strongbox-dials": {
+  "file": "spr-strongbox-dials.webp",
+  "w": 560,
+  "h": 465
+ },
+ "spr-tinbox-letters": {
+  "file": "spr-tinbox-letters.webp",
+  "w": 560,
+  "h": 434
+ }
+}

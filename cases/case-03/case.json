@@ -1,0 +1,127 @@
+{
+ "schemaVersion": 2,
+ "id": "case-03",
+ "series": "Архив теней",
+ "number": 3,
+ "title": "Дальний свисток",
+ "ageRating": "16+",
+ "notice": "Это место из классического литературного произведения. Часть деталей придумана для игры, но не противоречит ни книге, ни истории. Всё раскроется после вашего ответа.",
+ "ageNotice": "16+. Измена, ревность, разлука с ребёнком, мысли о гибели. Сцен насилия нет.",
+ "frame": "Новая папка в «Архиве теней» пришла без подписи. Внутри слепок чужой жизни: гостиная, вагон, скачки, театральная ложа. Пройдите по ним и восстановите подпись: какое это произведение и чей это мир.",
+ "startNode": "a.salon",
+ "startTime": 1080,
+ "endTime": 1440,
+ "realSecPerGameMin": 12,
+ "timeCost": {
+  "move": 1,
+  "location": 6,
+  "read": 3,
+  "inspect": 1,
+  "wait": 30
+ },
+ "answerSalt": "c03-41d8e2b07f",
+ "answerHash": "sha256:e108c6c4a7dc792a6950ae0a4dae56fbb396bd75a7198e56d08e4eab996331c3",
+ "workHash": "sha256:d35682df623d5567a32c241f44fb64e6571417ea507de845792655ede2975801",
+ "debrief": "debrief.enc",
+ "files": [
+  "locations",
+  "hotspots",
+  "items",
+  "documents",
+  "audio",
+  "presences",
+  "clues",
+  "combos",
+  "profile",
+  "events",
+  "hints",
+  "finale",
+  "chains"
+ ],
+ "theme": {
+  "id": "karenina",
+  "pocket": "Ридикюль",
+  "board": "Доска",
+  "journal": "Дневник",
+  "think": "Подумать",
+  "look": "Лорнет",
+  "transition": "steam",
+  "music": {
+   "inside": "ak-salon",
+   "outside": "ak-rail",
+   "insideAmb": [
+    "amb.salon",
+    "amb.room",
+    "amb.theatre",
+    "amb.study",
+    "amb.church"
+   ]
+  },
+  "art": "1870s society painting: dark green velvet, burgundy, gilt, gaslight, railway steam and frost",
+  "vars": {
+   "--acc": "#c8a45a",
+   "--acc-glow": "rgba(230,200,120,.75)",
+   "--acc2": "#6d1f2a",
+   "--frame": "#1d2a22",
+   "--paper": "#efe6d2",
+   "--hud-bg": "rgba(20,34,28,.88)",
+   "--hud-ink": "#f3e7c6",
+   "--btn-face": "#1f3a2e",
+   "--btn-ink": "#e8cf8a"
+  },
+  "card": {
+   "kind": "salon",
+   "label": "Визитная карточка",
+   "vars": {
+    "board-bg": "#17261e",
+    "board-ink": "#f3e7c6",
+    "card-bg": "#f6efdf",
+    "card-ink": "#1d2a22",
+    "card-edge": "#c8a45a",
+    "card-acc": "#6d1f2a",
+    "card-font": "\"Cormorant\", Georgia, serif",
+    "q-bg": "#fbf6ea",
+    "q-ink": "#14201a"
+   }
+  }
+ },
+ "dayCycle": {
+  "phases": [
+   {
+    "id": "morning",
+    "from": 420
+   },
+   {
+    "id": "day",
+    "from": 720
+   },
+   {
+    "id": "evening",
+    "from": 1020
+   },
+   {
+    "id": "night",
+    "from": 1380
+   }
+  ],
+  "wake": 480,
+  "nightCap": 1800,
+  "light": {
+   "morning": "morning",
+   "day": "day",
+   "evening": "dusk",
+   "night": "night"
+  },
+  "sleep": {
+   "obj": "o.shawl",
+   "node": "a.salon",
+   "label": "Задремать в кресле до утра",
+   "text": "Вы задрёмываете в кресле, укрывшись шалью. Часы бьют где-то далеко. Утром в окна льётся бледный свет."
+  },
+  "sleepFrom": [
+   "day",
+   "evening",
+   "night"
+  ]
+ }
+}

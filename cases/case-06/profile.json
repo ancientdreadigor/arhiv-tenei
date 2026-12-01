@@ -1,0 +1,741 @@
+{
+ "schemaVersion": 2,
+ "accept": {
+  "slot.era": {
+   "stems": [
+    {
+     "n": 4,
+     "h": "9d68a39672a7ba1d"
+    },
+    {
+     "n": 4,
+     "h": "cfc4ee3825308413"
+    },
+    {
+     "n": 4,
+     "h": "2b5dcc505303e0aa"
+    },
+    {
+     "n": 7,
+     "h": "5a76723dec4bc2c3"
+    },
+    {
+     "n": 11,
+     "h": "31c0f4ce918cdd98"
+    },
+    {
+     "n": 3,
+     "h": "b0da5ba5162f3d33"
+    },
+    {
+     "n": 8,
+     "h": "ca348e69e74c3e86"
+    },
+    {
+     "n": 8,
+     "h": "a0ed82ccd4fac616"
+    },
+    {
+     "n": 4,
+     "h": "4cd03faddb05ccbd"
+    },
+    {
+     "n": 3,
+     "h": "549ade14d25aa48f"
+    }
+   ],
+   "numbers": [
+    [
+     1825,
+     1845
+    ],
+    [
+     19,
+     19
+    ]
+   ]
+  },
+  "slot.place": {
+   "stems": [
+    {
+     "n": 6,
+     "h": "f2280bc14ecea4e9"
+    },
+    {
+     "n": 6,
+     "h": "581980662e8ba0a9"
+    },
+    {
+     "n": 3,
+     "h": "90db317dce455e37"
+    },
+    {
+     "n": 7,
+     "h": "e2b71992079a34ae"
+    },
+    {
+     "n": 8,
+     "h": "118ef5756b8215c0"
+    },
+    {
+     "n": 9,
+     "h": "f136f1df91c57ea7"
+    },
+    {
+     "n": 10,
+     "h": "7f2f697d191e16b4"
+    },
+    {
+     "n": 4,
+     "h": "e39a1ef62e143b39"
+    },
+    {
+     "n": 3,
+     "h": "319e1b63deb4d428"
+    },
+    {
+     "n": 5,
+     "h": "dd1077da4b0ae7d1"
+    },
+    {
+     "n": 5,
+     "h": "7d4fc831f2ff8601"
+    },
+    {
+     "n": 5,
+     "h": "8730b0b377699019"
+    }
+   ]
+  },
+  "slot.occupation": {
+   "stems": [
+    {
+     "n": 6,
+     "h": "146246290b5c1b0f"
+    },
+    {
+     "n": 5,
+     "h": "c5380f8967cf502d"
+    },
+    {
+     "n": 7,
+     "h": "b3f80977f6d5208e"
+    },
+    {
+     "n": 7,
+     "h": "acaa16819acbdb81"
+    },
+    {
+     "n": 5,
+     "h": "0ba259dffb353c0d"
+    },
+    {
+     "n": 7,
+     "h": "74a4d4d57cbcc855"
+    },
+    {
+     "n": 4,
+     "h": "026357a28e931338"
+    },
+    {
+     "n": 6,
+     "h": "1b6693de2f8ece0f"
+    },
+    {
+     "n": 9,
+     "h": "5bba3f7da629af55"
+    },
+    {
+     "n": 6,
+     "h": "4f3a0d047a81beee"
+    },
+    {
+     "n": 6,
+     "h": "e1cb569ff7820ab8"
+    },
+    {
+     "n": 7,
+     "h": "252f5a775f63f424"
+    }
+   ]
+  },
+  "slot.character": {
+   "stems": [
+    {
+     "n": 4,
+     "h": "22131c4600738e71"
+    },
+    {
+     "n": 5,
+     "h": "19e2fca2d74a6660"
+    },
+    {
+     "n": 5,
+     "h": "2e3c12eea3fb2811"
+    },
+    {
+     "n": 5,
+     "h": "7c7af93c33a9839f"
+    },
+    {
+     "n": 6,
+     "h": "9fee65fff1ddcd02"
+    },
+    {
+     "n": 4,
+     "h": "02423f9f194dbc92"
+    },
+    {
+     "n": 9,
+     "h": "c2c63fa0cd5b8fae"
+    },
+    {
+     "n": 8,
+     "h": "6b705251717ff997"
+    },
+    {
+     "n": 10,
+     "h": "ced69224da4722ce"
+    },
+    {
+     "n": 6,
+     "h": "cffd02add31f5da4"
+    },
+    {
+     "n": 7,
+     "h": "65f4f51c35f00645"
+    },
+    {
+     "n": 5,
+     "h": "21b3c9dda13cea3b"
+    },
+    {
+     "n": 5,
+     "h": "3e7bef4e52507adb"
+    }
+   ]
+  },
+  "slot.love": {
+   "stems": [
+    {
+     "n": 5,
+     "h": "9a1e759bfa09ca0d"
+    },
+    {
+     "n": 4,
+     "h": "90a77a87f833f499"
+    },
+    {
+     "n": 3,
+     "h": "f9125d440d9a302d"
+    },
+    {
+     "n": 6,
+     "h": "c2fde4b4a21cd2e6"
+    },
+    {
+     "n": 6,
+     "h": "6ae595170509603c"
+    },
+    {
+     "n": 3,
+     "h": "ce50e6bb7174f40d"
+    },
+    {
+     "n": 5,
+     "h": "ccdd75bb8e6fc78b"
+    },
+    {
+     "n": 3,
+     "h": "5790b5d972817114"
+    },
+    {
+     "n": 7,
+     "h": "16ff7aa42652804b"
+    },
+    {
+     "n": 3,
+     "h": "51d2dd1dbbda1163"
+    },
+    {
+     "n": 9,
+     "h": "d98a3c62f9ae9db7"
+    },
+    {
+     "n": 6,
+     "h": "39dfed3b2ea53f7a"
+    }
+   ]
+  },
+  "slot.rival": {
+   "stems": [
+    {
+     "n": 5,
+     "h": "f7189e0c4a020384"
+    },
+    {
+     "n": 7,
+     "h": "395c0b9d49ce31ed"
+    },
+    {
+     "n": 5,
+     "h": "cc14ed402f2f5afb"
+    },
+    {
+     "n": 8,
+     "h": "e37e48f6082f645a"
+    },
+    {
+     "n": 7,
+     "h": "c1cd40496e47e07f"
+    },
+    {
+     "n": 5,
+     "h": "d4d0426b46fe74f1"
+    },
+    {
+     "n": 5,
+     "h": "f40ced66d7b4f882"
+    },
+    {
+     "n": 6,
+     "h": "7732a7cd1a30b944"
+    },
+    {
+     "n": 7,
+     "h": "9c4fc940dde9cd87"
+    },
+    {
+     "n": 6,
+     "h": "e6f789bfce902b61"
+    }
+   ]
+  },
+  "slot.duel": {
+   "stems": [
+    {
+     "n": 4,
+     "h": "e5b8eefecea28fdc"
+    },
+    {
+     "n": 6,
+     "h": "8ebe3ce8551680d4"
+    },
+    {
+     "n": 5,
+     "h": "2a494f004773a7cf"
+    },
+    {
+     "n": 8,
+     "h": "38b226584c088342"
+    },
+    {
+     "n": 4,
+     "h": "ec9be5203e3d1cf4"
+    },
+    {
+     "n": 3,
+     "h": "9aa7d792c44ad30f"
+    },
+    {
+     "n": 5,
+     "h": "478e07bc385d86f7"
+    },
+    {
+     "n": 7,
+     "h": "83c00256b88f13d8"
+    },
+    {
+     "n": 7,
+     "h": "09d8d1feee12b68c"
+    },
+    {
+     "n": 4,
+     "h": "5fa6980914aec0cd"
+    },
+    {
+     "n": 3,
+     "h": "02d571f3609dbc47"
+    }
+   ]
+  },
+  "slot.fate": {
+   "stems": [
+    {
+     "n": 7,
+     "h": "74f9943ee8f9cf17"
+    },
+    {
+     "n": 4,
+     "h": "da2edd7231744a09"
+    },
+    {
+     "n": 4,
+     "h": "7fa22d5de57ed210"
+    },
+    {
+     "n": 6,
+     "h": "e1cb569ff7820ab8"
+    },
+    {
+     "n": 5,
+     "h": "63f08117931a69a1"
+    },
+    {
+     "n": 4,
+     "h": "267abdcbd7abe55d"
+    },
+    {
+     "n": 5,
+     "h": "5995498ebb45dd46"
+    },
+    {
+     "n": 4,
+     "h": "44c99b2bce6ed080"
+    },
+    {
+     "n": 5,
+     "h": "b8f2f9fc5887c63a"
+    },
+    {
+     "n": 5,
+     "h": "3a09581a372f9935"
+    },
+    {
+     "n": 4,
+     "h": "95a49ef7ac975623"
+    },
+    {
+     "n": 6,
+     "h": "a30b3812ee6d8acc"
+    }
+   ]
+  }
+ },
+ "slots": [
+  {
+   "id": "slot.era",
+   "label": "Время",
+   "placeholder": "например, десятилетие, век",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c6_calendar",
+     "clue.c6_carve",
+     "clue.c6_stands",
+     "clue.c6_byron",
+     "clue.c6_cannon"
+    ]
+   },
+   "question": "Какое время? Десятилетие, век."
+  },
+  {
+   "id": "slot.place",
+   "label": "Место",
+   "placeholder": "например, что это за город",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c6_window",
+     "clue.c6_cups",
+     "clue.c6_list",
+     "clue.c6_ballbill",
+     "clue.c6_carafe",
+     "clue.c6_colony",
+     "obs.spa"
+    ]
+   },
+   "question": "Что это за место и зачем сюда съезжаются?"
+  },
+  {
+   "id": "slot.occupation",
+   "label": "Кто он",
+   "placeholder": "например, чем он занят",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c6_uniform",
+     "clue.c6_burka",
+     "clue.c6_saddle",
+     "clue.c6_list",
+     "clue.c6_doctor",
+     "obs.officer"
+    ]
+   },
+   "question": "Кто хозяин этого мира и откуда он здесь?"
+  },
+  {
+   "id": "slot.character",
+   "label": "Каков он",
+   "placeholder": "например, что у него на душе",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c6_mirror",
+     "clue.c6_taman",
+     "clue.c6_farewell_back",
+     "clue.c6_carnet_back",
+     "clue.c6_doctor",
+     "clue.c6_rock",
+     "clue.c6_echo_cliff",
+     "clue.c6_echo_fort",
+     "clue.c6_echo_rampart",
+     "obs.ennui"
+    ]
+   },
+   "question": "Каков он сам? Что он думает о себе и о людях?"
+  },
+  {
+   "id": "slot.love",
+   "label": "Кто его любит",
+   "placeholder": "например, какие женщины",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c6_farewell",
+     "clue.c6_farewell_back",
+     "clue.c6_echo_porch",
+     "clue.c6_courier",
+     "clue.c6_veil",
+     "clue.c6_echo_grotto",
+     "clue.c6_niche",
+     "clue.c6_glove",
+     "clue.c6_carnet",
+     "clue.c6_carnet_back",
+     "clue.c6_echo_hall",
+     "clue.c6_window_voice",
+     "clue.c6_shawls",
+     "clue.c6_prints",
+     "clue.c6_echo_salon",
+     "clue.c6_beshmet",
+     "clue.c6_echo_fort",
+     "clue.c6_fort_wall",
+     "clue.c6_grave",
+     "obs.love"
+    ]
+   },
+   "question": "Кто его любит и как он с ними обходится?"
+  },
+  {
+   "id": "slot.rival",
+   "label": "Соперник",
+   "placeholder": "например, кто ему завидует",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c6_echo_spring",
+     "clue.c6_echo_plot",
+     "clue.c6_bottles",
+     "clue.c6_epaulettes",
+     "clue.c6_greatcoat",
+     "clue.c6_echo_garden",
+     "clue.c6_album",
+     "clue.c6_cap",
+     "obs.rival"
+    ]
+   },
+   "question": "Кто его соперник и чем он примечателен?"
+  },
+  {
+   "id": "slot.duel",
+   "label": "Ловушка",
+   "placeholder": "например, что ему готовят",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c6_ban",
+     "clue.c6_chalk",
+     "clue.c6_echo_plot",
+     "clue.c6_echo_garden",
+     "clue.c6_echo_gorge",
+     "clue.c6_shot",
+     "clue.c6_paces",
+     "clue.c6_edge",
+     "clue.c6_wad",
+     "clue.c6_echo_cliff",
+     "obs.duel"
+    ]
+   },
+   "question": "Что ему готовят и где?"
+  },
+  {
+   "id": "slot.fate",
+   "label": "Исход",
+   "placeholder": "например, чем всё кончилось",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c6_farewell",
+     "clue.c6_stall",
+     "clue.c6_echo_porch",
+     "clue.c6_courier",
+     "clue.c6_edge",
+     "clue.c6_cap",
+     "clue.c6_wad",
+     "clue.c6_order",
+     "clue.c6_grave",
+     "clue.c6_echo_rampart",
+     "clue.c6_persia"
+    ]
+   },
+   "question": "Чем всё кончилось для него и для тех, кто рядом?"
+  }
+ ],
+ "board": {
+  "schemaVersion": 1,
+  "questions": [
+   {
+    "id": "when",
+    "step": 1,
+    "slot": "slot.era",
+    "prompt": "Когда это?",
+    "lead": "Какой листок называет месяц и год, а не просто выглядит старым?",
+    "options": [
+     "clue.c6_saddle",
+     "clue.c6_calendar",
+     "clue.c6_cups"
+    ],
+    "hash": "66d3883e5cfc28e1e800b241c153e61d2b723a0fb47f0350633402c610eba983",
+    "seal": "0YsSgUhOvnRsdq6v7tJBgj1ZmdFa2xzXAPs8nDG2Lgqctk8UhZ47DA/q4cdFkwnITJ3KP/SNcN6kxibjVrgfrfOa1nueeiNjiktRWXnwxwgc4w4vikcF+3TJ/ljjKpZveHkrfWCQN425rnDMYRG7oPqmeoZknCphJNVXoOWI4qYUQ7rkmhe4LLheOIhSf/DweP4=",
+    "miss": {
+     "clue.c6_cups": "Стаканы у источника говорят, зачем сюда едут, а не о годе. Вода не рвёт листок календаря.",
+     "clue.c6_saddle": "Седло во дворе рисует дорогу и службу, но не ставит месяц и год. Кожа не держит календаря."
+    },
+    "seek": "В комнате у горы ищите сорванный листок календаря с месяцем и годом, а не стаканы у воды и не седло во дворе."
+   },
+   {
+    "id": "where",
+    "step": 2,
+    "slot": "slot.place",
+    "prompt": "Что это за место?",
+    "lead": "Зачем у источника стаканы на шнурках и костыли?",
+    "options": [
+     "clue.c6_rock",
+     "clue.c6_cups",
+     "clue.c6_carnet"
+    ],
+    "hash": "fb109cf20e261e514f10adb27fccf01c2a8d647237fbf0fcc249714c396f7f5c",
+    "seal": "g8HPW7szcDL6tu0DfpXc1krKu7NLzojXSizXSlxTaPmZj4YNzGEG35l6eXs+JIsfsBZjj+kAhDAvOsKDvWiS/wiOAU0qgIbzhS7g+C4XFFlN9WGxysAibLTCe846zouKQDFijnDCZXV2mZdaYvG93aZzLCMiHfSTcOF7jTPPZVsTF1WTBaRNskAlUMmo1EEO",
+    "miss": {
+     "clue.c6_carnet": "Записная книжка может быть у кого угодно в любом месте. Сама по себе она не докажет, что это курорт у кислых вод.",
+     "clue.c6_rock": "Надпись на камне открывает душу, а не место. Скука одинаково вырезается и в горах, и в степи."
+    },
+    "seek": "У галереи источника осмотрите стаканы на шнурках, костыли и объявления: зачем сюда едут, а не записную книжку и не камень в ущелье."
+   },
+   {
+    "id": "who",
+    "step": 3,
+    "slot": "slot.occupation",
+    "prompt": "Кто здесь живёт?",
+    "lead": "Чья одежда висит на стуле в квартире у горы?",
+    "options": [
+     "clue.c6_uniform",
+     "clue.c6_bottles",
+     "clue.c6_shawls"
+    ],
+    "hash": "f09086975a5bac185562f575cd0dc9bbbed91c8e2e583c926c33adbf8f917115",
+    "seal": "y/B8nVXQ9JWfAQJ9atbAoZnacCkWJKl/elgJVQ0m5loodMin7ZORRUl/AKCfgTESvHrCE5Cs4Y56NWO4glgmMdJ7kgFV0CbjR6uTiYgnF6Tu7WneI2pnVpyJHEFQEUInN0TtXmhkSIrLLL5X7BoGhqdssKmemR4wL6HXzQKIsm6sbxaRxVwkUA/F7vYNy1/O4NkllJ0onhVzbw==",
+    "miss": {
+     "clue.c6_shawls": "Шали на балконе принадлежат соседнему дому, не хозяину этой квартиры. Ткань не носит эполет.",
+     "clue.c6_bottles": "Пустые бутылки в заднем номере говорят о сговоре и дыме, а не о том, кто живёт в доме у горы."
+    },
+    "seek": "В квартире у подошвы горы осмотрите одежду на стуле и седло во дворе, а не шали соседнего балкона и не бутылки в заднем номере."
+   },
+   {
+    "id": "temper",
+    "step": 4,
+    "slot": "slot.character",
+    "prompt": "Какой он человек?",
+    "lead": "Что он вырезал ножом на камне в ущелье?",
+    "options": [
+     "clue.c6_rock",
+     "clue.c6_calendar",
+     "clue.c6_edge"
+    ],
+    "hash": "bf3319553cab2cfbda8c6420cb7bc2e3ab03ac98a6b76e3a6e649dd2b63f122b",
+    "seal": "c0ZwKb/gTV3SZBeGll4WQbi/BPThFyvaBmwwM9N1FDVBLqWjVj6tkKe1inaQ3b6OVmuvxzvXHmS+ZiLEwRri/Qw6ZXDX2R1ILv47iG9D2C0QW+KY6RIymtWQDc/VdydThlD0BDwJuEFS0G4MQXO6hMWipvPfrUsblAmQn7Z5JjKboqWNa/BUEoBNuiYDgP6foqYwt0SrnlRy5Ro=",
+    "miss": {
+     "clue.c6_calendar": "Календарь называет май и год, а не характер. Число не вырезает на камне, что всё на свете уже испробовано.",
+     "clue.c6_edge": "Черта у обрыва говорит о поединке, а не о том, каков он в обычный день. Мел на площадке не заменяет надпись в ущелье."
+    },
+    "seek": "В ущелье прочитайте, что вырезано ножом на камне. Календарь и черта у обрыва говорят о годе и о поединке, не о душе."
+   },
+   {
+    "id": "love",
+    "step": 5,
+    "slot": "slot.love",
+    "prompt": "Кто его любит?",
+    "lead": "Что слышно в гроте, где назначают тайные встречи?",
+    "options": [
+     "clue.c6_list",
+     "clue.c6_echo_grotto",
+     "clue.c6_cannon"
+    ],
+    "hash": "91a38e1cf77c45169965da1403d677eb46844ff6694943ac2bcf58be85e85584",
+    "seal": "auGY7MxUto0FTCtKDRTAHr2vpjJIsOfm+OPFP8NJTk45E8of+LeZ9U01b7DJyhUwFxOQbJm4h00YEzJhhL/fcOqPq8BzamvkZvSNE5DNAEDqjs2EhVbSFA2hRXCjwMuAv2IjM5KmrKytWYk9eUyNxucUCqxuXnqtqjBUm6TJuuVp/V+vjAKaLMz00FZpTSAPy6yS0gY=",
+    "miss": {
+     "clue.c6_list": "Листок приезжих перечисляет фамилии и квартиры, но не тайную встречу. Канцелярия не слышна в гроте.",
+     "clue.c6_cannon": "Пушка на валу принадлежит крепости и службе, не сердцу. Чугун не назначает свиданий в гроте."
+    },
+    "seek": "Постойте у стены грота, где назначают тайные встречи, и прислушайтесь. Листок приезжих и пушка на валу этого не слышат."
+   },
+   {
+    "id": "rival",
+    "step": 6,
+    "slot": "slot.rival",
+    "prompt": "Кто его соперник?",
+    "lead": "Кто у источника носит солдатскую шинель ради красоты?",
+    "options": [
+     "clue.c6_window",
+     "clue.c6_echo_spring",
+     "clue.c6_veil"
+    ],
+    "hash": "fa7abe0885709f94ff7189d1da4f19345da9a3b7691f03b36d422a8561bfbe9b",
+    "seal": "crI5NmS79Hc9JTW1meQJn75ZwmRBp4ihf/wuFn/gW8ktVxtMnoj1qn3NN56DyUmXradC+GSNa+RG0rk026e9MandNgQ1pTt/PuAHCQNlDamed6tqzJvVZYtm+P5vnjkiwPs48lJVUNlwvtblOQLlvmSvSO3Rdown7wJHL5WWFK+cUQ14+5rVT1N58+ebfQ==",
+    "miss": {
+     "clue.c6_window": "Вид на двуглавую вершину рисует край, а не соперника. Гора не носит солдатской шинели ради красоты.",
+     "clue.c6_veil": "Забытая шляпка с вуалью говорит о тайной встрече, а не о том, кто ревнует и позирует у источника."
+    },
+    "seek": "У источника прислушайтесь, кто носит солдатскую шинель не по службе, а не к виду из окна и не к забытой шляпке."
+   },
+   {
+    "id": "duel",
+    "step": 7,
+    "slot": "slot.duel",
+    "prompt": "Что против него затевают?",
+    "lead": "О чём сговариваются за столом в задней комнате?",
+    "options": [
+     "clue.c6_byron",
+     "clue.c6_glove",
+     "clue.c6_echo_plot"
+    ],
+    "hash": "155eada2d0ed4b677522df71145510afcac824395d5258bc2309fdf0f2644dec",
+    "seal": "qfMR/1SaUxcqubyhm0X9xAUMw4xZEVOyfXJ6mdIT6ugRj21e8ADlpJWXl0FhuhRvQFwnoqe/HmZOhpv3NIcNrOmMddMUakdmgtICnzLLoyHid0O4b0CDhwZzn+0CczJyEz1SxDLSFIv+4rEVmq6ONYFty/PYrzET6XQG2u9i/g6rBeDxMTM58uRfKtbGiXGbrsJ8cqFXDzMb6hnCCYvTDcNDZmxIj8XjO2bGRvZwupm1x+6L",
+    "miss": {
+     "clue.c6_byron": "Томик модного поэта рисует вкус гостиной, а не сговор о пистолете без пули. Стихи не заряжают оружие.",
+     "clue.c6_glove": "Бальная перчатка обронена в мазурке, это след вечера, не сговора в задней комнате. Танцы не ставят условия над обрывом."
+    },
+    "seek": "В заднем номере ресторации прочитайте, что мелом на сукне, и прислушайтесь к сговору за столом, а не к тому, что лежит на рояле и что обронили в мазурке."
+   },
+   {
+    "id": "fate",
+    "step": 8,
+    "slot": "slot.fate",
+    "prompt": "Чем это кончилось?",
+    "lead": "Куда его отправили после происшествия у скалы?",
+    "options": [
+     "clue.c6_order",
+     "clue.c6_ballbill",
+     "clue.c6_mirror"
+    ],
+    "hash": "bfab16792f3a6c17408ada3ff5534eb8efca8d4ba8024beee5a490a4a49bc204",
+    "seal": "SAmFpjVMS+a233BzplWb4hj7otU7WVx4rDVCZqcCLcsRtUJzqJp6IUax8IrA95bIEMNdmfssLIH+V/9ebz1JAcmktzsBoDiq50vRO9UhetM9wbkGtwaIRCcK6l5IzVaZn9VfshuHEl13N3pUmX4oTt0JTJgm89ymv0ohNIhZ4UYJHxoATjmk68lFhOw7W8uNxTxjyamH4Sg+mU/rlpcogsI=",
+    "miss": {
+     "clue.c6_ballbill": "Афиша бала называет вечер и оркестр, а не то, чем кончилось у скалы. Билет не переводит в крепость.",
+     "clue.c6_mirror": "Зеркальце и духи говорят, что он следит за собой, а не о приказе после происшествия. Туалет не ссылает за реку."
+    },
+    "seek": "Ищите приказ о переводе после происшествия у скалы, а не афишу бала и не зеркальце на столике."
+   }
+  ]
+ }
+}

@@ -1,0 +1,749 @@
+{
+ "schemaVersion": 2,
+ "locations": [
+  {
+   "id": "loc-a",
+   "title": "Комната"
+  },
+  {
+   "id": "loc-b",
+   "title": "Лестница"
+  },
+  {
+   "id": "loc-c",
+   "title": "Двор"
+  },
+  {
+   "id": "loc-d",
+   "title": "Улица"
+  },
+  {
+   "id": "loc-e",
+   "title": "Другой дом"
+  },
+  {
+   "id": "loc-f",
+   "title": "Распивочная"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "a.center",
+   "location": "loc-a",
+   "kind": "frame",
+   "asset": "scene/img-0011",
+   "subtitle": "",
+   "exits": [
+    {
+     "to": "a.table",
+     "label": "К столу",
+     "arrow": {
+      "spot": [
+       0.57,
+       0.5
+      ]
+     }
+    },
+    {
+     "to": "a.sofa",
+     "label": "К дивану",
+     "arrow": {
+      "spot": [
+       0.27,
+       0.62
+      ]
+     }
+    },
+    {
+     "to": "a.window",
+     "label": "К окну",
+     "arrow": {
+      "spot": [
+       0.87,
+       0.3
+      ]
+     }
+    },
+    {
+     "to": "a.door",
+     "label": "К двери",
+     "arrow": {
+      "edge": "left"
+     }
+    }
+   ],
+   "ambience": "amb.room",
+   "provenance": "book",
+   "sourceRef": "book:1.III",
+   "enterThought": "Чужая комната. Хозяина нет, но он здесь живёт. Нужно понять, кто он и в чью жизнь я попал.",
+   "fx": "dust",
+   "writings": [
+    {
+     "id": "w1.tally",
+     "at": [
+      0.115,
+      0.3
+     ],
+     "w": 0.1,
+     "size": 8,
+     "rot": -3,
+     "style": "scratch",
+     "text": "Углём на штукатурке палочки по дням. Последние перечёркнуты злым росчерком."
+    }
+   ]
+  },
+  {
+   "id": "a.table",
+   "location": "loc-a",
+   "kind": "frame",
+   "asset": "scene/img-0012",
+   "subtitle": "у стола",
+   "exits": [
+    {
+     "to": "a.center",
+     "label": "Отойти",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "a.window",
+     "label": "К окну",
+     "arrow": {
+      "edge": "right"
+     }
+    },
+    {
+     "to": "a.sofa",
+     "label": "К дивану",
+     "arrow": {
+      "edge": "left"
+     }
+    }
+   ],
+   "ambience": "amb.room",
+   "provenance": "book",
+   "sourceRef": "book:1.III",
+   "fx": "dust"
+  },
+  {
+   "id": "a.sofa",
+   "location": "loc-a",
+   "kind": "frame",
+   "asset": "scene/img-0013",
+   "subtitle": "у дивана",
+   "exits": [
+    {
+     "to": "a.center",
+     "label": "Отойти",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "a.table",
+     "label": "К столу",
+     "arrow": {
+      "edge": "right"
+     }
+    },
+    {
+     "to": "a.door",
+     "label": "К двери",
+     "arrow": {
+      "edge": "left"
+     }
+    }
+   ],
+   "ambience": "amb.room",
+   "provenance": "book",
+   "sourceRef": "book:1.III",
+   "fx": "dust"
+  },
+  {
+   "id": "a.window",
+   "location": "loc-a",
+   "kind": "frame",
+   "asset": "scene/img-0014",
+   "subtitle": "у окна",
+   "exits": [
+    {
+     "to": "a.center",
+     "label": "Отойти",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "a.table",
+     "label": "К столу",
+     "arrow": {
+      "edge": "left"
+     }
+    }
+   ],
+   "ambience": "amb.room",
+   "provenance": "fiction_consistent",
+   "fx": "dust draft"
+  },
+  {
+   "id": "a.door",
+   "location": "loc-a",
+   "kind": "frame",
+   "asset": "scene/img-0015",
+   "subtitle": "у двери",
+   "exits": [
+    {
+     "to": "a.center",
+     "label": "В комнату",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "a.sofa",
+     "label": "К дивану",
+     "arrow": {
+      "edge": "right"
+     }
+    },
+    {
+     "to": "b.top",
+     "label": "На лестницу",
+     "arrow": {
+      "spot": [
+       0.54,
+       0.55
+      ]
+     }
+    }
+   ],
+   "ambience": "amb.room",
+   "provenance": "book",
+   "sourceRef": "book:1.III",
+   "fx": "dust"
+  },
+  {
+   "id": "b.top",
+   "location": "loc-b",
+   "kind": "frame",
+   "asset": "scene/img-0021",
+   "subtitle": "верхняя площадка",
+   "exits": [
+    {
+     "to": "a.door",
+     "label": "В комнату",
+     "arrow": {
+      "spot": [
+       0.72,
+       0.45
+      ]
+     }
+    },
+    {
+     "to": "b.kitchen",
+     "label": "Вниз, к кухне",
+     "arrow": {
+      "spot": [
+       0.2,
+       0.8
+      ]
+     }
+    }
+   ],
+   "ambience": "amb.stairs",
+   "provenance": "book",
+   "sourceRef": "book:1.I",
+   "fx": "dust",
+   "writings": [
+    {
+     "id": "w1.bell",
+     "at": [
+      0.76,
+      0.42
+     ],
+     "w": 0.05,
+     "size": 5,
+     "rot": 2,
+     "style": "card",
+     "text": "Звонок не действует. Стучать."
+    }
+   ]
+  },
+  {
+   "id": "b.kitchen",
+   "location": "loc-b",
+   "kind": "frame",
+   "asset": "scene/img-0022",
+   "subtitle": "у кухни",
+   "exits": [
+    {
+     "to": "b.top",
+     "label": "Наверх",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "b.gate",
+     "label": "Вниз, к подворотне",
+     "arrow": {
+      "spot": [
+       0.18,
+       0.82
+      ]
+     }
+    }
+   ],
+   "ambience": "amb.stairs",
+   "provenance": "book",
+   "sourceRef": "book:1.I"
+  },
+  {
+   "id": "b.gate",
+   "location": "loc-b",
+   "kind": "frame",
+   "asset": "scene/img-0023",
+   "subtitle": "подворотня",
+   "exits": [
+    {
+     "to": "b.kitchen",
+     "label": "Наверх по лестнице",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "c.mid",
+     "label": "Во двор",
+     "arrow": {
+      "edge": "right"
+     }
+    },
+    {
+     "to": "d.gates",
+     "label": "На улицу",
+     "arrow": {
+      "spot": [
+       0.51,
+       0.45
+      ]
+     }
+    }
+   ],
+   "ambience": "amb.stairs",
+   "provenance": "fiction_consistent",
+   "writings": [
+    {
+     "id": "w1.gate",
+     "at": [
+      0.065,
+      0.42
+     ],
+     "w": 0.08,
+     "size": 6,
+     "rot": 0,
+     "style": "notice",
+     "text": "Дворнику: ворота запирать на ночь. Жильцам после запора звонить."
+    }
+   ]
+  },
+  {
+   "id": "c.mid",
+   "location": "loc-c",
+   "kind": "frame",
+   "asset": "scene/img-0031",
+   "subtitle": "",
+   "exits": [
+    {
+     "to": "b.gate",
+     "label": "В подворотню",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "c.lodge",
+     "label": "К дворницкой",
+     "arrow": {
+      "edge": "left"
+     }
+    },
+    {
+     "to": "c.wood",
+     "label": "К поленнице",
+     "arrow": {
+      "edge": "right"
+     }
+    }
+   ],
+   "ambience": "amb.yard",
+   "provenance": "fiction_consistent"
+  },
+  {
+   "id": "c.lodge",
+   "location": "loc-c",
+   "kind": "frame",
+   "asset": "scene/img-0032",
+   "subtitle": "у дворницкой",
+   "exits": [
+    {
+     "to": "c.mid",
+     "label": "Во двор",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "c.wood",
+     "label": "К поленнице",
+     "arrow": {
+      "edge": "right"
+     }
+    }
+   ],
+   "ambience": "amb.yard",
+   "provenance": "book",
+   "sourceRef": "book:1.VI"
+  },
+  {
+   "id": "c.wood",
+   "location": "loc-c",
+   "kind": "frame",
+   "asset": "scene/img-0033",
+   "subtitle": "у поленницы",
+   "exits": [
+    {
+     "to": "c.mid",
+     "label": "Во двор",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "c.lodge",
+     "label": "К дворницкой",
+     "arrow": {
+      "edge": "left"
+     }
+    }
+   ],
+   "ambience": "amb.yard",
+   "provenance": "fiction_consistent"
+  },
+  {
+   "id": "d.gates",
+   "location": "loc-d",
+   "kind": "frame",
+   "asset": "scene/img-0041",
+   "subtitle": "у ворот",
+   "exits": [
+    {
+     "to": "b.gate",
+     "label": "В ворота",
+     "arrow": {
+      "edge": "left"
+     }
+    },
+    {
+     "to": "d.cross",
+     "label": "К перекрёстку",
+     "arrow": {
+      "edge": "right"
+     }
+    },
+    {
+     "to": "e.quay",
+     "label": "К «Другому дому»",
+     "cond": {
+      "flag": "loc.e.open"
+     },
+     "transition": {
+      "type": "steps",
+      "count": 730,
+      "sec": 10
+     },
+     "arrow": {
+      "spot": [
+       0.38,
+       0.72
+      ]
+     }
+    }
+   ],
+   "ambience": "amb.street",
+   "provenance": "book",
+   "sourceRef": "book:1.I"
+  },
+  {
+   "id": "d.cross",
+   "location": "loc-d",
+   "kind": "frame",
+   "asset": "scene/img-0042",
+   "subtitle": "перекрёсток",
+   "exits": [
+    {
+     "to": "d.gates",
+     "label": "К воротам",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "d.stalls",
+     "label": "К лоткам",
+     "arrow": {
+      "edge": "left"
+     }
+    },
+    {
+     "to": "f.hall",
+     "label": "В распивочную",
+     "cond": {
+      "time": {
+       "hourGte": 18
+      }
+     },
+     "lockedText": "Дверь распивочной заперта. Откроют ближе к вечеру.",
+     "arrow": {
+      "spot": [
+       0.5,
+       0.4
+      ]
+     }
+    }
+   ],
+   "ambience": "amb.street",
+   "provenance": "history",
+   "writings": [
+    {
+     "id": "w1.drink",
+     "at": [
+      0.3,
+      0.255
+     ],
+     "w": 0.15,
+     "size": 10,
+     "rot": 0,
+     "style": "sign",
+     "text": "Распивочная"
+    },
+    {
+     "id": "w1.tavern",
+     "at": [
+      0.5,
+      0.157
+     ],
+     "w": 0.19,
+     "size": 9,
+     "rot": 0,
+     "style": "sign",
+     "text": "Трактир. Чай, водка, закуски"
+    },
+    {
+     "id": "w1.shop",
+     "at": [
+      0.835,
+      0.255
+     ],
+     "w": 0.1,
+     "size": 8,
+     "rot": 0,
+     "style": "sign",
+     "text": "Мелочная лавка"
+    }
+   ]
+  },
+  {
+   "id": "d.stalls",
+   "location": "loc-d",
+   "kind": "frame",
+   "asset": "scene/img-0043",
+   "subtitle": "у лотков",
+   "exits": [
+    {
+     "to": "d.cross",
+     "label": "К перекрёстку",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.square",
+   "provenance": "history"
+  },
+  {
+   "id": "e.quay",
+   "location": "loc-e",
+   "kind": "frame",
+   "asset": "scene/img-0051",
+   "subtitle": "набережная",
+   "exits": [
+    {
+     "to": "d.gates",
+     "label": "Назад, к своим воротам",
+     "transition": {
+      "type": "steps",
+      "count": 730,
+      "sec": 4
+     },
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "e.court",
+     "label": "В ворота",
+     "arrow": {
+      "spot": [
+       0.6,
+       0.5
+      ]
+     }
+    }
+   ],
+   "ambience": "amb.canal",
+   "provenance": "book",
+   "sourceRef": "book:1.I"
+  },
+  {
+   "id": "e.court",
+   "location": "loc-e",
+   "kind": "frame",
+   "asset": "scene/img-0052",
+   "subtitle": "двор",
+   "exits": [
+    {
+     "to": "e.quay",
+     "label": "На набережную",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "e.stairs",
+     "label": "На лестницу направо",
+     "arrow": {
+      "spot": [
+       0.89,
+       0.55
+      ]
+     }
+    }
+   ],
+   "ambience": "amb.yard",
+   "provenance": "book",
+   "sourceRef": "book:1.I"
+  },
+  {
+   "id": "e.stairs",
+   "location": "loc-e",
+   "kind": "frame",
+   "asset": "scene/img-0053",
+   "subtitle": "лестница",
+   "exits": [
+    {
+     "to": "e.court",
+     "label": "Вниз, во двор",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "e.landing",
+     "label": "Наверх, на четвёртый этаж",
+     "arrow": {
+      "spot": [
+       0.71,
+       0.45
+      ]
+     }
+    }
+   ],
+   "ambience": "amb.stairs",
+   "provenance": "book",
+   "sourceRef": "book:1.I",
+   "fx": "dust"
+  },
+  {
+   "id": "e.landing",
+   "location": "loc-e",
+   "kind": "frame",
+   "asset": "scene/img-0054",
+   "subtitle": "четвёртый этаж",
+   "exits": [
+    {
+     "to": "e.stairs",
+     "label": "Вниз",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.stairs",
+   "provenance": "book",
+   "sourceRef": "book:1.I",
+   "fx": "dust"
+  },
+  {
+   "id": "f.hall",
+   "location": "loc-f",
+   "kind": "frame",
+   "asset": "scene/img-0061",
+   "subtitle": "зал",
+   "exits": [
+    {
+     "to": "d.cross",
+     "label": "На улицу",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "f.booth",
+     "label": "За перегородку",
+     "arrow": {
+      "spot": [
+       0.77,
+       0.42
+      ]
+     }
+    }
+   ],
+   "ambience": "amb.tavern",
+   "provenance": "fiction_consistent",
+   "writings": [
+    {
+     "id": "w1.rule",
+     "at": [
+      0.47,
+      0.42
+     ],
+     "w": 0.08,
+     "size": 6,
+     "rot": 0,
+     "style": "notice",
+     "text": "Играть в долг воспрещается. Хозяин."
+    }
+   ]
+  },
+  {
+   "id": "f.booth",
+   "location": "loc-f",
+   "kind": "frame",
+   "asset": "scene/img-0062",
+   "subtitle": "за перегородкой",
+   "exits": [
+    {
+     "to": "f.hall",
+     "label": "В зал",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.tavern",
+   "provenance": "fiction_consistent"
+  }
+ ]
+}

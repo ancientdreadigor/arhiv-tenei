@@ -1,0 +1,157 @@
+{
+ "schemaVersion": 2,
+ "combos": [
+  {
+   "id": "combo.dosshouse",
+   "inputs": {
+    "all": [
+     "clue.c5_vault"
+    ],
+    "any": [
+     "clue.c5_sign",
+     "clue.c5_caps",
+     "clue.c5_card_back",
+     "clue.c5_debts",
+     "clue.c5_dumplings"
+    ]
+   },
+   "output": "obs.dosshouse"
+  },
+  {
+   "id": "combo.dosshouse2",
+   "inputs": {
+    "all": [
+     "clue.c5_sign",
+     "clue.c5_dumplings"
+    ]
+   },
+   "output": "obs.dosshouse"
+  },
+  {
+   "id": "combo.wanderer",
+   "inputs": {
+    "all": [
+     "clue.c5_bundle"
+    ],
+    "any": [
+     "clue.c5_nopass",
+     "clue.c5_policeman",
+     "clue.c5_wanted",
+     "clue.c5_kettle"
+    ]
+   },
+   "output": "obs.wanderer"
+  },
+  {
+   "id": "combo.wanderer2",
+   "inputs": {
+    "all": [
+     "clue.c5_wanted",
+     "clue.c5_policeman"
+    ]
+   },
+   "output": "obs.wanderer"
+  },
+  {
+   "id": "combo.comfort",
+   "inputs": {
+    "all": [
+     "clue.c5_echo_curtain"
+    ],
+    "any": [
+     "clue.c5_echo_bench",
+     "clue.c5_echo_organ",
+     "clue.c5_wall_y",
+     "clue.c5_book_back"
+    ]
+   },
+   "output": "obs.comfort"
+  },
+  {
+   "id": "combo.comfort2",
+   "inputs": {
+    "all": [
+     "clue.c5_echo_table",
+     "clue.c5_wall_y"
+    ]
+   },
+   "output": "obs.comfort"
+  },
+  {
+   "id": "combo.listeners",
+   "inputs": {
+    "all": [
+     "clue.c5_curtain"
+    ],
+    "any": [
+     "clue.c5_wig",
+     "clue.c5_book",
+     "clue.c5_echo_organ",
+     "clue.c5_playbill"
+    ]
+   },
+   "output": "obs.listeners"
+  },
+  {
+   "id": "combo.listeners2",
+   "inputs": {
+    "all": [
+     "clue.c5_echo_organ",
+     "clue.c5_book"
+    ]
+   },
+   "output": "obs.listeners"
+  },
+  {
+   "id": "combo.crime",
+   "inputs": {
+    "all": [
+     "clue.c5_echo_plot"
+    ],
+    "any": [
+     "clue.c5_register",
+     "clue.c5_fight",
+     "clue.c5_samovar",
+     "clue.c5_protocol"
+    ]
+   },
+   "output": "obs.crime"
+  },
+  {
+   "id": "combo.crime2",
+   "inputs": {
+    "all": [
+     "clue.c5_register",
+     "clue.c5_peephole"
+    ]
+   },
+   "output": "obs.crime"
+  },
+  {
+   "id": "combo.gone",
+   "inputs": {
+    "all": [
+     "clue.c5_echo_waste"
+    ],
+    "any": [
+     "clue.c5_wanted",
+     "clue.c5_tree",
+     "clue.c5_scratch",
+     "clue.c5_last"
+    ]
+   },
+   "output": "obs.gone"
+  },
+  {
+   "id": "combo.gone2",
+   "inputs": {
+    "all": [
+     "clue.c5_wanted",
+     "clue.c5_scratch"
+    ]
+   },
+   "output": "obs.gone"
+  }
+ ],
+ "noMatch": "Эти улики друг с другом не складываются."
+}

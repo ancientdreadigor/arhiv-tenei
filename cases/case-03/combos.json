@@ -1,0 +1,153 @@
+{
+ "schemaVersion": 2,
+ "combos": [
+  {
+   "id": "combo.mother",
+   "inputs": {
+    "all": [
+     "clue.c3_birthday"
+    ],
+    "any": [
+     "clue.c3_locket",
+     "clue.c3_sailor",
+     "clue.c3_portrait",
+     "clue.c3_divorce"
+    ]
+   },
+   "output": "obs.mother"
+  },
+  {
+   "id": "combo.mother2",
+   "inputs": {
+    "all": [
+     "clue.c3_echo_nursery",
+     "clue.c3_locket"
+    ]
+   },
+   "output": "obs.mother"
+  },
+  {
+   "id": "combo.husband",
+   "inputs": {
+    "all": [
+     "clue.c3_husband_letter"
+    ],
+    "any": [
+     "clue.c3_commission",
+     "clue.c3_order",
+     "clue.c3_laws"
+    ]
+   },
+   "output": "obs.husband"
+  },
+  {
+   "id": "combo.husband2",
+   "inputs": {
+    "all": [
+     "clue.c3_commission",
+     "clue.c3_pearls"
+    ]
+   },
+   "output": "obs.husband"
+  },
+  {
+   "id": "combo.lover",
+   "inputs": {
+    "all": [
+     "clue.c3_echo_race"
+    ],
+    "any": [
+     "clue.c3_saddle",
+     "clue.c3_button",
+     "clue.c3_glasses",
+     "clue.c3_vet"
+    ]
+   },
+   "output": "obs.lover"
+  },
+  {
+   "id": "combo.lover2",
+   "inputs": {
+    "all": [
+     "clue.c3_echo_storm",
+     "clue.c3_button"
+    ]
+   },
+   "output": "obs.lover"
+  },
+  {
+   "id": "combo.outcast",
+   "inputs": {
+    "all": [
+     "clue.c3_echo_scandal"
+    ],
+    "any": [
+     "clue.c3_echo_salon",
+     "clue.c3_refused",
+     "clue.c3_cloak"
+    ]
+   },
+   "output": "obs.outcast"
+  },
+  {
+   "id": "combo.outcast2",
+   "inputs": {
+    "all": [
+     "clue.c3_echo_salon",
+     "clue.c3_refused"
+    ]
+   },
+   "output": "obs.outcast"
+  },
+  {
+   "id": "combo.railway",
+   "inputs": {
+    "all": [
+     "clue.c3_echo_platform"
+    ],
+    "any": [
+     "clue.c3_toytrain",
+     "clue.c3_accident",
+     "clue.c3_burnt_note",
+     "clue.c3_redbag"
+    ]
+   },
+   "output": "obs.railway"
+  },
+  {
+   "id": "combo.railway2",
+   "inputs": {
+    "all": [
+     "clue.c3_accident",
+     "clue.c3_loco"
+    ]
+   },
+   "output": "obs.railway"
+  },
+  {
+   "id": "combo.era",
+   "inputs": {
+    "all": [
+     "clue.c3_newspaper"
+    ],
+    "any": [
+     "clue.c3_notes_year",
+     "clue.c3_capital",
+     "clue.c3_loco"
+    ]
+   },
+   "output": "obs.era"
+  },
+  {
+   "id": "combo.era2",
+   "inputs": {
+    "all": [
+     "clue.c3_notes_year",
+     "clue.c3_loco"
+    ]
+   },
+   "output": "obs.era"
+  }
+ ],
+ "noMatch": "Эти улики друг с другом не складываются."
+}

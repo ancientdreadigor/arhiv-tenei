@@ -1,0 +1,718 @@
+{
+ "schemaVersion": 2,
+ "accept": {
+  "slot.era": {
+   "stems": [
+    {
+     "n": 9,
+     "h": "bb6b992a01324c69"
+    },
+    {
+     "n": 4,
+     "h": "d4e71e0a86af9263"
+    },
+    {
+     "n": 4,
+     "h": "f5c97f86eab38f09"
+    },
+    {
+     "n": 3,
+     "h": "22c3788df3f0a16b"
+    },
+    {
+     "n": 5,
+     "h": "8848152f9fc523c9"
+    },
+    {
+     "n": 5,
+     "h": "eb4530855cfdea52"
+    },
+    {
+     "n": 5,
+     "h": "39b7f949a4cdf9a1"
+    },
+    {
+     "n": 7,
+     "h": "88fa425ae65ac749"
+    },
+    {
+     "n": 7,
+     "h": "f1b89bc64e28d17f"
+    },
+    {
+     "n": 3,
+     "h": "a5cd648ff5fbef49"
+    },
+    {
+     "n": 2,
+     "h": "7270cf31ab5f88af"
+    },
+    {
+     "n": 7,
+     "h": "ee91e79f9735e26a"
+    }
+   ],
+   "numbers": [
+    [
+     1895,
+     1910
+    ],
+    [
+     20,
+     20
+    ]
+   ]
+  },
+  "slot.place": {
+   "stems": [
+    {
+     "n": 6,
+     "h": "a46f146cb7785622"
+    },
+    {
+     "n": 6,
+     "h": "ba6df25c18d3aa2e"
+    },
+    {
+     "n": 3,
+     "h": "4ee7312a955da687"
+    },
+    {
+     "n": 3,
+     "h": "7d33d88176297c50"
+    },
+    {
+     "n": 6,
+     "h": "81736602996ff0b4"
+    },
+    {
+     "n": 5,
+     "h": "846e4a77725513e5"
+    },
+    {
+     "n": 3,
+     "h": "bd45e59a948e474d"
+    },
+    {
+     "n": 7,
+     "h": "4bdcd3f9a54f7d44"
+    },
+    {
+     "n": 5,
+     "h": "c5b1dc9f7133a631"
+    },
+    {
+     "n": 4,
+     "h": "831f01dcda2414a9"
+    },
+    {
+     "n": 6,
+     "h": "94ffdb6cc9c614c1"
+    }
+   ]
+  },
+  "slot.occupation": {
+   "stems": [
+    {
+     "n": 8,
+     "h": "aca3b6b52589988a"
+    },
+    {
+     "n": 5,
+     "h": "c41aa6a63e4198b9"
+    },
+    {
+     "n": 6,
+     "h": "c41404b8ea67d261"
+    },
+    {
+     "n": 6,
+     "h": "22db6c70ba666cea"
+    },
+    {
+     "n": 6,
+     "h": "43ff1e1e7aa82264"
+    },
+    {
+     "n": 8,
+     "h": "6d5553494b62b96b"
+    },
+    {
+     "n": 6,
+     "h": "726acd0d49dd1ba1"
+    },
+    {
+     "n": 10,
+     "h": "c1510a877d883e74"
+    },
+    {
+     "n": 5,
+     "h": "814cfc02d3990efa"
+    },
+    {
+     "n": 7,
+     "h": "e2e97776e091ed3d"
+    }
+   ]
+  },
+  "slot.belief": {
+   "stems": [
+    {
+     "n": 4,
+     "h": "8d28f294715e53c6"
+    },
+    {
+     "n": 6,
+     "h": "7d609ab7e0730e73"
+    },
+    {
+     "n": 4,
+     "h": "f2b507134e654520"
+    },
+    {
+     "n": 4,
+     "h": "6767e15477ca25cc"
+    },
+    {
+     "n": 3,
+     "h": "247adefc2100f965"
+    },
+    {
+     "n": 5,
+     "h": "33d6a58ca10bc275"
+    },
+    {
+     "n": 3,
+     "h": "2c2842037f4d52c0"
+    },
+    {
+     "n": 6,
+     "h": "3207e0014bee4a3f"
+    },
+    {
+     "n": 8,
+     "h": "dd6495fc74ec8d22"
+    },
+    {
+     "n": 4,
+     "h": "236ded206f5cbdb9"
+    },
+    {
+     "n": 10,
+     "h": "95e18323c19015ee"
+    }
+   ]
+  },
+  "slot.listeners": {
+   "stems": [
+    {
+     "n": 5,
+     "h": "bce61c6032f6efc0"
+    },
+    {
+     "n": 5,
+     "h": "64d1ad989858107f"
+    },
+    {
+     "n": 7,
+     "h": "5c874419d0413ec5"
+    },
+    {
+     "n": 5,
+     "h": "7fb8bc95f1876a2f"
+    },
+    {
+     "n": 3,
+     "h": "cfb579ad3afe3bf4"
+    },
+    {
+     "n": 3,
+     "h": "bade23dc3884bb99"
+    },
+    {
+     "n": 6,
+     "h": "4440eb2965d73169"
+    },
+    {
+     "n": 5,
+     "h": "d03a6bb9949d0022"
+    },
+    {
+     "n": 9,
+     "h": "0060102dcf3dca31"
+    },
+    {
+     "n": 6,
+     "h": "835f57518d8f8fc7"
+    },
+    {
+     "n": 9,
+     "h": "502439bef4f1aafe"
+    }
+   ]
+  },
+  "slot.crime": {
+   "stems": [
+    {
+     "n": 7,
+     "h": "5430a83b3e9d9330"
+    },
+    {
+     "n": 4,
+     "h": "491211063de8a5b3"
+    },
+    {
+     "n": 4,
+     "h": "9971f819699c107c"
+    },
+    {
+     "n": 4,
+     "h": "b568de8f00c71bc0"
+    },
+    {
+     "n": 6,
+     "h": "daa704387ae90571"
+    },
+    {
+     "n": 10,
+     "h": "60be78d8903db3fd"
+    },
+    {
+     "n": 4,
+     "h": "344ef66832eee3d6"
+    },
+    {
+     "n": 5,
+     "h": "cee58c33ce8adf37"
+    },
+    {
+     "n": 4,
+     "h": "ffc9c75ad7434373"
+    },
+    {
+     "n": 5,
+     "h": "077bd1cd4fbfb02a"
+    },
+    {
+     "n": 4,
+     "h": "0030edb51aaa016b"
+    }
+   ]
+  },
+  "slot.truth": {
+   "stems": [
+    {
+     "n": 5,
+     "h": "2e0d8e0e53e9c358"
+    },
+    {
+     "n": 5,
+     "h": "393fd6044ef0d1fa"
+    },
+    {
+     "n": 6,
+     "h": "1b504108816648ba"
+    },
+    {
+     "n": 6,
+     "h": "7ce84d6917ed279f"
+    },
+    {
+     "n": 5,
+     "h": "b84c8bf83c93a19d"
+    },
+    {
+     "n": 5,
+     "h": "16a88a04e4403080"
+    },
+    {
+     "n": 7,
+     "h": "b9a56a3352eb94ba"
+    },
+    {
+     "n": 5,
+     "h": "70a6f86c20c8b5d9"
+    },
+    {
+     "n": 6,
+     "h": "430b5ba54a169cb1"
+    },
+    {
+     "n": 4,
+     "h": "49909fb73c18c335"
+    },
+    {
+     "n": 8,
+     "h": "9dfd131c3319e7e7"
+    }
+   ]
+  },
+  "slot.fate": {
+   "stems": [
+    {
+     "n": 5,
+     "h": "e823b6df4d412148"
+    },
+    {
+     "n": 4,
+     "h": "18ddce58f6768eff"
+    },
+    {
+     "n": 4,
+     "h": "bcef73ab15f4b8ab"
+    },
+    {
+     "n": 6,
+     "h": "e0938c8c936a7adb"
+    },
+    {
+     "n": 6,
+     "h": "d6007f486adb5b5e"
+    },
+    {
+     "n": 7,
+     "h": "a4fcd0232ab12289"
+    },
+    {
+     "n": 5,
+     "h": "5da8d824ed3d7b5a"
+    },
+    {
+     "n": 6,
+     "h": "d169ad358ddfcd3e"
+    },
+    {
+     "n": 5,
+     "h": "160a4231f143b70f"
+    },
+    {
+     "n": 5,
+     "h": "fd312bf5b1b21ef4"
+    },
+    {
+     "n": 5,
+     "h": "1770857f26fe9e05"
+    }
+   ]
+  }
+ },
+ "slots": [
+  {
+   "id": "slot.era",
+   "label": "Время",
+   "placeholder": "например, десятилетие, век",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c5_sign",
+     "clue.c5_booth",
+     "clue.c5_newspaper",
+     "clue.c5_card",
+     "clue.c5_cockade",
+     "clue.c5_calendar"
+    ]
+   },
+   "question": "Какое время? Десятилетие, век."
+  },
+  {
+   "id": "slot.place",
+   "label": "Место",
+   "placeholder": "например, что это за дом",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c5_sign",
+     "clue.c5_vault",
+     "clue.c5_caps",
+     "clue.c5_dumplings",
+     "clue.c5_card_back",
+     "clue.c5_debts",
+     "obs.dosshouse"
+    ]
+   },
+   "question": "Что это за место и кто здесь живёт?"
+  },
+  {
+   "id": "slot.occupation",
+   "label": "Кто он",
+   "placeholder": "например, откуда он пришёл",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c5_policeman",
+     "clue.c5_bundle",
+     "clue.c5_nopass",
+     "clue.c5_kettle",
+     "clue.c5_wanted",
+     "clue.c5_staff",
+     "obs.wanderer"
+    ]
+   },
+   "question": "Кто хозяин этого мира и откуда он взялся?"
+  },
+  {
+   "id": "slot.belief",
+   "label": "Что он несёт",
+   "placeholder": "например, чем он помогает людям",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c5_echo_organ",
+     "clue.c5_echo_table",
+     "clue.c5_echo_curtain",
+     "clue.c5_clinic_note",
+     "clue.c5_book_back",
+     "clue.c5_wall_y",
+     "clue.c5_echo_bench",
+     "clue.c5_fence",
+     "clue.c5_poem",
+     "clue.c5_scratch",
+     "clue.c5_echo_road",
+     "obs.comfort"
+    ]
+   },
+   "question": "Что он даёт людям вокруг себя?"
+  },
+  {
+   "id": "slot.listeners",
+   "label": "Кто его слушает",
+   "placeholder": "например, кому он помогает",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c5_playbill",
+     "clue.c5_echo_organ",
+     "clue.c5_curtain",
+     "clue.c5_echo_curtain",
+     "clue.c5_clinic_note",
+     "clue.c5_book",
+     "clue.c5_book_back",
+     "clue.c5_echo_bench",
+     "clue.c5_wig",
+     "clue.c5_last",
+     "clue.c5_echo_cell",
+     "obs.listeners"
+    ]
+   },
+   "question": "Кто его слушает и чего они ждут?"
+  },
+  {
+   "id": "slot.crime",
+   "label": "Беда в доме",
+   "placeholder": "например, что случилось",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c5_samovar",
+     "clue.c5_peephole",
+     "clue.c5_echo_door",
+     "clue.c5_icon",
+     "clue.c5_ledger",
+     "clue.c5_tryst",
+     "clue.c5_echo_plot",
+     "clue.c5_stolen",
+     "clue.c5_fight",
+     "clue.c5_register",
+     "clue.c5_protocol",
+     "clue.c5_thief_cap",
+     "clue.c5_echo_cell",
+     "obs.crime"
+    ]
+   },
+   "question": "Что затевается и что случилось в доме?"
+  },
+  {
+   "id": "slot.truth",
+   "label": "Спор",
+   "placeholder": "например, кто с ним не согласен",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c5_cards",
+     "clue.c5_respect",
+     "clue.c5_echo_table"
+    ]
+   },
+   "question": "Кто с ним спорит и о чём?"
+  },
+  {
+   "id": "slot.fate",
+   "label": "Исход",
+   "placeholder": "например, чем всё кончилось",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c5_tree",
+     "clue.c5_echo_waste",
+     "clue.c5_last",
+     "clue.c5_wanted",
+     "clue.c5_protocol",
+     "clue.c5_scratch",
+     "clue.c5_letter",
+     "clue.c5_staff",
+     "clue.c5_kettle_road",
+     "clue.c5_echo_road",
+     "obs.gone"
+    ]
+   },
+   "question": "Куда он делся и что стало с теми, кто ему поверил?"
+  }
+ ],
+ "board": {
+  "schemaVersion": 1,
+  "questions": [
+   {
+    "id": "when",
+    "step": 1,
+    "slot": "slot.era",
+    "prompt": "Когда это?",
+    "lead": "Какая бумага называет число и год, а не просто выглядит старой?",
+    "options": [
+     "clue.c5_newspaper",
+     "clue.c5_vault",
+     "clue.c5_wig"
+    ],
+    "hash": "4580a9e866b0b610936217ac6d19e272259af71b24c4fc402a39365b040f6fcd",
+    "seal": "xYf5GiaW3AAu+6mYeul+A6M1LksK5CTOk2E5+1qj4wUsyPoPHYE1vevUk8PVJQVDVfTuNiNnqLTx60T9xh5JuSVMahwLU9IBm/HRcAYK3HLtFe6Gg+SD8YvenflZzY0iF7jeYC23I6jv7KXwTme5W4dpG4IgOzNzh5X2GE5vujB/JLr4zW5A0sBllcFOdcI=",
+    "miss": {
+     "clue.c5_vault": "Своды и нары рисуют место, а не год. Подвал не печатает газету и не ставит число.",
+     "clue.c5_wig": "Парик из театрального сундука говорит о сцене, не о годе. Им не узнать, какой теперь век."
+    },
+    "seek": "Ищите газетный лист с числом и годом, а не своды ночлежки и не театральный парик."
+   },
+   {
+    "id": "where",
+    "step": 2,
+    "slot": "slot.place",
+    "prompt": "Что это за место?",
+    "lead": "Где ночуют за копейки и куда видно только ноги прохожих?",
+    "options": [
+     "clue.c5_bundle",
+     "clue.c5_booth",
+     "clue.c5_vault"
+    ],
+    "hash": "1610b91dabc1afcdf9abacac699ceb6259374685cebb52387cb27ce8aee7f9b7",
+    "seal": "l5fhSQuvLCPCRdJX7ARD5QX3DPLObaX+NzHOokIzmVVVC0n3P1LlwVZiiZnd+GVD7hSFq33aUYWMcMUpqrAhSyf0KykjYzGktRLlYibFsBN10iGSWkC97eygLVPqsdPhYNbxPPtrek+ZrmfxRNPlsUKi1R55JDCq35n2eiYzK8U5/K64++sdNqhtn73h3zxCCjuBJa7qyYU=",
+    "miss": {
+     "clue.c5_booth": "Балаган и лоток бывают на любой ярмарке. Сами по себе они не доказывают, что это ночлежка под сводами.",
+     "clue.c5_bundle": "Котомка принадлежит пришлому, а не стенам. Узел не назовёт место, где ночуют за копейки."
+    },
+    "seek": "Прочитайте вывеску над спуском и посмотрите окно вровень с мостовой, а не лоток и не котомку гостя."
+   },
+   {
+    "id": "who",
+    "step": 3,
+    "slot": "slot.occupation",
+    "prompt": "Кто пришёл сюда этой ночью?",
+    "lead": "Чьи вещи на печи чужие и новые?",
+    "options": [
+     "clue.c5_cards",
+     "clue.c5_samovar",
+     "clue.c5_bundle"
+    ],
+    "hash": "ef8ce41edce884d0b20f29927b63332cc70e6a9d9fa9e530e51d4cd728a86859",
+    "seal": "houpRbcREfDFk394NTckpuc308mvKdf7LJ6Srhe1VYn6STV0CgdRjEgtc48y/eeTlOu2tAhnA/yeweTYYwh6CSdprioJ37/Hb0HI+lP3NPKUjY80CzqZFyZAZuk2D9ORS+e6yYuOvx29DxkYJVHjVJlhndq++hvru/lvuYUd19WTB88=",
+    "miss": {
+     "clue.c5_cards": "Карты на столе говорят об игре, не о том, кто пришёл ночью с узлом. Колода не странствует.",
+     "clue.c5_samovar": "Самовар принадлежит дому и чаю, не гостю. По нему не узнать, чьи вещи лежат на печи."
+    },
+    "seek": "Осмотрите чужие вещи на печи у нар: узел и дорожный чайник, а не карты и не самовар дома."
+   },
+   {
+    "id": "what",
+    "step": 4,
+    "slot": "slot.belief",
+    "prompt": "Что он даёт людям?",
+    "lead": "Что он говорит той, кому осталось жить несколько дней?",
+    "options": [
+     "clue.c5_echo_curtain",
+     "clue.c5_newspaper",
+     "clue.c5_debts"
+    ],
+    "hash": "325af70141455aafddd8109424077234a512fc188e5704894dfd16f1823c88e1",
+    "seal": "yDV2UkvzO2qHvUAG+MlCfgIn6sHmLDQxyHmSNyNIO1ueNpeU3qzNozFuHT7s+YXjmEddkhkkrDSELugQ4lEefwa7YtPqngKXKrfUo1PI+DlJ2CaXywMFbPY3WKNe9nCsdyy9Sdpi9qlsktVlospFunXhqXi7SOwu5/PCuxW54mJEUrFABBIJ31PDlC0wnJ7jm9ByPux9IN1Q0t6t4vlbsBPVyvA9kdpBt17x",
+    "miss": {
+     "clue.c5_debts": "Долги в книге говорят о деньгах хозяев, а не о словах утешения. Счёт не шепчет у занавески.",
+     "clue.c5_newspaper": "Газета называет год, а не то, что он даёт людям. Печать не сидит у изголовья умирающей."
+    },
+    "seek": "Постойте у занавески на нарах и прислушайтесь к тому, что он говорит больной, а не к книге долгов и не к газете."
+   },
+   {
+    "id": "whom",
+    "step": 5,
+    "slot": "slot.listeners",
+    "prompt": "Кто его слушает?",
+    "lead": "Кому он нашёл бесплатную лечебницу?",
+    "options": [
+     "clue.c5_ledger",
+     "clue.c5_booth",
+     "clue.c5_echo_organ"
+    ],
+    "hash": "dad50ceeac37454c8570777f1a77721aa709ebd2c46c398b9dde8a98633d4893",
+    "seal": "V/gTziRgAqC3US/xmEeeud2u6l/TgXhTXtOBvUtGgt0Uc9ZZSqBvF92p+4h34mkcnWv74WvGEUP99sKNGHH5NfIWk/ZomwmpbFlY4RqaXEkMkcOYPNRsblzV3B1weRdwptvHn8J2O6AgvFL+GcmPtc7hCZP1zg1dp1Oo/rvBLCzCCLGdMOQ49B0hxpvmnoDuTnXqvf/Xc2oDDCByUgq0hdr7j2WgyZWs2yMEEEBjdwPLqdSrVbj7NPw=",
+    "miss": {
+     "clue.c5_ledger": "Книга расходов молчит о тех, кто его слушает. В ней числа, не судьбы актёра и вора.",
+     "clue.c5_booth": "Лоток на улице не аудитория. По нему не узнать, кому он обещал лечебницу и новую жизнь."
+    },
+    "seek": "Послушайте шарманку, загляните к больной и к тому, кому обещана лечебница, а не в книгу расходов и не к лотку."
+   },
+   {
+    "id": "crime",
+    "step": 6,
+    "slot": "slot.crime",
+    "prompt": "Что затевается в доме?",
+    "lead": "О чём шепчутся за портьерой в хозяйской комнате?",
+    "options": [
+     "clue.c5_echo_plot",
+     "clue.c5_fence",
+     "clue.c5_kettle"
+    ],
+    "hash": "9a2ebb6bd9a675eb999c7b78099606fd2860a98b5c707f154ea57be2b6709e51",
+    "seal": "+cnJQ9U6SBLnQ1dKrLVVIf5Oqe3YNxJRroAbTv3bvOw7BE9r94BmIuCcdgTOJVpPhWTN2eVAWqeCgmOAW5gdhZ0IrgvxZIP4seVKZNSoVVw5EN9cGCyp8P8Gw3PsY5UgXOmTKGeOrsEux+PViI8HvPz8ZH+TG/AxGCEqYKJAZVsIsA==",
+    "miss": {
+     "clue.c5_kettle": "Чайник кипит каждый день и не шепчет за портьерой. Посуда не затевает расправы.",
+     "clue.c5_fence": "Забор и двор держат дом, а не замысел. Доски не подбивают избавить хозяйку от мужа."
+    },
+    "seek": "Постойте у портьеры в хозяйской комнате и загляните в бумаги участка, а не к чайнику и не к забору."
+   },
+   {
+    "id": "truth",
+    "step": 7,
+    "slot": "slot.truth",
+    "prompt": "Кто с ним спорит и о чём?",
+    "lead": "Что написано мелом под сводом, против жалости?",
+    "options": [
+     "clue.c5_curtain",
+     "clue.c5_respect",
+     "clue.c5_staff"
+    ],
+    "hash": "69546681d59fdf559386ad50230f921c1aac3264e8ac760ad5ddeeed2e8d6d78",
+    "seal": "9q/LHN3jMm2pju4HnOL/QBLsdRckKfori7uQtoIPvt1Hd+oiQLHSFkv8NuC9xeXtnBR6KB8WN5CLcCcUFRFGPeie1U0rh5ir7sa/BCP+RyLe3aai5K52zxOXU50q2Pf5Gb/Uok3QxhVpCvkB0jYkunqFzY2sMPrx1ew22rYIHhAs3nGGkK+PR2vdNV82iECJynElMoXk",
+    "miss": {
+     "clue.c5_curtain": "Занавеска на нарах место разговора, но не спор о правде и жалости. Ткань не пишет мелом под сводом.",
+     "clue.c5_staff": "Посох принадлежит дороге, не спору за столом. Палка не говорит, что человеку нужна правда."
+    },
+    "seek": "Ищите надпись мелом под сводом и спор за столом о правде и жалости, а не занавеску и не посох."
+   },
+   {
+    "id": "fate",
+    "step": 8,
+    "slot": "slot.fate",
+    "prompt": "Куда он делся?",
+    "lead": "Что вывешено в участке про пришлого старика?",
+    "options": [
+     "clue.c5_sign",
+     "clue.c5_wanted",
+     "clue.c5_caps"
+    ],
+    "hash": "2b70b09981c8ed8365d67e671a973b32e02935351751653dbcf245ed9bc97ca5",
+    "seal": "Dn/p7UIzMqZZF6GpoMsqZb2jlU9Vp1BY7o4riUmCblFOgx+WXtkq40FrvdCE67Zv0UOPODEZHt7P4lZZtYe2Pm1Z8F7GDDR7ndhJHdJ1+Jge18UDKfg6YnkC/yxDvW3yKL0GWzqVrYxIu9/Xyd0gLpdTgMvlRzNUf9PI9C8W2KMb/U6I/r1JqHyboWn4vGhEwpnx4w==",
+    "miss": {
+     "clue.c5_sign": "Вывеска над спуском называет место, а не то, куда делся пришлый. Щит не объявляет розыск.",
+     "clue.c5_caps": "Фуражки на гвозде принадлежат жильцам, не исчезновению. Их не ищут как свидетеля."
+    },
+    "seek": "Прочитайте розыск в участке, а не вывеску над входом и не фуражки на гвозде."
+   }
+  ]
+ }
+}

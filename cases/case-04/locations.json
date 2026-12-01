@@ -1,0 +1,538 @@
+{
+ "schemaVersion": 2,
+ "locations": [
+  {
+   "id": "loc-a",
+   "title": "Переулок"
+  },
+  {
+   "id": "loc-b",
+   "title": "Писательский дом"
+  },
+  {
+   "id": "loc-c",
+   "title": "Пруды"
+  },
+  {
+   "id": "loc-d",
+   "title": "Большая квартира"
+  },
+  {
+   "id": "loc-e",
+   "title": "Клиника"
+  },
+  {
+   "id": "loc-f",
+   "title": "Крыша"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "a.yard",
+   "location": "loc-a",
+   "kind": "frame",
+   "asset": "scene/img-0411",
+   "subtitle": "",
+   "exits": [
+    {
+     "to": "a.room",
+     "label": "В подвал",
+     "arrow": {
+      "spot": [
+       0.3,
+       0.74
+      ]
+     }
+    },
+    {
+     "to": "d.hall",
+     "label": "В большой дом",
+     "arrow": {
+      "spot": [
+       0.53,
+       0.62
+      ]
+     }
+    },
+    {
+     "to": "c.bench",
+     "label": "К прудам",
+     "arrow": {
+      "edge": "left"
+     }
+    },
+    {
+     "to": "b.hall",
+     "label": "В писательский дом",
+     "arrow": {
+      "edge": "right"
+     }
+    }
+   ],
+   "ambience": "amb.night",
+   "provenance": "book",
+   "enterThought": "Тихий переулок, полная луна. Внизу, в подвальных окошках, свет. Чей это мир?",
+   "fx": "moon",
+   "writings": [
+    {
+     "id": "w4.poster",
+     "at": [
+      0.9,
+      0.52
+     ],
+     "w": 0.07,
+     "size": 7,
+     "rot": 2,
+     "style": "poster",
+     "text": "Гастроли иностранного артиста. Сеанс магии и разоблачений. Один вечер. Билеты распроданы.",
+     "clue": "clue.c4_poster"
+    },
+    {
+     "id": "w4.chalk",
+     "at": [
+      0.86,
+      0.75
+     ],
+     "w": 0.12,
+     "size": 7,
+     "rot": -5,
+     "style": "chalk",
+     "text": "Мелом детской рукой: кот с примусом идёт на задних лапах",
+     "clue": "clue.c4_chalk_cat"
+    },
+    {
+     "id": "w4.gate",
+     "at": [
+      0.56,
+      0.5
+     ],
+     "w": 0.06,
+     "size": 6,
+     "rot": 0,
+     "style": "enamel",
+     "text": "Дом № 13. Подвал сдаётся застройщиком"
+    }
+   ]
+  },
+  {
+   "id": "a.room",
+   "location": "loc-a",
+   "kind": "frame",
+   "asset": "scene/img-0412",
+   "subtitle": "подвал",
+   "exits": [
+    {
+     "to": "a.yard",
+     "label": "На улицу",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "a.stove",
+     "label": "К печке",
+     "arrow": {
+      "edge": "left"
+     }
+    }
+   ],
+   "ambience": "amb.flat",
+   "provenance": "book",
+   "fx": "flicker",
+   "writings": [
+    {
+     "id": "w4.margin",
+     "at": [
+      0.58,
+      0.64
+     ],
+     "w": 0.08,
+     "size": 5,
+     "rot": -10,
+     "style": "ink",
+     "text": "На полях карандашом: гл. 2. Допрос. Гроза ещё не пришла."
+    }
+   ]
+  },
+  {
+   "id": "a.stove",
+   "location": "loc-a",
+   "kind": "frame",
+   "asset": "scene/img-0413",
+   "subtitle": "у печки",
+   "exits": [
+    {
+     "to": "a.room",
+     "label": "К столу",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.flat",
+   "provenance": "book",
+   "fx": "embers"
+  },
+  {
+   "id": "b.hall",
+   "location": "loc-b",
+   "kind": "frame",
+   "asset": "scene/img-0421",
+   "subtitle": "вестибюль",
+   "exits": [
+    {
+     "to": "b.veranda",
+     "label": "На веранду",
+     "arrow": {
+      "spot": [
+       0.88,
+       0.55
+      ]
+     }
+    },
+    {
+     "to": "a.yard",
+     "label": "На улицу",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.tavern",
+   "provenance": "book",
+   "enterThought": "Писательский дом. Наверху гул голосов, внизу пусто, только доска объявлений.",
+   "writings": [
+    {
+     "id": "w4.board",
+     "at": [
+      0.62,
+      0.45
+     ],
+     "w": 0.08,
+     "size": 7,
+     "rot": 0,
+     "style": "notice",
+     "text": "Членам союза: запись на писательские дачи. Без членского билета не обращаться.",
+     "clue": "clue.c4_dachas"
+    },
+    {
+     "id": "w4.list",
+     "at": [
+      0.685,
+      0.47
+     ],
+     "w": 0.05,
+     "size": 6,
+     "rot": 0,
+     "style": "notice",
+     "text": "Отклонено редакцией: роман о прокураторе Иудеи. Автору вернуть. Печатать нельзя.",
+     "clue": "clue.c4_rejected"
+    }
+   ]
+  },
+  {
+   "id": "b.veranda",
+   "location": "loc-b",
+   "kind": "frame",
+   "asset": "scene/img-0422",
+   "subtitle": "веранда ресторана",
+   "exits": [
+    {
+     "to": "b.hall",
+     "label": "В вестибюль",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.tavern",
+   "provenance": "book",
+   "fx": "flicker",
+   "writings": [
+    {
+     "id": "w4.menu",
+     "at": [
+      0.85,
+      0.66
+     ],
+     "w": 0.04,
+     "size": 5,
+     "rot": 0,
+     "style": "card",
+     "text": "Ужин для членов союза. Рыба, котлеты, вино. Посторонним не подавать."
+    }
+   ]
+  },
+  {
+   "id": "c.bench",
+   "location": "loc-c",
+   "kind": "frame",
+   "asset": "scene/img-0431",
+   "subtitle": "аллея у пруда",
+   "exits": [
+    {
+     "to": "c.tram",
+     "label": "К трамваю",
+     "arrow": {
+      "spot": [
+       0.8,
+       0.62
+      ]
+     }
+    },
+    {
+     "to": "a.yard",
+     "label": "В переулок",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.night",
+   "provenance": "book",
+   "enterThought": "Жаркий майский вечер. На аллее ни души, хотя должно быть полно народу.",
+   "fx": "dust",
+   "writings": [
+    {
+     "id": "w4.kiosk",
+     "at": [
+      0.67,
+      0.4
+     ],
+     "w": 0.06,
+     "size": 7,
+     "rot": 0,
+     "style": "sign",
+     "text": "Пиво и воды. Абрикосовая тёплая."
+    }
+   ]
+  },
+  {
+   "id": "c.tram",
+   "location": "loc-c",
+   "kind": "frame",
+   "asset": "scene/img-0432",
+   "subtitle": "трамвайные пути",
+   "exits": [
+    {
+     "to": "c.bench",
+     "label": "К пруду",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "e.ward",
+     "label": "За город, в клинику",
+     "arrow": {
+      "edge": "right"
+     }
+    }
+   ],
+   "ambience": "amb.street",
+   "provenance": "book",
+   "writings": [
+    {
+     "id": "w4.stop",
+     "at": [
+      0.845,
+      0.37
+     ],
+     "w": 0.045,
+     "size": 6,
+     "rot": 0,
+     "style": "enamel",
+     "text": "Остановка трамвая. Не перебегать пути!"
+    }
+   ]
+  },
+  {
+   "id": "d.hall",
+   "location": "loc-d",
+   "kind": "frame",
+   "asset": "scene/img-0441",
+   "subtitle": "прихожая",
+   "exits": [
+    {
+     "to": "d.salon",
+     "label": "В комнаты",
+     "arrow": {
+      "spot": [
+       0.56,
+       0.5
+      ]
+     }
+    },
+    {
+     "to": "a.yard",
+     "label": "На улицу",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.flat",
+   "provenance": "book",
+   "enterThought": "Огромная квартира. Пахнет серой и духами. В зеркале кто-то мелькнул.",
+   "fx": "flicker",
+   "writings": [
+    {
+     "id": "w4.flat",
+     "at": [
+      0.745,
+      0.24
+     ],
+     "w": 0.04,
+     "size": 6,
+     "rot": 0,
+     "style": "enamel",
+     "text": "Квартира № 50",
+     "clue": "clue.c4_flat50"
+    }
+   ]
+  },
+  {
+   "id": "d.salon",
+   "location": "loc-d",
+   "kind": "frame",
+   "asset": "scene/img-0442",
+   "subtitle": "гостиная",
+   "exits": [
+    {
+     "to": "d.hall",
+     "label": "В прихожую",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "f.roof",
+     "label": "На крышу",
+     "arrow": {
+      "spot": [
+       0.8,
+       0.3
+      ]
+     },
+     "cond": {
+      "flag": "roof.open"
+     }
+    }
+   ],
+   "ambience": "amb.flat",
+   "provenance": "book",
+   "fx": "flicker"
+  },
+  {
+   "id": "e.ward",
+   "location": "loc-e",
+   "kind": "frame",
+   "asset": "scene/img-0451",
+   "subtitle": "палата",
+   "exits": [
+    {
+     "to": "c.tram",
+     "label": "В город",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "e.balcony",
+     "label": "На балкон",
+     "arrow": {
+      "spot": [
+       0.44,
+       0.55
+      ]
+     },
+     "cond": {
+      "flag": "balcony.open"
+     }
+    }
+   ],
+   "ambience": "amb.clinic",
+   "provenance": "book",
+   "enterThought": "Чистая тихая палата за городом. За решёткой луна и река.",
+   "fx": "moon",
+   "writings": [
+    {
+     "id": "w4.door",
+     "at": [
+      0.805,
+      0.3
+     ],
+     "w": 0.04,
+     "size": 6,
+     "rot": 0,
+     "style": "enamel",
+     "text": "Палата № 118",
+     "clue": "clue.c4_room118"
+    },
+    {
+     "id": "w4.scratch",
+     "at": [
+      0.66,
+      0.5
+     ],
+     "w": 0.08,
+     "size": 7,
+     "rot": -3,
+     "style": "scratch",
+     "text": "Процарапано на стене: ему обещан не свет, а покой",
+     "clue": "clue.c4_scratch"
+    },
+    {
+     "id": "w4.scratch2",
+     "at": [
+      0.65,
+      0.33
+     ],
+     "w": 0.06,
+     "size": 6,
+     "rot": 4,
+     "style": "scratch",
+     "text": "Считаю дни. Весна. Луна полная."
+    }
+   ]
+  },
+  {
+   "id": "e.balcony",
+   "location": "loc-e",
+   "kind": "frame",
+   "asset": "scene/img-0452",
+   "subtitle": "общий балкон",
+   "exits": [
+    {
+     "to": "e.ward",
+     "label": "В палату",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.night",
+   "provenance": "book",
+   "fx": "moon"
+  },
+  {
+   "id": "f.roof",
+   "location": "loc-f",
+   "kind": "frame",
+   "asset": "scene/img-0461",
+   "subtitle": "крыша над городом",
+   "exits": [
+    {
+     "to": "d.salon",
+     "label": "Вниз, в квартиру",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.night",
+   "provenance": "book",
+   "enterThought": "Крыша высокого старого дома. Весь город внизу горит на закате. Надвигается гроза."
+  }
+ ]
+}

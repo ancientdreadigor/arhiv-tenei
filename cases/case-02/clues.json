@@ -1,0 +1,1031 @@
+{
+ "schemaVersion": 2,
+ "clues": [
+  {
+   "id": "clue.icon_corner",
+   "card": {
+    "title": "Красный угол в вышитых рушниках",
+    "type": "object",
+    "desc": "Образ в углу убран вышитыми рушниками. Красная нить, крестик, петушки по краю."
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place"
+   ],
+   "provenance": "convention",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.supper_table",
+   "card": {
+    "title": "Стол накрыт к постному ужину, никто не садился",
+    "type": "object",
+    "desc": "Стол под чистой скатертью. На нём миска с узваром, хлеб, ложки разложены по числу едоков. Никто ещё не садился."
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.season"
+   ],
+   "provenance": "history",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.echo_carols",
+   "card": {
+    "title": "Отзвук за окном: песни под окнами, просят угощения в мешок",
+    "type": "echo"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.season",
+    "slot.place"
+   ],
+   "provenance": "convention",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.big_boots",
+   "card": {
+    "title": "Сапоги на великана, носы прожжены искрами",
+    "type": "object",
+    "desc": "У лавки стоят сапоги, такие огромные, что в каждый поместится нога и ещё половина. Носы прожжены мелкими искрами."
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation",
+    "slot.character"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "smith"
+  },
+  {
+   "id": "clue.kutya",
+   "card": {
+    "title": "В печи горшок постной кутьи",
+    "type": "object",
+    "desc": "Горшок постной кутьи: пшеница, мёд, мак.",
+    "where": "у печи"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.season"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "holiday"
+  },
+  {
+   "id": "clue.chimney_soot",
+   "card": {
+    "title": "В трубе на саже отпечаток копытца",
+    "type": "object",
+    "desc": "На осыпавшейся саже отпечаток. Не сапог и не лапа: копытце.",
+    "where": "у печи"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.broom",
+   "card": {
+    "title": "Под кожухом на печи метла с инеем на прутьях",
+    "type": "object",
+    "desc": "Метла. На прутьях иней, будто её только что внесли с мороза. Хотя в хате никто не мёл.",
+    "where": "у печи"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0117",
+    "w0114"
+   ]
+  },
+  {
+   "id": "clue.coin",
+   "card": {
+    "title": "Медный пятак, тяжёлый и стёртый",
+    "type": "object",
+    "desc": "Медный пятак, тяжёлый, со стёртым краем.",
+    "where": "у сундука"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.era"
+   ],
+   "provenance": "history",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.coin_monogram",
+   "card": {
+    "title": "На пятаке вензель под короной: буква Е и две черты",
+    "type": "object"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.era"
+   ],
+   "provenance": "history",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "era"
+  },
+  {
+   "id": "clue.lubok",
+   "card": {
+    "title": "Лубок: пляшет парубок в высокой шапке, рядом дивчина в венке",
+    "type": "object",
+    "desc": "Лубочная картинка, сложенная вдвое.",
+    "where": "у сундука"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place",
+    "slot.estate"
+   ],
+   "provenance": "history",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.foot_measure",
+   "card": {
+    "title": "На обороте лубка углём обведена маленькая женская ступня",
+    "type": "object"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.goal"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "goal"
+  },
+  {
+   "id": "clue.fair_ribbons",
+   "card": {
+    "title": "Ленты с летней ярмарки",
+    "type": "object",
+    "desc": "Пучок лент. Такие привозят с летней ярмарки.",
+    "where": "у сундука"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0119"
+   ]
+  },
+  {
+   "id": "clue.same_hand",
+   "card": {
+    "title": "Образ и миски расписаны одной смелой рукой",
+    "type": "object",
+    "desc": "Образ в рушниках, перед ним лампадка. Писан той же рукой, что и миски на полке: смелые красные и зелёные мазки.",
+    "where": "у сундука"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.coal_pocket",
+   "card": {
+    "title": "В кармане огромного кожуха горсть угля",
+    "type": "object",
+    "desc": "Горсть угля в кармане. Хозяин кожуха носит его с собой, как другие носят табак.",
+    "where": "сени"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation",
+    "slot.estate"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.sack_coal",
+   "card": {
+    "title": "Мешки из-под угля, а тяжесть в них живая",
+    "type": "object",
+    "desc": "Мешки из-под угля, а тяжесть в них живая: в одном кто-то кашлянул.",
+    "where": "сени"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.occupation",
+    "slot.obstacle"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.small_sack",
+   "card": {
+    "title": "Маленький мешок: тёплый и беспокойный",
+    "type": "object",
+    "desc": "Отдельно от прочих лежит мешок поменьше, перевязанный бечёвкой. Он тёплый. И беспокойный.",
+    "where": "сени"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "devil"
+  },
+  {
+   "id": "clue.hoof_dark",
+   "card": {
+    "title": "Следы копытец от мешков к двери",
+    "type": "object",
+    "desc": "Следы копытец ведут от мешков к двери.",
+    "where": "сени"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.voice_dark",
+   "card": {
+    "title": "Голос за дверью: месяц пропал, ни зги не видно",
+    "type": "sound"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.horseshoe_sign",
+   "card": {
+    "title": "Над дверью кузни подкова",
+    "type": "object",
+    "desc": "Над дверью прибита подкова. На счастье, и вывеска заодно.",
+    "where": "у кузни"
+   },
+   "location": "loc-b",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation"
+   ],
+   "provenance": "convention",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.hammer",
+   "card": {
+    "title": "Молот, который простому человеку не поднять",
+    "type": "object",
+    "desc": "Наковальня на дубовом пне. На ней молот: рукоять толщиной в запястье, боёк с два кулака.",
+    "where": "у горна"
+   },
+   "location": "loc-b",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation",
+    "slot.character"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "smith"
+  },
+  {
+   "id": "clue.forge_ash",
+   "card": {
+    "title": "Зола из горна разметена, будто дули через трубу",
+    "type": "object",
+    "desc": "Угли ещё тлеют. Зола разметена по полу, будто в горн кто-то дул снаружи, через трубу.",
+    "where": "у горна"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.bent_horseshoe",
+   "card": {
+    "title": "Разогнутая руками подкова и согнутый пятак",
+    "type": "object",
+    "desc": "На стене висят клещи, подковы, обручи. Одна подкова разогнута почти в прямую полосу. Рядом на гвозде согнутый пополам медный пятак.",
+    "where": "у горна"
+   },
+   "location": "loc-b",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.character",
+    "slot.occupation"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "strength"
+  },
+  {
+   "id": "clue.poltava_order",
+   "card": {
+    "title": "Записка: в Полтаве выкрасить забор пану сотнику",
+    "type": "text",
+    "desc": "Записка с заказом.",
+    "where": "у горна"
+   },
+   "location": "loc-b",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place",
+    "slot.occupation"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "place",
+   "redHerringFor": [
+    "w0122"
+   ]
+  },
+  {
+   "id": "clue.icon_boards",
+   "card": {
+    "title": "Доски со святыми, писанные в кузне",
+    "type": "object",
+    "desc": "Большая доска: святой в красном плаще, с посохом. Краска местами ещё свежая. Лик выписан бережно, по-своему.",
+    "where": "дальний угол"
+   },
+   "location": "loc-b",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation",
+    "slot.character"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "painter"
+  },
+  {
+   "id": "clue.devil_sketch",
+   "card": {
+    "title": "Набросок: святой гонит жалкого рогатого",
+    "type": "object",
+    "desc": "На доске святой отгоняет рогатого. Рогатый скорчился, вид у него глупый и жалкий. Видно, что художник смеялся, когда писал.",
+    "where": "дальний угол"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper",
+    "slot.character"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.brushes",
+   "card": {
+    "title": "Кисти, краски и расписанные миски на верстаке",
+    "type": "object",
+    "desc": "Кисти и краски. Миски расписаны той же рукой, что и доски.",
+    "where": "дальний угол"
+   },
+   "location": "loc-b",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.shoe_sketch",
+   "card": {
+    "title": "Набросок женского башмачка, шитого золотом",
+    "type": "object",
+    "desc": "Листок бумаги, придавленный горшочком.",
+    "where": "дальний угол"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.goal"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "shoe"
+  },
+  {
+   "id": "clue.shoe_note",
+   "card": {
+    "title": "Приписка: такие носит только та, что на троне",
+    "type": "text",
+    "desc": "На обороте неуверенной рукой: «где такие взять? у кого спросить? такие носит только та, что на троне».",
+    "where": "дальний угол"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.goal",
+    "slot.journey"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.moon_bright",
+   "card": {
+    "title": "Ясная морозная ночь, полный месяц",
+    "type": "object",
+    "desc": "В окне висит полный месяц. Снег под ним голубой.",
+    "where": "у сундука"
+   },
+   "location": "loc-c",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.season"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "phases": [
+    "evening",
+    "night"
+   ],
+   "phaseText": "Днём месяца на небе не видно. Он покажется вечером."
+  },
+  {
+   "id": "clue.moon_gone",
+   "card": {
+    "title": "Месяц пропал с неба посреди ясной ночи",
+    "type": "object",
+    "desc": "Звёзды на месте. А месяца нет: не за тучей, нигде. Вокруг вдруг стало темно."
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "devil"
+  },
+  {
+   "id": "clue.carolers",
+   "card": {
+    "title": "Колядники с мешком поют под окнами",
+    "type": "sound"
+   },
+   "location": "loc-c",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.season",
+    "slot.place"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "holiday"
+  },
+  {
+   "id": "clue.mirror",
+   "card": {
+    "title": "Светёлка с зеркальцем, лентами и богатым сундуком",
+    "type": "object",
+    "desc": "За стеклом светёлка: зеркальце в оправе, венок с лентами, свеча. Богатый сундук.",
+    "where": "под окном"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.goal",
+    "slot.obstacle"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.echo_condition",
+   "card": {
+    "title": "Отзвук у окна: добыть то, что царица носит на ногах",
+    "type": "echo"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.goal",
+    "slot.obstacle",
+    "slot.journey"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "goal"
+  },
+  {
+   "id": "clue.prints_window",
+   "card": {
+    "title": "Под окном подолгу стоял кто-то в огромных сапогах",
+    "type": "object",
+    "desc": "Снег под окном утоптан. Сапоги огромные. Кто-то стоял здесь долго, переминался.",
+    "where": "под окном"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.goal",
+    "slot.character"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.girls_gossip",
+   "card": {
+    "title": "Девичьи голоса: гордячка смеётся над тем, кто по ней сохнет",
+    "type": "sound"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.obstacle"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.fresco",
+   "card": {
+    "title": "Роспись: святой с ключами гонит рогатого из пекла",
+    "type": "object",
+    "desc": "На стене притвора святой с ключами гонит из пламени рогатого. Рогатый мечется, а грешники лупят его чем попало.",
+    "where": "притвор"
+   },
+   "location": "loc-c",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation",
+    "slot.character"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "painter"
+  },
+  {
+   "id": "clue.candles",
+   "card": {
+    "title": "Свечи зажжены к праздничной службе",
+    "type": "object",
+    "desc": "Тонкие свечи горят на подсвечнике. Их зажгли к праздничной службе.",
+    "where": "притвор"
+   },
+   "location": "loc-c",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.season"
+   ],
+   "provenance": "convention",
+   "sourceRef": "book",
+   "phases": [
+    "evening",
+    "night"
+   ],
+   "phaseText": "Свечи погашены, служба кончилась. Их зажигают к вечерней службе."
+  },
+  {
+   "id": "clue.evangelist",
+   "card": {
+    "title": "Образ евангелиста той же руки, что доски в кузне",
+    "type": "object",
+    "desc": "Образ евангелиста. Те же мазки, что на досках в кузне.",
+    "where": "притвор"
+   },
+   "location": "loc-c",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.carol_ban",
+   "card": {
+    "title": "Наставление: по хуторам с песнями не ходить",
+    "type": "text",
+    "desc": "Записка с наставлением.",
+    "where": "притвор"
+   },
+   "location": "loc-c",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.season",
+    "slot.place"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.icehole",
+   "card": {
+    "title": "Прорубь, у края долго стоял кто-то огромный",
+    "type": "object",
+    "desc": "Свежая прорубь. К ней ведут огромные следы. Обратно тоже, но не сразу: сначала долго стояли на краю.",
+    "where": "у пруда"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.obstacle",
+    "slot.character"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0118"
+   ],
+   "phases": [
+    "morning",
+    "day"
+   ],
+   "phaseText": "В темноте у проруби ничего не разглядеть. Следы на льду видны при дневном свете."
+  },
+  {
+   "id": "clue.echo_pond",
+   "card": {
+    "title": "Отзвук у пруда: силач из кузни будто сгинул с горя",
+    "type": "echo"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.obstacle",
+    "slot.occupation"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.hoof_out",
+   "card": {
+    "title": "У двери рядом с человечьими следами цепочка копытец",
+    "type": "object",
+    "desc": "К двери ведут человечьи следы. А рядом, будто кто-то семенил следом, цепочка копытец.",
+    "where": "у двери"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.echo_patsyuk",
+   "card": {
+    "title": "Отзвук за дверью: не ищи далеко того, кто у тебя за спиной",
+    "type": "echo"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper",
+    "slot.journey"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.varenyky",
+   "card": {
+    "title": "Вареники сами ныряют в сметану",
+    "type": "object",
+    "desc": "Миска вареников, ещё парящих. Ложки нет. На краю миски капли сметаны, будто вареник сам туда нырял и выныривал.",
+    "where": "в хате"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0116"
+   ]
+  },
+  {
+   "id": "clue.zaporozh_pipe",
+   "card": {
+    "title": "Люлька и широченные шаровары: хозяин жил за порогами",
+    "type": "object",
+    "desc": "Люлька, кисет и шаровары шириной с добрую юбку. Так одеваются те, кто жил за порогами.",
+    "where": "в хате"
+   },
+   "location": "loc-d",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.era",
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0126"
+   ]
+  },
+  {
+   "id": "clue.herbs_dark",
+   "card": {
+    "title": "В печурке сухие травы и чёрная шерсть",
+    "type": "object",
+    "desc": "Пучки сухих трав и чёрная шерсть.",
+    "where": "в хате"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0116"
+   ]
+  },
+  {
+   "id": "clue.verst",
+   "card": {
+    "title": "Полосатая верста на столбовой дороге в столицу",
+    "type": "object",
+    "desc": "Полосатый столб у дороги. Таких в наших краях не ставят: это столбовая дорога в столицу.",
+    "where": "столбовая дорога"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.journey"
+   ],
+   "provenance": "history",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "journey"
+  },
+  {
+   "id": "clue.illumination",
+   "card": {
+    "title": "Столица вся в огнях: иллюминация",
+    "type": "object",
+    "desc": "На горизонте огни. Не пожар: слишком ровно. Город весь в огнях, как на праздник.",
+    "where": "столбовая дорога"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.journey",
+    "slot.era"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.slippers",
+   "card": {
+    "title": "Башмачки, шитые золотом, на бархатной скамеечке во дворце",
+    "type": "object",
+    "desc": "На бархатной скамеечке пара башмачков, шитых золотом. Маленькие, лёгкие.",
+    "where": "дворцовая зала"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.goal",
+    "slot.journey"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "goal"
+  },
+  {
+   "id": "clue.echo_court",
+   "card": {
+    "title": "Отзвук во дворце: войско просит государыню, вельможа чистит перстни",
+    "type": "echo"
+   },
+   "location": "loc-e",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.era",
+    "slot.journey"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "era",
+   "redHerringFor": [
+    "w0102"
+   ]
+  },
+  {
+   "id": "clue.c2_scrap_year",
+   "card": {
+    "title": "Клочок: «скрынька в кузне; год с доски святого, без тысячи»",
+    "type": "text",
+    "desc": "У свечного ящика на полу клочок бумаги, придавленный огарком.",
+    "where": "притвор"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [],
+   "provenance": "fiction_consistent",
+   "sourceRef": "invented",
+   "chain": true
+  },
+  {
+   "id": "clue.c2_board_year",
+   "card": {
+    "title": "Оборот доски: «писано лета 1773»",
+    "type": "text",
+    "desc": "На обороте доски процарапано: писано в святки, лета 1773.",
+    "where": "дальний угол"
+   },
+   "location": "loc-b",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation",
+    "slot.era"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "invented",
+   "chain": true
+  },
+  {
+   "id": "clue.c2_bundle",
+   "card": {
+    "title": "Узелок: деньги за росписи и мерка маленькой ножки на нитке",
+    "type": "object",
+    "desc": "Медяки и серебро за росписи, отложенные не на себя. К узелку привязана нитка с узлами: мерка маленькой женской ножки. К узелку приколот лоскут…",
+    "where": "у горна"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.goal",
+    "slot.occupation"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "invented",
+   "chain": true
+  },
+  {
+   "id": "clue.c2_scrap_sky",
+   "card": {
+    "title": "Бумажка: «скрыня на краю; слово то, что пропало с неба»",
+    "type": "text",
+    "desc": "За выступом печи застряла обгорелая бумажка, видно, вылетела из трубы.",
+    "where": "у печи"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [],
+   "provenance": "fiction_consistent",
+   "sourceRef": "invented",
+   "chain": true
+  },
+  {
+   "id": "clue.c2_contract",
+   "card": {
+    "title": "Пустой лист для подписи кровью; поперёк начерчен углём крест",
+    "type": "object",
+    "desc": "Лист с местом для подписи, но подписи нет. Поперёк сильной рукой начерчен крест, края подпалены. Подпалины по краю похожи на следы копытец: кто-то…",
+    "where": "в хате"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper",
+    "slot.obstacle"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "chain": true
+  }
+ ],
+ "observations": [
+  {
+   "id": "obs.smith",
+   "card": {
+    "title": "Хозяин этого мира кузнец, и силы он недюжинной",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.occupation",
+    "slot.character"
+   ]
+  },
+  {
+   "id": "obs.painter",
+   "card": {
+    "title": "Кузнец ещё и живописец: пишет образа, расписывает миски и стены",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.occupation",
+    "slot.character"
+   ]
+  },
+  {
+   "id": "obs.slippers",
+   "card": {
+    "title": "Гордая девушка требует царские башмачки, и он готов их добыть",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.goal",
+    "slot.obstacle"
+   ]
+  },
+  {
+   "id": "obs.ride",
+   "card": {
+    "title": "Нечистый попался в мешок и, похоже, теперь служит седоку конём",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.helper",
+    "slot.journey"
+   ]
+  },
+  {
+   "id": "obs.eve",
+   "card": {
+    "title": "Сейчас канун большого зимнего праздника",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.season"
+   ]
+  },
+  {
+   "id": "obs.empress",
+   "card": {
+    "title": "На троне императрица, и запорожцы ещё ездят ко двору",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.era",
+    "slot.journey"
+   ]
+  }
+ ]
+}

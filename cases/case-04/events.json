@@ -1,0 +1,66 @@
+{
+ "schemaVersion": 2,
+ "events": [
+  {
+   "id": "ev.balcony",
+   "when": {
+    "clue": "clue.c4_balcony"
+   },
+   "do": [
+    {
+     "flag": "balcony.open"
+    },
+    {
+     "notice": "Решётка открыта: на общий балкон можно выйти."
+    }
+   ]
+  },
+  {
+   "id": "ev.roof",
+   "when": {
+    "any": [
+     {
+      "obs": "obs.clinic"
+     },
+     {
+      "clue": "clue.c4_echo_balcony"
+     }
+    ]
+   },
+   "do": [
+    {
+     "flag": "roof.open"
+    },
+    {
+     "notice": "В большой квартире за портьерой открылась лестница на крышу."
+    }
+   ]
+  },
+  {
+   "id": "ev.storm",
+   "when": {
+    "time": {
+     "minGte": 1350
+    }
+   },
+   "do": [
+    {
+     "flag": "storm"
+    },
+    {
+     "notice": "Над городом собирается гроза."
+    }
+   ]
+  }
+ ],
+ "lighting": [
+  {
+   "fromMin": 0,
+   "mode": "dusk"
+  },
+  {
+   "fromMin": 1230,
+   "mode": "night"
+  }
+ ]
+}

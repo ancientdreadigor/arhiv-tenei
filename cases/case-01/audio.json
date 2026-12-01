@@ -1,0 +1,99 @@
+{
+ "schemaVersion": 2,
+ "note": "file: null means the sound is synthesised by the audio manager (placeholder). Put Opus/AAC files in assets/audio and set file to replace.",
+ "sounds": [
+  {
+   "id": "audio.echo_sofa",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book:1.III",
+   "quoteFree": true,
+   "clue": "clue.echo_sofa",
+   "who": "Отзвук у дивана",
+   "lines": [
+    "...рубль пятнадцать... и ещё проценты...",
+    "...нет, не то... не сейчас...",
+    "...а если...",
+    "(скрип пружин, долгий выдох)"
+   ]
+  },
+  {
+   "id": "audio.echo_stall",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book:1.V",
+   "quoteFree": true,
+   "clue": "clue.echo_stall",
+   "who": "Отзвук у лотка",
+   "cond": {
+    "time": {
+     "hourGte": 21
+    }
+   },
+   "silent": "Дощечка молчит. Может быть, позже, когда площадь опустеет.",
+   "lines": [
+    "(вечерний гул площади)",
+    "Мужской голос: ...так вы, матушка, приходите завтра часам к семи. Без сестрицы и решите...",
+    "Тихий женский голос: ...завтра?.. Ну, приду...",
+    "Другой женский голос: ...и самовар поставим..."
+   ]
+  },
+  {
+   "id": "audio.echo_keys",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book:1.VII",
+   "quoteFree": true,
+   "clue": "clue.echo_keys",
+   "who": "Отзвук у двери",
+   "lines": [
+    "(звяканье ключей на стальном кольце)",
+    "(шорох бумажных свёртков)",
+    "(сухой счёт: ...двадцать... двадцать пять... за месяц вперёд...)"
+   ]
+  },
+  {
+   "id": "audio.echo_partition",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book:1.VI",
+   "quoteFree": true,
+   "clue": "clue.echo_partition",
+   "who": "Отзвук за перегородкой",
+   "lines": [
+    "(стук бильярдных шаров)",
+    "Молодой голос: ...злая, сидит на чужих закладах, а младшую сестру держит хуже прислуги.",
+    "Молодой голос: Живёт у самой канавы, в большом доме: со двора направо, четвёртый этаж. Я и сам у неё закладывал.",
+    "Молодой голос: На её деньги сотню семей вытащить можно. Одна жизнь против сотни, простая арифметика.",
+    "Другой голос: Ну а сам бы пошёл?",
+    "Молодой голос: Я? Нет, я так, к слову.",
+    "(смех, стук шаров)"
+   ]
+  }
+ ],
+ "sfx": [
+  "sfx.knock",
+  "sfx.steps",
+  "sfx.tinbell",
+  "sfx.drawer",
+  "sfx.paper",
+  "sfx.organ",
+  "sfx.bell",
+  "sfx.billiard",
+  "sfx.mouse",
+  "sfx.breath"
+ ],
+ "ambience": [
+  "amb.room",
+  "amb.stairs",
+  "amb.yard",
+  "amb.street",
+  "amb.square",
+  "amb.canal",
+  "amb.tavern"
+ ]
+}

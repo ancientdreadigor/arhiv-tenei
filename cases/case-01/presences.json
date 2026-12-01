@@ -1,0 +1,339 @@
+{
+ "schemaVersion": 2,
+ "presences": [
+  {
+   "id": "pr.servant",
+   "kind": "voiceBehindDoor",
+   "visual": "none",
+   "at": {
+    "location": "loc-a"
+   },
+   "when": {
+    "time": {
+     "hourGte": 15
+    }
+   },
+   "sequence": [
+    {
+     "sfx": "sfx.knock"
+    },
+    {
+     "who": "Голос за дверью",
+     "text": "Эй, жилец! Хозяйка велела сказать: не отдашь к сроку, пойдёт на тебя жаловаться в полицию."
+    },
+    {
+     "who": "Голос за дверью",
+     "text": "Слышишь, что ли?.. Спит, видно."
+    },
+    {
+     "sfx": "sfx.steps",
+     "text": "(шаги уходят вниз по лестнице)"
+    }
+   ],
+   "interactive": false,
+   "addsClue": "clue.servant_voice",
+   "provenance": "book",
+   "sourceRef": "book:1.III",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.landlady",
+   "kind": "voiceFromKitchen",
+   "visual": "none",
+   "at": {
+    "node": "b.kitchen"
+   },
+   "when": null,
+   "sequence": [
+    {
+     "who": "Голос из кухни",
+     "text": "...и не платит, и не ест, и не разговаривает. Барин какой нашёлся!"
+    },
+    {
+     "who": "Голос из кухни",
+     "text": "Вот пойду в квартал, пусть разбираются."
+    }
+   ],
+   "interactive": false,
+   "addsClue": "clue.landlady_voice",
+   "provenance": "book",
+   "sourceRef": "book:1.III",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.organ",
+   "kind": "soundInYard",
+   "visual": "none",
+   "at": {
+    "location": "loc-c"
+   },
+   "when": {
+    "time": {
+     "hourGte": 17,
+     "minLt": 1065
+    }
+   },
+   "doneFlag": "pr.organ.done",
+   "sequence": [
+    {
+     "sfx": "sfx.organ",
+     "text": "(во дворе заиграла шарманка)"
+    },
+    {
+     "who": "Девичий голос во дворе",
+     "text": "(тянет старый романс, слов не разобрать)"
+    }
+   ],
+   "interactive": false,
+   "addsClue": "clue.organ_grinder",
+   "provenance": "fiction_consistent",
+   "sourceRef": "book:2.VI",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.organ_a",
+   "kind": "soundInYard",
+   "visual": "none",
+   "at": {
+    "node": "a.window"
+   },
+   "when": {
+    "time": {
+     "hourGte": 17,
+     "minLt": 1065
+    }
+   },
+   "doneFlag": "pr.organ.done",
+   "sequence": [
+    {
+     "sfx": "sfx.organ",
+     "text": "(снизу, со двора, поднимается звук шарманки и тонкий девичий голос)"
+    }
+   ],
+   "interactive": false,
+   "addsClue": "clue.organ_grinder",
+   "provenance": "fiction_consistent",
+   "sourceRef": "book:2.VI",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.vespers",
+   "kind": "world",
+   "visual": "none",
+   "at": null,
+   "when": {
+    "time": {
+     "hourGte": 18,
+     "hourLt": 20
+    }
+   },
+   "sequence": [
+    {
+     "sfx": "sfx.bell",
+     "text": "(где-то над крышами бьют к вечерне)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.silhouette",
+   "kind": "silhouetteInWindow",
+   "visual": {
+    "type": "silhouette",
+    "xywh": [
+     0.445,
+     0.27,
+     0.06,
+     0.09
+    ]
+   },
+   "at": {
+    "node": "c.mid"
+   },
+   "when": {
+    "time": {
+     "minGte": 1170,
+     "minLt": 1230
+    }
+   },
+   "sequence": [
+    {
+     "text": "(в окне напротив женский силуэт поливает герань, потом закрывает створку)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.stall_voices",
+   "kind": "voicesAtStall",
+   "visual": {
+    "type": "backs",
+    "xywh": [
+     0.27,
+     0.48,
+     0.16,
+     0.3
+    ]
+   },
+   "at": {
+    "node": "d.stalls"
+   },
+   "when": {
+    "time": {
+     "hourGte": 20,
+     "hourLt": 21
+    }
+   },
+   "sequence": [
+    {
+     "who": "Торговец",
+     "text": "Так вы, матушка, приходите завтра часам к семи. Без сестрицы и решите, дело выгодное."
+    },
+    {
+     "who": "Высокая женщина, тихо",
+     "text": "Завтра?.. Не знаю... Ну, приду."
+    },
+    {
+     "who": "Жена торговца",
+     "text": "И самовар поставим."
+    }
+   ],
+   "interactive": false,
+   "addsClue": "clue.stall_voices",
+   "provenance": "book",
+   "sourceRef": "book:1.V",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.janitors",
+   "kind": "voices",
+   "visual": "none",
+   "at": {
+    "node": "e.court"
+   },
+   "when": null,
+   "sequence": [
+    {
+     "who": "Голоса во дворе",
+     "text": "(перекликаются несколько дворников, слов не разобрать)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "book",
+   "sourceRef": "book:1.I",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.night_steps",
+   "kind": "footstepsAtDoor",
+   "visual": {
+    "type": "shadow",
+    "node": "a.door",
+    "xywh": [
+     0.4,
+     0.75,
+     0.28,
+     0.14
+    ]
+   },
+   "at": {
+    "location": [
+     "loc-a",
+     "loc-b"
+    ]
+   },
+   "when": {
+    "time": {
+     "hourGte": 21,
+     "minLt": 1350
+    }
+   },
+   "sequence": [
+    {
+     "sfx": "sfx.steps",
+     "text": "(кто-то поднимается по лестнице и останавливается у самой двери)"
+    },
+    {
+     "sfx": "sfx.breath",
+     "text": "(тяжёлое дыхание за дверью)"
+    },
+    {
+     "sfx": "sfx.steps",
+     "text": "(шаги уходят вниз)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.white_night",
+   "kind": "world",
+   "visual": "none",
+   "at": null,
+   "when": {
+    "time": {
+     "hourGte": 21
+    }
+   },
+   "sequence": [
+    {
+     "text": "(белые сумерки: город затихает, но не темнеет)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "history",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.t_broom",
+   "kind": "ambientByTime",
+   "visual": "none",
+   "at": {
+    "location": "loc-c"
+   },
+   "when": {
+    "phase": [
+     "morning"
+    ]
+   },
+   "daily": true,
+   "sequence": [
+    {
+     "sfx": "sfx.rustle",
+     "text": "(дворник шаркает метлой и поливает камни двора)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.t_night1",
+   "kind": "ambientByTime",
+   "visual": "none",
+   "at": {
+    "location": "loc-d"
+   },
+   "when": {
+    "phase": [
+     "night"
+    ]
+   },
+   "daily": true,
+   "sequence": [
+    {
+     "sfx": "sfx.steps",
+     "text": "(светлая ночь, где-то хлопает дверь, под окнами кто-то поёт)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "quoteFree": true
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "candle": {
+  "w": 410,
+  "h": 819,
+  "file": "candle.webp",
+  "thumb": "candle-t.webp"
+ },
+ "flint": {
+  "w": 881,
+  "h": 574,
+  "file": "flint.webp",
+  "thumb": "flint-t.webp"
+ },
+ "key": {
+  "w": 758,
+  "h": 676,
+  "file": "key.webp",
+  "thumb": "key-t.webp"
+ },
+ "dagger": {
+  "w": 922,
+  "h": 840,
+  "file": "dagger.webp",
+  "thumb": "dagger-t.webp"
+ },
+ "carnet": {
+  "w": 738,
+  "h": 737,
+  "file": "carnet.webp",
+  "thumb": "carnet-t.webp"
+ },
+ "letter": {
+  "w": 758,
+  "h": 614,
+  "file": "letter.webp",
+  "thumb": "letter-t.webp"
+ }
+}

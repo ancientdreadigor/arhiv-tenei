@@ -1,0 +1,146 @@
+{
+ "schemaVersion": 2,
+ "sounds": [
+  {
+   "id": "audio.echo_salon",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c3_echo_salon",
+   "who": "Шёпот светских дам",
+   "lines": [
+    "(шелест платьев, звон чашек)",
+    "...говорят, она уехала с ним за границу, при живом муже...",
+    "...а сына ей не отдают. И правильно...",
+    "...её больше нигде не принимают, милая."
+   ]
+  },
+  {
+   "id": "audio.echo_nursery",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c3_echo_nursery",
+   "who": "Голос старой няни",
+   "lines": [
+    "(тихие шаги по ковру)",
+    "...барыня приезжала, рано утром, в день рождения...",
+    "...обнимала его, плакала. А потом вошёл барин, и она ушла, не оглянулась."
+   ]
+  },
+  {
+   "id": "audio.echo_platform",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c3_echo_platform",
+   "who": "Голоса на перроне",
+   "lines": [
+    "(метель, крики, свисток)",
+    "...сторожа задавило! Пятился, не слышал поезда...",
+    "...дама из первого класса побледнела, сказала: дурной знак."
+   ]
+  },
+  {
+   "id": "audio.echo_carriage",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c3_echo_storm",
+   "who": "Голос в тамбуре",
+   "lines": [
+    "(вой метели, стук колёс)",
+    "...вы зачем поехали? Я поехал, чтобы быть там, где вы...",
+    "(дверь тамбура хлопает; ветер)"
+   ]
+  },
+  {
+   "id": "audio.echo_race",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c3_echo_race",
+   "who": "Голоса на трибуне",
+   "lines": [
+    "(гул толпы, топот копыт)",
+    "...упал! Лошадь упала у канавы!",
+    "...а она-то, она! При всех вскочила, не может скрыть, на лице всё написано...",
+    "...муж увёл её под руку. Тихо так, вежливо."
+   ]
+  },
+  {
+   "id": "audio.echo_box",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c3_echo_scandal",
+   "who": "Шёпот в соседней ложе",
+   "lines": [
+    "(ария, приглушённо)",
+    "...как она посмела явиться сюда, в открытой ложе...",
+    "...соседка встала и вышла. Демонстративно. Все видели."
+   ]
+  },
+  {
+   "id": "audio.echo_terrace",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c3_echo_terrace",
+   "who": "Женский голос в саду",
+   "lines": [
+    "(шорох гравия, далёкая собака)",
+    "...ты опять уезжаешь? На выборы, на неделю...",
+    "...а я здесь одна. Я жду развода, жду сына, жду тебя. Только и делаю, что жду."
+   ]
+  },
+  {
+   "id": "audio.echo_station",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c3_echo_station",
+   "who": "Голос на станции",
+   "lines": [
+    "(далёкий гудок, лязг буферов)",
+    "...барыня, вам дурно? Поезд уже отходит...",
+    "(лёгкие торопливые шаги по доскам перрона, потом тишина)"
+   ]
+  }
+ ],
+ "sfx": [
+  "sfx.steps",
+  "sfx.snow",
+  "sfx.bells",
+  "sfx.wind",
+  "sfx.drawer",
+  "sfx.paper",
+  "sfx.door",
+  "sfx.knock"
+ ],
+ "ambience": [
+  "amb.salon",
+  "amb.room",
+  "amb.rail",
+  "amb.tavern",
+  "amb.race",
+  "amb.theatre",
+  "amb.night"
+ ]
+}

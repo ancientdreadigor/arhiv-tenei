@@ -1,0 +1,39 @@
+{
+ "schemaVersion": 1,
+ "chains": [
+  {
+   "id": "ch.train",
+   "steps": [
+    {
+     "clue": "clue.c3_scrap_train"
+    },
+    {
+     "clue": "clue.c3_timetable"
+    },
+    {
+     "opened": "o.necessaire"
+    },
+    {
+     "clue": "clue.c3_photo"
+    }
+   ]
+  },
+  {
+   "id": "ch.box",
+   "steps": [
+    {
+     "clue": "clue.c3_scrap_box"
+    },
+    {
+     "clue": "clue.c3_box_plate"
+    },
+    {
+     "opened": "o.terrace_casket"
+    },
+    {
+     "clue": "clue.c3_letters"
+    }
+   ]
+  }
+ ]
+}

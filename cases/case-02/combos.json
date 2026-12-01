@@ -1,0 +1,139 @@
+{
+ "schemaVersion": 2,
+ "combos": [
+  {
+   "id": "combo.smith",
+   "inputs": {
+    "all": [
+     "clue.hammer"
+    ],
+    "any": [
+     "clue.big_boots",
+     "clue.bent_horseshoe",
+     "clue.horseshoe_sign"
+    ]
+   },
+   "output": "obs.smith"
+  },
+  {
+   "id": "combo.smith2",
+   "inputs": {
+    "all": [
+     "clue.bent_horseshoe",
+     "clue.big_boots"
+    ]
+   },
+   "output": "obs.smith"
+  },
+  {
+   "id": "combo.painter",
+   "inputs": {
+    "all": [
+     "clue.brushes"
+    ],
+    "any": [
+     "clue.icon_boards",
+     "clue.fresco",
+     "clue.evangelist",
+     "clue.same_hand"
+    ]
+   },
+   "output": "obs.painter"
+  },
+  {
+   "id": "combo.painter2",
+   "inputs": {
+    "all": [
+     "clue.fresco",
+     "clue.icon_boards"
+    ]
+   },
+   "output": "obs.painter"
+  },
+  {
+   "id": "combo.slippers",
+   "inputs": {
+    "all": [
+     "clue.echo_condition"
+    ],
+    "any": [
+     "clue.shoe_sketch",
+     "clue.foot_measure",
+     "clue.slippers"
+    ]
+   },
+   "output": "obs.slippers"
+  },
+  {
+   "id": "combo.slippers2",
+   "inputs": {
+    "all": [
+     "clue.shoe_note",
+     "clue.girls_gossip"
+    ]
+   },
+   "output": "obs.slippers"
+  },
+  {
+   "id": "combo.ride",
+   "inputs": {
+    "all": [
+     "clue.small_sack"
+    ],
+    "any": [
+     "clue.hoof_out",
+     "clue.hoof_dark",
+     "clue.chimney_soot"
+    ]
+   },
+   "output": "obs.ride"
+  },
+  {
+   "id": "combo.eve",
+   "inputs": {
+    "any": [
+     "clue.kutya",
+     "clue.supper_table"
+    ],
+    "all": [
+     "clue.carolers"
+    ]
+   },
+   "output": "obs.eve"
+  },
+  {
+   "id": "combo.eve2",
+   "inputs": {
+    "all": [
+     "clue.echo_carols",
+     "clue.candles"
+    ]
+   },
+   "output": "obs.eve"
+  },
+  {
+   "id": "combo.empress",
+   "inputs": {
+    "all": [
+     "clue.coin_monogram"
+    ],
+    "any": [
+     "clue.echo_court",
+     "clue.zaporozh_pipe"
+    ]
+   },
+   "output": "obs.empress"
+  },
+  {
+   "id": "combo.empress2",
+   "inputs": {
+    "all": [
+     "clue.echo_court",
+     "clue.zaporozh_pipe"
+    ]
+   },
+   "output": "obs.empress"
+  }
+ ],
+ "noMatch": "Эти улики друг с другом не складываются."
+}

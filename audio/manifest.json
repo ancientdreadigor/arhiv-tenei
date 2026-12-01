@@ -1,0 +1,148 @@
+{
+ "note": "free-licence recordings, see CREDITS.md",
+ "sounds": {
+  "sfx.steps": {
+   "file": "sfx-steps.mp3",
+   "gain": 0.6,
+   "max": 2.1
+  },
+  "sfx.snow": {
+   "file": "sfx-snow.mp3",
+   "gain": 0.55,
+   "max": 2.6
+  },
+  "sfx.creak": {
+   "file": "sfx-creak.mp3",
+   "gain": 0.55,
+   "max": 1.0
+  },
+  "sfx.door": {
+   "file": "sfx-door.mp3",
+   "gain": 0.55,
+   "max": 2.4
+  },
+  "sfx.drawer": {
+   "file": "sfx-drawer.mp3",
+   "gain": 0.55,
+   "max": 1.6
+  },
+  "sfx.paper": {
+   "file": "sfx-paper.mp3",
+   "gain": 0.35,
+   "max": 1.4
+  },
+  "sfx.wind": {
+   "file": "sfx-wind.mp3",
+   "gain": 0.3,
+   "max": 6.0
+  },
+  "sfx.bells": {
+   "file": "sfx-bells.mp3",
+   "gain": 0.35,
+   "max": 3.2
+  },
+  "sfx.knock": {
+   "file": "sfx-knock.mp3",
+   "gain": 0.55,
+   "max": 2.0
+  },
+  "sfx.unlock": {
+   "file": "sfx-unlock.mp3",
+   "gain": 0.55,
+   "max": 1.2
+  },
+  "sfx.lid": {
+   "file": "sfx-lid.mp3",
+   "gain": 0.55,
+   "max": 2.2
+  },
+  "sfx.coin": {
+   "file": "sfx-coin.mp3",
+   "gain": 0.6,
+   "max": 1.4
+  },
+  "sfx.fire": {
+   "file": "sfx-fire.mp3",
+   "gain": 0.22,
+   "max": 3.0
+  },
+  "amb.wind": {
+   "file": "amb-wind.mp3",
+   "gain": 0.18,
+   "loop": true
+  },
+  "amb.snow": {
+   "file": "amb-snow.mp3",
+   "gain": 0.15,
+   "loop": true
+  },
+  "amb.forge": {
+   "file": "amb-forge.mp3",
+   "gain": 0.22,
+   "loop": true
+  },
+  "amb.room": {
+   "file": "amb-room.mp3",
+   "gain": 0.18,
+   "loop": true
+  },
+  "amb.tavern": {
+   "file": "amb-tavern.mp3",
+   "gain": 0.22,
+   "loop": true
+  },
+  "amb.church": {
+   "file": "amb-church.mp3",
+   "gain": 0.22,
+   "loop": true
+  },
+  "amb.cellar": {
+   "file": "amb-cellar.mp3",
+   "gain": 0.24,
+   "loop": true,
+   "synth": true
+  },
+  "amb.waste": {
+   "file": "amb-waste.mp3",
+   "gain": 0.2,
+   "loop": true,
+   "synth": true
+  },
+  "amb.spring": {
+   "file": "amb-spring.mp3",
+   "gain": 0.2,
+   "loop": true,
+   "synth": true
+  },
+  "amb.grotto": {
+   "file": "amb-grotto.mp3",
+   "gain": 0.22,
+   "loop": true,
+   "synth": true
+  },
+  "amb.ball": {
+   "file": "amb-ball.mp3",
+   "gain": 0.2,
+   "loop": true,
+   "synth": true
+  },
+  "amb.gorge": {
+   "file": "amb-gorge.mp3",
+   "gain": 0.2,
+   "loop": true,
+   "synth": true
+  },
+  "amb.fort": {
+   "file": "amb-fort.mp3",
+   "gain": 0.2,
+   "loop": true,
+   "synth": true
+  },
+  "sfx.shot": {
+   "file": "sfx-shot.mp3",
+   "gain": 0.6,
+   "max": 3,
+   "synth": true
+  }
+ }
+}

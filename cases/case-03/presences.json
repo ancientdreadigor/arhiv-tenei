@@ -1,0 +1,169 @@
+{
+ "schemaVersion": 2,
+ "presences": [
+  {
+   "id": "pr.conductor",
+   "kind": "voicesOutside",
+   "visual": "none",
+   "at": {
+    "node": "b.platform"
+   },
+   "when": {
+    "time": {
+     "minGte": 1140
+    }
+   },
+   "sequence": [
+    {
+     "sfx": "sfx.bells"
+    },
+    {
+     "who": "Голос кондуктора",
+     "text": "Второй звонок! Пассажиры первого класса, прошу в вагоны!"
+    },
+    {
+     "who": "Голос кондуктора",
+     "text": "Поезд на столицу отходит через десять минут."
+    }
+   ],
+   "interactive": false,
+   "provenance": "book",
+   "sourceRef": "book",
+   "quoteFree": true,
+   "addsClue": "clue.c3_conductor"
+  },
+  {
+   "id": "pr.maid",
+   "kind": "voiceBehindDoor",
+   "visual": "none",
+   "at": {
+    "location": "loc-a"
+   },
+   "when": {
+    "time": {
+     "minGte": 1110
+    }
+   },
+   "sequence": [
+    {
+     "sfx": "sfx.knock"
+    },
+    {
+     "who": "Голос горничной за дверью",
+     "text": "Барыня, опять письмо. Барин велели отдать вам в руки."
+    },
+    {
+     "who": "Голос горничной за дверью",
+     "text": "И просили передать: к обеду вас не ждут."
+    }
+   ],
+   "interactive": false,
+   "provenance": "book",
+   "sourceRef": "book",
+   "quoteFree": true,
+   "addsClue": "clue.c3_maid"
+  },
+  {
+   "id": "pr.waltz",
+   "kind": "sound",
+   "visual": "none",
+   "at": {
+    "node": "a.salon"
+   },
+   "when": null,
+   "sequence": [
+    {
+     "text": "(где-то внизу играют вальс, потом обрывают на полуфразе)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.crowd",
+   "kind": "sound",
+   "visual": "none",
+   "at": {
+    "location": "loc-c"
+   },
+   "when": null,
+   "sequence": [
+    {
+     "sfx": "sfx.steps",
+     "text": "(гул толпы стихает; уводят лошадей)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.whistle",
+   "kind": "sound",
+   "visual": "none",
+   "at": {
+    "location": "loc-f"
+   },
+   "when": null,
+   "sequence": [
+    {
+     "sfx": "sfx.wind",
+     "text": "(далеко, за полем, гудит паровоз)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.t_porter",
+   "kind": "ambientByTime",
+   "visual": "none",
+   "at": {
+    "location": "loc-b"
+   },
+   "when": {
+    "phase": [
+     "morning"
+    ]
+   },
+   "daily": true,
+   "sequence": [
+    {
+     "sfx": "sfx.steps",
+     "text": "(носильщики катят тележки, пахнет углём и мокрым снегом)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.t_hooves",
+   "kind": "ambientByTime",
+   "visual": "none",
+   "at": {
+    "location": "loc-c"
+   },
+   "when": {
+    "phase": [
+     "day"
+    ]
+   },
+   "daily": true,
+   "sequence": [
+    {
+     "sfx": "sfx.steps",
+     "text": "(по полю проходит рысью лошадь, кто-то считает круги)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "quoteFree": true
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+/* v1.3: board accuracy, bag tap-combine/inspect, done marks, flashlight clue reveal on the scene */
+
+/* board: committed miss */
+.bq.missed { opacity: 1; }
+.bq.missed .bq-prompt { color: var(--card-ink, inherit); }
+.bopt.miss { outline: 2px solid #8a2236; }
+.bq-concl.bq-miss { background: rgba(138, 34, 54, .08); }
+.stamp.miss { background: #6e2a33; color: #f3e6d8; }
+.b-done.part { opacity: .95; }
+.lq.miss { opacity: .92; }
+
+/* debrief accuracy */
+.debrief .accuracy { margin: 1rem 0; padding: .8rem 1rem; background: color-mix(in srgb, var(--acc, #c9a86a) 16%, transparent); border: 1px solid var(--acc, #c9a86a); }
+.debrief .acc-pct { font-size: 1.45rem; font-weight: 600; margin: 0 0 .2rem; }
+#debrief-accuracy { scroll-margin-top: 1rem; }
+
+/* bag: used mark and look button */
+.bi.used .tpic, .bi-wrap.used .tpic { opacity: .78; }
+.bi-used { position: absolute; right: 4px; top: 4px; width: 16px; height: 16px; border-radius: 50%; background: var(--acc, #c9a86a); color: #111; font-size: 11px; line-height: 16px; text-align: center; pointer-events: none; }
+.bi-wrap { position: relative; display: inline-flex; flex-direction: column; align-items: center; }
+.pk-look { margin-top: 2px; font-size: .68rem; line-height: 1.2; padding: 2px 6px; border: 0; background: rgba(0,0,0,.35); color: var(--hud-ink, #eee); border-radius: 8px; min-height: 28px; }
+.bag-inspect { padding: 12px; max-width: 28rem; }
+
+/* exhausted hotspots: small dimmed check on the stage (tracks fit/scale) */
+#done-marks { position: absolute; inset: 0; pointer-events: none; z-index: 6; }
+#done-marks .hs-done { position: absolute; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: color-mix(in srgb, var(--acc, #c9a86a) 70%, #000); box-shadow: 0 0 0 2px rgba(0,0,0,.35); opacity: .72; }
+#done-marks .hs-done::after { content: ""; position: absolute; left: 3px; top: 5px; width: 7px; height: 3px; border-left: 2px solid #fff; border-bottom: 2px solid #fff; transform: rotate(-45deg); }
+body.calm #done-marks .hs-done { opacity: .55; }
+
+/* flashlight reveal sits on #stage, so it tracks pan/zoom/fit on a phone */
+#scene-reveal { position: absolute; inset: 0; pointer-events: none; z-index: 8; opacity: 0; transition: opacity .35s ease; }
+#scene-reveal.on { opacity: 1; }
+#scene-reveal .rv-veil {
+  position: absolute; inset: -30%;
+  background: radial-gradient(circle at var(--sx) var(--sy),
+    transparent 0,
+    rgba(0,0,0,.12) calc(var(--sr) * .4),
+    color-mix(in srgb, var(--acc, #c9a86a) 22%, rgba(0,0,0,.7)) calc(var(--sr) * 1.05),
+    rgba(0,0,0,.8) 100%);
+}
+#scene-reveal .rv-spot {
+  position: absolute; overflow: hidden;
+  box-shadow: 0 0 24px 10px color-mix(in srgb, var(--acc, #c9a86a) 55%, transparent);
+  border-radius: 4px;
+}
+#scene-reveal .rv-gleam {
+  position: absolute; inset: -20%;
+  background: linear-gradient(115deg, transparent 30%, color-mix(in srgb, var(--acc, #c9a86a) 80%, #fff) 50%, transparent 70%);
+  animation: rvGleam 1.1s ease;
+  opacity: .7;
+}
+@keyframes rvGleam { from { transform: translateX(-60%); } to { transform: translateX(60%); } }
+#rv-label {
+  position: fixed; z-index: 60; pointer-events: none; opacity: 0; transform: translateY(4px); transition: opacity .25s ease, transform .25s ease;
+  max-width: min(70%, 16rem); padding: .35rem .6rem;
+  background: color-mix(in srgb, var(--hud-bg, rgba(14,20,28,.92)) 92%, #000);
+  color: var(--hud-ink, #f3ead8); border: 1px solid var(--acc, #c9a86a);
+  font-size: 15px; line-height: 1.25; border-radius: 4px; text-align: center;
+  box-shadow: 0 4px 16px rgba(0,0,0,.45);
+}
+#rv-label.on { opacity: 1; transform: none; }
+@media (max-width: 700px) {
+  #rv-label { font-size: 16px; max-width: min(84vw, 20rem); padding: .45rem .7rem; }
+}
+body.calm #rv-label { transition: none; }
+body.calm #scene-reveal .rv-gleam, body.calm #scene-reveal .rv-veil { animation: none; }
+
+#btn-board.pulse-badge .count, #fab.pulse-badge .count { animation: tick .6s ease; }
+#btn-board.bump, #fab.bump { animation: tick .6s ease; }
+
+#archive-acc { text-align: center; margin: .6rem 1rem 1.2rem; }
+
+/* 1.3: the reveal on an open close-up (things that show a hint keep their close-up) */
+.closeup { position: relative; }
+#scene-reveal.in-closeup { z-index: 30; border-radius: inherit; overflow: hidden; }
+#scene-reveal.in-closeup .rv-veil { inset: 0; }
+.flyer { pointer-events: none; }
+
+/* ---------- 1.3: time of day ---------- */
+/* the morning light (the other phases reuse day / evening / dusk / night / whitenight / moonless) */
+#stage.morning img { filter: saturate(.88) brightness(1.02) sepia(.08); }
+#stage.morning #light { background: linear-gradient(180deg, rgba(255,214,170,.22), rgba(150,170,200,.12)); }
+#stage #light { transition: background 1.2s ease; }
+#stage img { transition: filter 1.2s ease; }
+
+/* the HUD clock: a small round face (low sun, sun, setting sun, moon), the phase name and the time */
+#clock { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+#clock .ck-ph { font-variant: small-caps; letter-spacing: .02em; opacity: .9; }
+.ck-ico { display: inline-block; width: 15px; height: 15px; border-radius: 50%; flex: none; position: relative; box-shadow: 0 0 0 1px rgba(0,0,0,.4); }
+.ck-ico.ph-morning { background: radial-gradient(circle at 50% 75%, #ffd28a 0 38%, #f0a96a 39% 52%, #9bb3cf 53%); }
+.ck-ico.ph-day { background: radial-gradient(circle, #ffe9a0 0 40%, #f6c84a 41% 55%, #7fb0e0 56%); }
+.ck-ico.ph-evening { background: radial-gradient(circle at 50% 85%, #ff9a5a 0 36%, #c35a3a 37% 50%, #5a4a78 51%); }
+.ck-ico.ph-night { background: radial-gradient(circle at 62% 38%, transparent 0 30%, #e8e4cf 31% 44%, transparent 45%), radial-gradient(circle, #1d2440 0 100%); }
+.ck-ico.ph-night::after { content: ""; position: absolute; left: 3px; top: 3px; width: 2px; height: 2px; border-radius: 50%; background: #fff; box-shadow: 6px 7px 0 -0.5px #cfd6ff; }
+#clock.turn .ck-ico { animation: ckTurn .9s ease; }
+@keyframes ckTurn { 0% { transform: rotate(-160deg) scale(.6); opacity: .2; } 70% { transform: rotate(12deg) scale(1.15); opacity: 1; } 100% { transform: none; } }
+body.calm #clock.turn .ck-ico { animation: none; }
+@media (prefers-reduced-motion: reduce) { #clock.turn .ck-ico { animation: none; } #stage img, #stage #light { transition: none; } }
+/* phone: icon and time only (the phase name is in the aria-label and in the tooltip) */
+body.phone #clock .ck-ph { display: none; }
+@media (max-width: 420px) { #clock .ck-ph { display: none; } }
+/* level looks: the clock face wears the level's colours */
+body[data-theme="petersburg"] .ck-ico { box-shadow: 0 0 0 1px #6d5a3a; }
+body[data-theme="winter"] .ck-ico { box-shadow: 0 0 0 1.5px #7a1c14; }
+body[data-theme="karenina"] .ck-ico { box-shadow: 0 0 0 1px #c8b38a, 0 0 4px rgba(200,180,140,.5); }
+body[data-theme="master"] .ck-ico { box-shadow: 0 0 0 1px #e9c46a, 0 0 6px rgba(233,196,106,.45); }
+body[data-theme="dno"] .ck-ico { box-shadow: 0 0 0 1.5px #e3a25a; filter: sepia(.25); }
+body[data-theme="kavkaz"] .ck-ico { box-shadow: 0 0 0 1px #c9a86a, 0 0 0 2.5px rgba(200,210,230,.35); }
+
+/* sleeping: the screen goes dark, the moon sets, the sun comes up, a line about the night */
+#sleep-veil { position: fixed; inset: 0; z-index: 90; pointer-events: none; opacity: 0; background: #05060c; transition: opacity .7s ease; display: flex; align-items: center; justify-content: center; }
+#sleep-veil.on { opacity: 1; pointer-events: auto; }
+#sleep-veil.dawn { background: linear-gradient(180deg, #2a3350 0%, #b77a5a 70%, #f0c48a 100%); transition: opacity .7s ease, background 1.2s ease; }
+#sleep-veil .sv-moon, #sleep-veil .sv-sun { position: absolute; left: 50%; width: 64px; height: 64px; margin-left: -32px; border-radius: 50%; }
+#sleep-veil .sv-moon { top: 22%; background: radial-gradient(circle at 62% 40%, transparent 0 34%, #efe9cf 35%); transition: transform 1.6s ease, opacity 1.2s ease; }
+#sleep-veil.dawn .sv-moon { transform: translateY(40vh); opacity: 0; }
+#sleep-veil .sv-sun { top: 100%; background: radial-gradient(circle, #fff3c4 0 45%, #ffb35a 60%, rgba(255,160,80,0) 72%); transition: transform 1.4s ease .2s; }
+#sleep-veil.dawn .sv-sun { transform: translateY(-52vh); }
+#sleep-veil .sv-text { position: relative; max-width: min(86vw, 30rem); color: #efe6d4; font-size: 17px; line-height: 1.4; text-align: center; padding: 0 16px; text-shadow: 0 1px 3px #000; }
+body.calm #sleep-veil *, body.calm #sleep-veil { transition-duration: .15s !important; }
+@media (prefers-reduced-motion: reduce) { #sleep-veil, #sleep-veil * { transition-duration: .15s !important; } }
+
+/* the bed's button on its close-up */
+.ins-sleep { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 6px 0 4px; }
+.sleep-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 14px; border-radius: 10px; border: 1px solid var(--acc, #c9a86a); background: color-mix(in srgb, var(--acc, #c9a86a) 18%, rgba(10,12,20,.85)); color: var(--hud-ink, #f3ead8); font: inherit; }
+.sleep-btn[disabled] { opacity: .55; }

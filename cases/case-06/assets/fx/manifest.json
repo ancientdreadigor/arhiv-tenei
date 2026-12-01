@@ -1,0 +1,12 @@
+{
+ "spr-kv-letters": {
+  "file": "spr-kv-letters.webp",
+  "w": 560,
+  "h": 365
+ },
+ "spr-scrap": {
+  "file": "spr-scrap.webp",
+  "w": 560,
+  "h": 468
+ }
+}

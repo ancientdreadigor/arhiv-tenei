@@ -1,0 +1,1163 @@
+{
+ "schemaVersion": 2,
+ "hotspots": [
+  {
+   "id": "hs.0001",
+   "node": "a.yard",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.38,
+     0.27,
+     0.55
+    ]
+   },
+   "onClick": {
+    "inspect": "o.lilac"
+   }
+  },
+  {
+   "id": "hs.0002",
+   "node": "a.yard",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.22,
+     0.37,
+     0.18,
+     0.18
+    ]
+   },
+   "onClick": {
+    "inspect": "o.windows_y"
+   },
+   "echo": {
+    "audio": "audio.echo_window",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "Из окошек слышен стук машинки."
+  },
+  {
+   "id": "hs.0003",
+   "node": "a.yard",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.72,
+     0.08,
+     0.08,
+     0.12
+    ]
+   },
+   "onClick": {
+    "inspect": "o.moon_y"
+   }
+  },
+  {
+   "id": "hs.0004",
+   "node": "a.yard",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.61,
+     0.26,
+     0.05,
+     0.56
+    ]
+   },
+   "onClick": {
+    "inspect": "o.lamppost"
+   }
+  },
+  {
+   "id": "hs.0005",
+   "node": "a.room",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.39,
+     0.52,
+     0.15,
+     0.16
+    ]
+   },
+   "onClick": {
+    "inspect": "o.typewriter"
+   }
+  },
+  {
+   "id": "hs.0006",
+   "node": "a.room",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.5,
+     0.6,
+     0.15,
+     0.15
+    ]
+   },
+   "onClick": {
+    "inspect": "o.manuscript"
+   }
+  },
+  {
+   "id": "hs.0007",
+   "node": "a.room",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.53,
+     0.38,
+     0.18,
+     0.22
+    ]
+   },
+   "onClick": {
+    "inspect": "o.flowers"
+   }
+  },
+  {
+   "id": "hs.0008",
+   "node": "a.room",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.37,
+     0.12,
+     0.15,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.window_lilac"
+   },
+   "echo": {
+    "audio": "audio.echo_steps",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "За окошком мелькают ноги прохожих."
+  },
+  {
+   "id": "hs.0009",
+   "node": "a.room",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.68,
+     0.11,
+     0.14,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.window_street"
+   }
+  },
+  {
+   "id": "hs.0010",
+   "node": "a.room",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.73,
+     0.32,
+     0.19,
+     0.34
+    ]
+   },
+   "onClick": {
+    "inspect": "o.books"
+   }
+  },
+  {
+   "id": "hs.0011",
+   "node": "a.room",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.72,
+     0.66,
+     0.28,
+     0.34
+    ]
+   },
+   "onClick": {
+    "inspect": "o.sofa"
+   }
+  },
+  {
+   "id": "hs.0012",
+   "node": "a.room",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.29,
+     0.75,
+     0.33,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.table_drawer"
+   }
+  },
+  {
+   "id": "hs.0013",
+   "node": "a.room",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.0,
+     0.27,
+     0.45
+    ]
+   },
+   "onClick": {
+    "inspect": "o.stove_tiles"
+   }
+  },
+  {
+   "id": "hs.0014",
+   "node": "a.stove",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.15,
+     0.36,
+     0.3,
+     0.38
+    ]
+   },
+   "onClick": {
+    "inspect": "o.fire"
+   }
+  },
+  {
+   "id": "hs.0015",
+   "node": "a.stove",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.15,
+     0.73,
+     0.25,
+     0.22
+    ]
+   },
+   "onClick": {
+    "inspect": "o.charred"
+   }
+  },
+  {
+   "id": "hs.0016",
+   "node": "a.stove",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.76,
+     0.36,
+     0.1,
+     0.36
+    ]
+   },
+   "onClick": {
+    "inspect": "o.lamp_stool"
+   }
+  },
+  {
+   "id": "hs.0017",
+   "node": "a.stove",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.67,
+     0.67,
+     0.08,
+     0.08
+    ]
+   },
+   "onClick": {
+    "inspect": "o.matchbox"
+   }
+  },
+  {
+   "id": "hs.0018",
+   "node": "a.stove",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.74,
+     0.7,
+     0.18,
+     0.15
+    ]
+   },
+   "onClick": {
+    "inspect": "o.notebook"
+   }
+  },
+  {
+   "id": "hs.0019",
+   "node": "a.stove",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.53,
+     0.52,
+     0.22,
+     0.14
+    ]
+   },
+   "onClick": {
+    "inspect": "o.under_bench"
+   }
+  },
+  {
+   "id": "hs.0020",
+   "node": "a.stove",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.74,
+     0.0,
+     0.22,
+     0.14
+    ]
+   },
+   "onClick": {
+    "inspect": "o.moonbeam"
+   }
+  },
+  {
+   "id": "hs.0021",
+   "node": "b.hall",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.0,
+     0.25,
+     0.55
+    ]
+   },
+   "onClick": {
+    "inspect": "o.mural"
+   }
+  },
+  {
+   "id": "hs.0022",
+   "node": "b.hall",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.07,
+     0.56,
+     0.14,
+     0.14
+    ]
+   },
+   "onClick": {
+    "inspect": "o.parcel"
+   }
+  },
+  {
+   "id": "hs.0023",
+   "node": "b.hall",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.14,
+     0.56,
+     0.09,
+     0.13
+    ]
+   },
+   "onClick": {
+    "inspect": "o.briefcase"
+   }
+  },
+  {
+   "id": "hs.0024",
+   "node": "b.hall",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.4,
+     0.34,
+     0.07,
+     0.19
+    ]
+   },
+   "onClick": {
+    "inspect": "o.bust"
+   }
+  },
+  {
+   "id": "hs.0025",
+   "node": "b.hall",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.25,
+     0.32,
+     0.2,
+     0.52
+    ]
+   },
+   "onClick": {
+    "inspect": "o.stairs"
+   },
+   "echo": {
+    "audio": "audio.echo_stairs",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "Сверху доносятся голоса."
+  },
+  {
+   "id": "hs.0026",
+   "node": "b.veranda",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.02,
+     0.33,
+     0.24,
+     0.28
+    ]
+   },
+   "onClick": {
+    "inspect": "o.band"
+   },
+   "echo": {
+    "audio": "audio.echo_jazz",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "Барабан ещё гудит."
+  },
+  {
+   "id": "hs.0027",
+   "node": "b.veranda",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.29,
+     0.66,
+     0.18,
+     0.22
+    ]
+   },
+   "onClick": {
+    "inspect": "o.caricature"
+   }
+  },
+  {
+   "id": "hs.0028",
+   "node": "b.veranda",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.39,
+     0.55,
+     0.05,
+     0.15
+    ]
+   },
+   "onClick": {
+    "inspect": "o.carafe"
+   }
+  },
+  {
+   "id": "hs.0029",
+   "node": "b.veranda",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.78,
+     0.71,
+     0.06,
+     0.09
+    ]
+   },
+   "onClick": {
+    "inspect": "o.candle_v"
+   }
+  },
+  {
+   "id": "hs.0030",
+   "node": "b.veranda",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.06,
+     0.04,
+     0.3,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.lanterns"
+   }
+  },
+  {
+   "id": "hs.0031",
+   "node": "c.bench",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.07,
+     0.66,
+     0.24,
+     0.17
+    ]
+   },
+   "onClick": {
+    "inspect": "o.cane"
+   }
+  },
+  {
+   "id": "hs.0032",
+   "node": "c.bench",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.13,
+     0.68,
+     0.13,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.magazine"
+   }
+  },
+  {
+   "id": "hs.0033",
+   "node": "c.bench",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.66,
+     0.07,
+     0.07,
+     0.12
+    ]
+   },
+   "onClick": {
+    "inspect": "o.moon_c"
+   }
+  },
+  {
+   "id": "hs.0034",
+   "node": "c.bench",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.27,
+     0.53,
+     0.4,
+     0.25
+    ]
+   },
+   "onClick": {
+    "inspect": "o.pond"
+   },
+   "echo": {
+    "audio": "audio.echo_bench",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "Над прудом дрожит жара."
+  },
+  {
+   "id": "hs.0035",
+   "node": "c.bench",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.62,
+     0.29,
+     0.1,
+     0.31
+    ]
+   },
+   "onClick": {
+    "inspect": "o.kiosk"
+   }
+  },
+  {
+   "id": "hs.0036",
+   "node": "c.tram",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.17,
+     0.8,
+     0.14,
+     0.12
+    ]
+   },
+   "onClick": {
+    "inspect": "o.oil"
+   }
+  },
+  {
+   "id": "hs.0037",
+   "node": "c.tram",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.36,
+     0.33,
+     0.22,
+     0.29
+    ]
+   },
+   "onClick": {
+    "inspect": "o.tram"
+   },
+   "echo": {
+    "audio": "audio.echo_tram",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "Трамвай стоит, двери открыты."
+  },
+  {
+   "id": "hs.0038",
+   "node": "c.tram",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.85,
+     0.79,
+     0.08,
+     0.14
+    ]
+   },
+   "onClick": {
+    "inspect": "o.paper_icon"
+   }
+  },
+  {
+   "id": "hs.0039",
+   "node": "c.tram",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.71,
+     0.82,
+     0.13,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.beret_c"
+   }
+  },
+  {
+   "id": "hs.0040",
+   "node": "c.tram",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.04,
+     0.48,
+     0.21,
+     0.38
+    ]
+   },
+   "onClick": {
+    "inspect": "o.turnstile"
+   }
+  },
+  {
+   "id": "hs.0041",
+   "node": "d.hall",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.03,
+     0.02,
+     0.19,
+     0.58
+    ]
+   },
+   "onClick": {
+    "inspect": "o.mirror4"
+   },
+   "echo": {
+    "audio": "audio.echo_mirror",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "В зеркале шевельнулась тень."
+  },
+  {
+   "id": "hs.0042",
+   "node": "d.hall",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.22,
+     0.13,
+     0.16,
+     0.85
+    ]
+   },
+   "onClick": {
+    "inspect": "o.cloak4"
+   }
+  },
+  {
+   "id": "hs.0043",
+   "node": "d.hall",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.05,
+     0.62,
+     0.15,
+     0.13
+    ]
+   },
+   "onClick": {
+    "inspect": "o.phone"
+   }
+  },
+  {
+   "id": "hs.0044",
+   "node": "d.hall",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.82,
+     0.21,
+     0.18,
+     0.54
+    ]
+   },
+   "onClick": {
+    "inspect": "o.cat_shadow"
+   }
+  },
+  {
+   "id": "hs.0045",
+   "node": "d.hall",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.77,
+     0.67,
+     0.15,
+     0.18
+    ]
+   },
+   "onClick": {
+    "inspect": "o.primus"
+   }
+  },
+  {
+   "id": "hs.0046",
+   "node": "d.salon",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.42,
+     0.3,
+     0.42
+    ]
+   },
+   "onClick": {
+    "inspect": "o.fireplace4"
+   }
+  },
+  {
+   "id": "hs.0047",
+   "node": "d.salon",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.12,
+     0.78,
+     0.26,
+     0.17
+    ]
+   },
+   "onClick": {
+    "inspect": "o.chess"
+   }
+  },
+  {
+   "id": "hs.0048",
+   "node": "d.salon",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.29,
+     0.5,
+     0.29,
+     0.32
+    ]
+   },
+   "onClick": {
+    "inspect": "o.bed4"
+   }
+  },
+  {
+   "id": "hs.0049",
+   "node": "d.salon",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.55,
+     0.45,
+     0.12,
+     0.28
+    ]
+   },
+   "onClick": {
+    "inspect": "o.globe"
+   }
+  },
+  {
+   "id": "hs.0050",
+   "node": "d.salon",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.71,
+     0.57,
+     0.06,
+     0.11
+    ]
+   },
+   "onClick": {
+    "inspect": "o.cream"
+   }
+  },
+  {
+   "id": "hs.0051",
+   "node": "d.salon",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.77,
+     0.63,
+     0.09,
+     0.09
+    ]
+   },
+   "onClick": {
+    "inspect": "o.mask"
+   }
+  },
+  {
+   "id": "hs.0052",
+   "node": "d.salon",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.87,
+     0.63,
+     0.1,
+     0.13
+    ]
+   },
+   "onClick": {
+    "inspect": "o.brooch"
+   }
+  },
+  {
+   "id": "hs.0053",
+   "node": "d.salon",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.29,
+     0.12,
+     0.18,
+     0.23
+    ]
+   },
+   "onClick": {
+    "inspect": "o.painting"
+   }
+  },
+  {
+   "id": "hs.0054",
+   "node": "e.ward",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.43,
+     0.32,
+     0.55
+    ]
+   },
+   "onClick": {
+    "inspect": "o.bed_w"
+   }
+  },
+  {
+   "id": "hs.0055",
+   "node": "e.ward",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.19,
+     0.66,
+     0.23,
+     0.29
+    ]
+   },
+   "onClick": {
+    "inspect": "o.bedside"
+   }
+  },
+  {
+   "id": "hs.0056",
+   "node": "e.ward",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.3,
+     0.03,
+     0.27,
+     0.6
+    ]
+   },
+   "onClick": {
+    "inspect": "o.grille"
+   }
+  },
+  {
+   "id": "hs.0057",
+   "node": "e.ward",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.87,
+     0.17,
+     0.13,
+     0.83
+    ]
+   },
+   "onClick": {
+    "inspect": "o.locker"
+   }
+  },
+  {
+   "id": "hs.0058",
+   "node": "e.balcony",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.12,
+     0.05,
+     0.16,
+     0.9
+    ]
+   },
+   "onClick": {
+    "inspect": "o.gate_b"
+   }
+  },
+  {
+   "id": "hs.0059",
+   "node": "e.balcony",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.36,
+     0.04,
+     0.14,
+     0.24
+    ]
+   },
+   "onClick": {
+    "inspect": "o.moon_b"
+   },
+   "echo": {
+    "audio": "audio.echo_balcony",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "Луна такая яркая, что больно глазам."
+  },
+  {
+   "id": "hs.0060",
+   "node": "e.balcony",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.57,
+     0.75,
+     0.21,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.pages_b"
+   }
+  },
+  {
+   "id": "hs.0061",
+   "node": "e.balcony",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.75,
+     0.0,
+     0.25,
+     0.85
+    ]
+   },
+   "onClick": {
+    "inspect": "o.windows_b"
+   }
+  },
+  {
+   "id": "hs.0062",
+   "node": "f.roof",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.03,
+     0.52,
+     0.27,
+     0.43
+    ]
+   },
+   "onClick": {
+    "inspect": "o.stool_sword"
+   }
+  },
+  {
+   "id": "hs.0063",
+   "node": "f.roof",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.3,
+     0.25,
+     0.5,
+     0.33
+    ]
+   },
+   "onClick": {
+    "inspect": "o.panorama"
+   },
+   "echo": {
+    "audio": "audio.echo_roof",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "Над городом ворочается гроза."
+  },
+  {
+   "id": "hs.0064",
+   "node": "f.roof",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.83,
+     0.4,
+     0.13,
+     0.55
+    ]
+   },
+   "onClick": {
+    "inspect": "o.sundial"
+   }
+  },
+  {
+   "id": "hs.0065",
+   "node": "f.roof",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.77,
+     0.1,
+     0.06,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.crescent"
+   }
+  },
+  {
+   "id": "hs.0066",
+   "node": "b.veranda",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.53,
+     0.86,
+     0.08,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.veranda_scrap"
+   }
+  },
+  {
+   "id": "hs.0067",
+   "node": "a.stove",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.61,
+     0.31,
+     0.18,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.tinbox4"
+   }
+  },
+  {
+   "id": "hs.0068",
+   "node": "c.tram",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.6,
+     0.86,
+     0.08,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.tram_scrap"
+   }
+  },
+  {
+   "id": "hs.0069",
+   "node": "d.salon",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.6,
+     0.74,
+     0.12,
+     0.16
+    ]
+   },
+   "onClick": {
+    "inspect": "o.mask_box"
+   }
+  }
+ ]
+}

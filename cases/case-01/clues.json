@@ -1,0 +1,1004 @@
+{
+ "schemaVersion": 2,
+ "clues": [
+  {
+   "id": "clue.room_size",
+   "card": {
+    "title": "Комната в шесть шагов, потолок над самой головой",
+    "type": "object",
+    "desc": "Потолок скошен под крышу и висит так низко, что у стены приходится пригибаться. Человек повыше задевал бы его головой."
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.means"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.III"
+  },
+  {
+   "id": "clue.wallpaper",
+   "card": {
+    "title": "Жёлтые пыльные обои, отстают от стен",
+    "type": "object",
+    "desc": "Жёлтенькие обои, выцветшие и пыльные, отстают от стены почти везде. Их не меняли много лет."
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.means"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.III"
+  },
+  {
+   "id": "clue.old_papers_1864",
+   "card": {
+    "title": "Газетные листы под обоями: ноябрь 1864 года",
+    "type": "text",
+    "desc": "Под обоями подклеены старые газетные листы."
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.year"
+   ],
+   "provenance": "history"
+  },
+  {
+   "id": "clue.calendar",
+   "card": {
+    "title": "Табель на 1865 год, обведены июльские числа",
+    "type": "text",
+    "desc": "Печатный лист, прибитый гвоздиком у двери. В одном месяце несколько чисел обведены карандашом.",
+    "where": "у двери"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.year",
+    "slot.season"
+   ],
+   "provenance": "fiction_consistent",
+   "key": true
+  },
+  {
+   "id": "clue.sofa_coat",
+   "card": {
+    "title": "Софа вместо постели, укрываются студенческим пальто",
+    "type": "object",
+    "desc": "Простыни нет. Укрываются старым студенческим пальто, тёмным, вытертым на локтях.",
+    "where": "у дивана"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.means",
+    "slot.occupation",
+    "slot.age"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.III",
+   "redHerringFor": [
+    "w0130"
+   ]
+  },
+  {
+   "id": "clue.torn_shirt",
+   "card": {
+    "title": "Разорванная рубаха среди белья в подушке",
+    "type": "object",
+    "desc": "Среди белья старая рубаха, совсем разорванная и нестираная. Её не носят. Её зачем-то берегут.",
+    "where": "у дивана"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.intent"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.VI"
+  },
+  {
+   "id": "clue.fake_pledge",
+   "card": {
+    "title": "Свёрток под диваном: обманка вместо серебряной вещи",
+    "type": "object",
+    "image": "scene/img-0101",
+    "desc": "Внутри гладкая дощечка и железная полоска, связанные ниткой. По весу и виду похоже на серебряную вещицу в бумаге. Но это обманка. А узел завязан так…",
+    "where": "у дивана"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.intent",
+    "slot.linked"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.VI",
+   "key": true
+  },
+  {
+   "id": "clue.dusty_books",
+   "card": {
+    "title": "Тетради и книги под слоем пыли",
+    "type": "object",
+    "desc": "Тетради и книги под толстым слоем пыли. К ним давно никто не прикасался: на обложке один след пальца, и тот старый.",
+    "where": "у стола"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.III"
+  },
+  {
+   "id": "clue.lecture_notes",
+   "card": {
+    "title": "Конспекты лекций по праву, брошенные на середине",
+    "type": "text",
+    "desc": "Записи лекций по праву: в начале аккуратные, к концу всё торопливее. Конспект обрывается на середине курса, на полуслове.",
+    "where": "у стола"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation",
+    "slot.age"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.III; book:2.I",
+   "key": true
+  },
+  {
+   "id": "clue.needle_thread",
+   "card": {
+    "title": "Иголка и нитки в бумажке, в ящике стола",
+    "type": "object",
+    "desc": "Иголка и нитки, завёрнутые в бумажку. Их прятали.",
+    "where": "у стола"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.intent"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.VI"
+  },
+  {
+   "id": "clue.loop_sketch",
+   "card": {
+    "title": "Набросок на полях: петля под мышкой с изнанки пальто",
+    "type": "text",
+    "desc": "Под лупой на полях последней страницы проступает карандашный набросок: изнанка широкого пальто, под мышкой пришита петля, рядом прикидка длины в…",
+    "where": "у стола"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.intent"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book:1.VI",
+   "key": true,
+   "redHerringFor": [
+    "w0121"
+   ]
+  },
+  {
+   "id": "clue.letter",
+   "card": {
+    "title": "Письмо из губернии от матери",
+    "type": "text",
+    "desc": "Два почтовых листа, исписанных мелким косым почерком. Сгибы свежие: письмо прочитано недавно, и не один раз.",
+    "where": "у стола"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.family",
+    "slot.means",
+    "slot.occupation",
+    "slot.city",
+    "slot.age"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.III",
+   "key": true,
+   "redHerringFor": [
+    "w0203",
+    "w0145"
+   ]
+  },
+  {
+   "id": "clue.teapot",
+   "card": {
+    "title": "Спитой чай и два кусочка сахара: чай приносят из жалости",
+    "type": "object",
+    "desc": "Надтреснутый чайник со спитым чаем, щербатая чашка и на блюдце два жёлтых кусочка сахара. Чай здесь не покупают: его приносят.",
+    "where": "у стола"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.means"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.III",
+   "redHerringFor": [
+    "w0130"
+   ]
+  },
+  {
+   "id": "clue.coins",
+   "card": {
+    "title": "Семь медных копеек на подоконнике",
+    "type": "object",
+    "desc": "Семь копеек. Восьмая закатилась в щель между досками.",
+    "where": "у окна"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.means"
+   ],
+   "provenance": "fiction_consistent"
+  },
+  {
+   "id": "clue.pawn_note",
+   "card": {
+    "title": "Записка о закладах: кольцо от сестры, отцовские часы, проценты",
+    "type": "text",
+    "desc": "Мелкие бумажки, клочки, огрызок карандаша.",
+    "where": "у стола"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.family",
+    "slot.means",
+    "slot.linked"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.I; book:1.VI",
+   "key": true,
+   "redHerringFor": [
+    "w0127"
+   ]
+  },
+  {
+   "id": "clue.route",
+   "card": {
+    "title": "Клочок с маршрутом: 730 шагов, к воде, IV этаж",
+    "type": "text",
+    "desc": "Мелкие бумажки, клочки, огрызок карандаша.",
+    "where": "у стола"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.linked"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book:1.I",
+   "key": true
+  },
+  {
+   "id": "clue.drafts",
+   "card": {
+    "title": "Листы в учебнике: о законе для немногих",
+    "type": "text",
+    "desc": "Из учебника законоведения торчит край исписанных листов.",
+    "where": "у стола"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.intent"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book:3.V",
+   "key": true,
+   "redHerringFor": [
+    "w0146"
+   ]
+  },
+  {
+   "id": "clue.lithograph",
+   "card": {
+    "title": "Дешёвая картинка: человек в треуголке",
+    "type": "object",
+    "desc": "Дешёвый оттиск на тонкой бумаге, приколот булавкой к обоям, края загнуты. Маленький человек в треуголке и сером сюртуке стоит, скрестив руки.",
+    "where": "у двери"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book:3.V",
+   "redHerringFor": [
+    "w0201",
+    "w0127",
+    "w0160"
+   ]
+  },
+  {
+   "id": "clue.newspaper",
+   "card": {
+    "title": "Газета начала июля 1865 года",
+    "type": "text",
+    "desc": "Ежедневная газета, сложенная вчетверо. Номер свежий.",
+    "where": "у стола"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.year",
+    "slot.season",
+    "slot.city"
+   ],
+   "provenance": "history",
+   "key": true
+  },
+  {
+   "id": "clue.journal_1865",
+   "card": {
+    "title": "Журнал 1865 года с началом исторического романа",
+    "type": "text",
+    "desc": "Из учебника законоведения торчит край исписанных листов.",
+    "where": "у стола"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.year"
+   ],
+   "provenance": "history",
+   "redHerringFor": [
+    "w0160"
+   ]
+  },
+  {
+   "id": "clue.caricature",
+   "card": {
+    "title": "Карикатура на нигилистов",
+    "type": "text",
+    "desc": "Между тетрадями засунута вырезка из сатирического листка.",
+    "where": "у стола"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [],
+   "provenance": "fiction_consistent",
+   "redHerringFor": [
+    "w0135"
+   ]
+  },
+  {
+   "id": "clue.window_view",
+   "card": {
+    "title": "Из окна: крыши, трубы, жара, колокол",
+    "type": "object",
+    "desc": "Крыши, трубы, раскалённое белёсое небо. Внизу стучат колёса, издалека доносится колокол. Пыль висит даже здесь, под крышей.",
+    "where": "у окна"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.season",
+    "slot.city"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book:1.I"
+  },
+  {
+   "id": "clue.echo_sofa",
+   "card": {
+    "title": "Отзвук у дивана: счёт копеек, спор с собой",
+    "type": "echo"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.means"
+   ],
+   "provenance": "convention",
+   "sourceRef": "book:1.III"
+  },
+  {
+   "id": "clue.servant_voice",
+   "card": {
+    "title": "Голос за дверью: долг хозяйке, угроза полицией",
+    "type": "sound"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.means"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.III"
+  },
+  {
+   "id": "clue.top_floor",
+   "card": {
+    "title": "Комната под самой крышей пятиэтажного дома",
+    "type": "object",
+    "desc": "Двор далеко внизу. По окнам на маршах видно: комната под самой крышей пятиэтажного дома, выше только чердак.",
+    "where": "верхняя площадка"
+   },
+   "location": "loc-b",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.means"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.I"
+  },
+  {
+   "id": "clue.open_kitchen",
+   "card": {
+    "title": "Кухня хозяйки открыта прямо на лестницу",
+    "type": "object",
+    "desc": "Этажом ниже дверь хозяйкиной кухни распахнута прямо на лестницу. Мимо неё не пройти незамеченным, если хозяйка дома.",
+    "where": "у кухни"
+   },
+   "location": "loc-b",
+   "group": "portrait",
+   "profileSlots": [],
+   "provenance": "book",
+   "sourceRef": "book:1.I"
+  },
+  {
+   "id": "clue.axe_kitchen",
+   "card": {
+    "title": "Топор у печи на хозяйкиной кухне",
+    "type": "object",
+    "desc": "У печи, в тени, стоит топор.",
+    "where": "у кухни"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.intent"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.VI"
+  },
+  {
+   "id": "clue.landlady_voice",
+   "card": {
+    "title": "Голос хозяйки: жилец не платит",
+    "type": "sound"
+   },
+   "location": "loc-b",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.means"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.III",
+   "redHerringFor": [
+    "w0130"
+   ]
+  },
+  {
+   "id": "clue.yard_well",
+   "card": {
+    "title": "Двор-колодец, жара, известковая пыль",
+    "type": "object",
+    "desc": "Двор колодцем, стены в пять этажей. Бельё на верёвках не шевелится: ветра нет. В воздухе известковая пыль, сверху жарит солнце."
+   },
+   "location": "loc-c",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.city",
+    "slot.season"
+   ],
+   "provenance": "fiction_consistent"
+  },
+  {
+   "id": "clue.axe_lodge",
+   "card": {
+    "title": "Топор под лавкой в дворницкой",
+    "type": "object",
+    "desc": "Топор под лавкой. Дворник держит его здесь.",
+    "where": "у дворницкой"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.intent"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.VI"
+  },
+  {
+   "id": "clue.organ_grinder",
+   "card": {
+    "title": "Шарманка и девичий голос во дворе",
+    "type": "sound"
+   },
+   "location": "loc-c",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.city",
+    "slot.season"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book:2.VI"
+  },
+  {
+   "id": "clue.street_heat",
+   "card": {
+    "title": "Улица: жара, известь, леса, распивочные",
+    "type": "object",
+    "desc": "Над улицей висит белая известковая пыль. Солнце бьёт в глаза, воздух не движется. Из подвальных дверей тянет перегаром, где-то ругаются пьяные.",
+    "where": "у ворот"
+   },
+   "location": "loc-d",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.season",
+    "slot.city",
+    "slot.district"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.I",
+   "phases": [
+    "day",
+    "evening"
+   ],
+   "phaseText": "Сейчас улица пуста и прохладна. Жару, известь и толпу у распивочных видно днём и вечером."
+  },
+  {
+   "id": "clue.signs",
+   "card": {
+    "title": "Вывески: распивочная, питейный дом, трактир",
+    "type": "text",
+    "desc": "Вывески над низкими дверями. Почти на каждом углу здесь пьют.",
+    "where": "перекрёсток"
+   },
+   "location": "loc-d",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.city",
+    "slot.district"
+   ],
+   "provenance": "history"
+  },
+  {
+   "id": "clue.square_view",
+   "card": {
+    "title": "Купол церкви и гауптвахта над торговой площадью",
+    "type": "object",
+    "desc": "Над крышами поднимается купол церкви с колокольней, сбоку низкое здание гауптвахты с колоннами. На площади столы, лотки, рогожи. Крытого рынка нет…",
+    "where": "у лотков"
+   },
+   "location": "loc-d",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.city",
+    "slot.district"
+   ],
+   "provenance": "history"
+  },
+  {
+   "id": "clue.print_stall",
+   "card": {
+    "title": "Лоток с дешёвыми картинками",
+    "type": "object",
+    "desc": "Дешёвые картинки: генералы, виды городов, лубок. И тот же маленький человек в треуголке, что на булавке в комнате.",
+    "where": "у лотков"
+   },
+   "location": "loc-d",
+   "group": "portrait",
+   "profileSlots": [],
+   "provenance": "fiction_consistent"
+  },
+  {
+   "id": "clue.stall_voices",
+   "card": {
+    "title": "Голоса у лотка: прийти завтра к семи, без сестры",
+    "type": "sound"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.linked",
+    "slot.intent"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.V",
+   "key": true,
+   "keyGroup": "k.seven"
+  },
+  {
+   "id": "clue.echo_stall",
+   "card": {
+    "title": "Отзвук у лотка: завтра к семи, без сестры",
+    "type": "echo"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.linked",
+    "slot.intent"
+   ],
+   "provenance": "convention",
+   "sourceRef": "book:1.V",
+   "key": true,
+   "keyGroup": "k.seven"
+  },
+  {
+   "id": "clue.big_house",
+   "card": {
+    "title": "Огромный дом одной стеной на канаву",
+    "type": "object",
+    "desc": "Огромный дом: одной стеной на канаву, другой на улицу. Сплошь мелкие квартиры, ворота во двор.",
+    "where": "набережная"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.linked"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.I"
+  },
+  {
+   "id": "clue.many_janitors",
+   "card": {
+    "title": "Двор с мастерскими и голосами дворников",
+    "type": "object",
+    "desc": "Во дворе мастерские, мелкие квартиры, бочки. Перекликаются несколько дворников, но ни одного лица не видно.",
+    "where": "двор"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.linked"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.I",
+   "phases": [
+    "morning",
+    "day"
+   ],
+   "phaseText": "Мастерские заперты, дворники разошлись. Их голоса слышны во дворе утром и днём."
+  },
+  {
+   "id": "clue.stairs_right",
+   "card": {
+    "title": "Тёмная узкая лестница из ворот направо",
+    "type": "object",
+    "desc": "Лестница из ворот направо, тёмная и узкая. На ней легко ни с кем не встретиться.",
+    "where": "лестница"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.linked"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.I"
+  },
+  {
+   "id": "clue.empty_flat",
+   "card": {
+    "title": "Пустая квартира напротив: жильцы съехали",
+    "type": "object",
+    "desc": "Квартира напротив пуста: жильцы съехали. На полу солома, обрывки верёвок, бумага.",
+    "where": "четвёртый этаж"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.linked"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.I"
+  },
+  {
+   "id": "clue.tin_bell_door",
+   "card": {
+    "title": "Дверь с жестяным колокольчиком и глаз в щели",
+    "type": "object",
+    "desc": "Колокольчик брякнул слабо, жестью, а не медью. Тишина... потом шорох. Дверь приоткрылась на щёлку, в темноте недоверчиво блеснул глаз. Дверь…",
+    "where": "четвёртый этаж"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.linked"
+   ],
+   "provenance": "book",
+   "sourceRef": "book:1.I",
+   "key": true,
+   "redHerringFor": [
+    "w0127"
+   ]
+  },
+  {
+   "id": "clue.paint_floor2",
+   "card": {
+    "title": "На втором этаже красят квартиру",
+    "type": "object",
+    "desc": "На втором этаже дверь в квартиру приоткрыта, у порога ведро с мазилкой и кисть. Пахнет свежей краской: там идёт ремонт.",
+    "where": "лестница"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book:1.VII",
+   "phases": [
+    "morning",
+    "day"
+   ],
+   "phaseText": "Маляры ушли, дверь на втором этаже прикрыта. Они работают утром и днём."
+  },
+  {
+   "id": "clue.echo_keys",
+   "card": {
+    "title": "Отзвук у двери: ключи на кольце, счёт копеек",
+    "type": "echo"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.linked"
+   ],
+   "provenance": "convention",
+   "sourceRef": "book:1.VII"
+  },
+  {
+   "id": "clue.tavern_hall",
+   "card": {
+    "title": "Распивочная: бильярд, чай, дым",
+    "type": "object",
+    "desc": "Стук шаров, чай в стаканах, табачный дым, гул голосов. Лиц не разглядеть.",
+    "where": "зал"
+   },
+   "location": "loc-f",
+   "group": "era_place",
+   "profileSlots": [],
+   "provenance": "fiction_consistent"
+  },
+  {
+   "id": "clue.echo_partition",
+   "card": {
+    "title": "Отзвук за перегородкой: студент и офицер о злой старухе",
+    "type": "echo"
+   },
+   "location": "loc-f",
+   "group": "intent",
+   "profileSlots": [
+    "slot.intent",
+    "slot.linked"
+   ],
+   "provenance": "convention",
+   "sourceRef": "book:1.VI",
+   "key": true
+  },
+  {
+   "id": "clue.old_newspapers_f",
+   "card": {
+    "title": "Газеты за 6, 7 и 8 июля 1865 года",
+    "type": "text",
+    "desc": "Стопка газет за последние дни.",
+    "where": "за перегородкой"
+   },
+   "location": "loc-f",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.year",
+    "slot.season",
+    "slot.city"
+   ],
+   "provenance": "history"
+  },
+  {
+   "id": "clue.pawn_ticket",
+   "card": {
+    "title": "Закладной билет, спрятанный в оконной раме",
+    "type": "object",
+    "desc": "Закладной билет. Его прятали, а не хранили.",
+    "where": "у окна"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.linked",
+    "slot.means"
+   ],
+   "provenance": "fiction_consistent"
+  },
+  {
+   "id": "clue.postmark",
+   "card": {
+    "title": "Почтовый штемпель: июль 1865, губернская контора",
+    "type": "text",
+    "desc": "На обороте конверта почтовый штемпель: июль 1865 года, губернская почтовая контора.",
+    "where": "у стола"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.year",
+    "slot.family"
+   ],
+   "provenance": "fiction_consistent"
+  },
+  {
+   "id": "clue.litho_back",
+   "card": {
+    "title": "Цена лоточника на обороте картинки",
+    "type": "object",
+    "desc": "На обороте карандашом: «3 к.» и закорючка. Так метят товар лоточники на площади.",
+    "where": "у двери"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.district"
+   ],
+   "provenance": "fiction_consistent"
+  },
+  {
+   "id": "clue.c1_scrap_steps",
+   "card": {
+    "title": "Клочок: «укладка, три кольца; счёт тот же, что шагов до её двери»",
+    "type": "text",
+    "desc": "На краю столика у перегородки засохший клочок бумаги, сложенный вчетверо.",
+    "where": "за перегородкой"
+   },
+   "location": "loc-f",
+   "group": "intent",
+   "profileSlots": [],
+   "provenance": "fiction_consistent",
+   "sourceRef": "invented",
+   "chain": true
+  },
+  {
+   "id": "clue.c1_watch",
+   "card": {
+    "title": "Серебряные часы в закладе, на ярлыке пометка «студент, срок вышел»",
+    "type": "object",
+    "desc": "Старые серебряные часы с глобусом на крышке. Ярлык надписан тем же почерком, что закладной билет. Тот же почерк на закладном билете, спрятанном в…",
+    "where": "четвёртый этаж"
+   },
+   "location": "loc-e",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.means",
+    "slot.family"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "chain": true
+  },
+  {
+   "id": "clue.c1_scrap_month",
+   "card": {
+    "title": "Обрывок: «ящик на кухне; слово тот месяц, что обведён»",
+    "type": "text",
+    "desc": "Между поленьями застрял обрывок, видно, с кухонной растопки.",
+    "where": "у поленницы"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [],
+   "provenance": "fiction_consistent",
+   "sourceRef": "invented",
+   "chain": true
+  },
+  {
+   "id": "clue.c1_rent",
+   "card": {
+    "title": "Счёт жильцу под крышей: не платит с весны, хозяйка грозит полицией",
+    "type": "object",
+    "desc": "Счёт за каморку под крышей, долг растёт с весны. Сбоку приписка: подать в контору. В конторе квартального тоже говорят о долгах; вечером о них…",
+    "where": "у кухни"
+   },
+   "location": "loc-b",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.means",
+    "slot.occupation"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "chain": true
+  }
+ ],
+ "observations": [
+  {
+   "id": "obs.sew_inside",
+   "card": {
+    "title": "Хозяин собирается тайно пришить что-то к одежде изнутри",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.intent"
+   ]
+  },
+  {
+   "id": "obs.pledge_visit",
+   "card": {
+    "title": "Он готовится прийти куда-то под видом закладчика, и ему нужны свободные руки",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.intent",
+    "slot.linked"
+   ]
+  },
+  {
+   "id": "obs.lender_door",
+   "card": {
+    "title": "Ростовщица, у которой он закладывал вещи, живёт за этой дверью",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.linked"
+   ]
+  },
+  {
+   "id": "obs.alone_seven",
+   "card": {
+    "title": "Завтра около семи хозяйка этой двери останется дома одна",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.linked",
+    "slot.intent"
+   ]
+  },
+  {
+   "id": "obs.great_men",
+   "card": {
+    "title": "Он примеряет к себе судьбу великих людей",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.intent"
+   ]
+  },
+  {
+   "id": "obs.july_1865",
+   "card": {
+    "title": "Сейчас начало июля 1865 года",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.year",
+    "slot.season"
+   ]
+  },
+  {
+   "id": "obs.pawning",
+   "card": {
+    "title": "Он ходит закладывать вещи: деньги кончаются быстрее, чем приходят",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.means",
+    "slot.linked"
+   ]
+  },
+  {
+   "id": "obs.loop_heavy",
+   "card": {
+    "title": "Петля под пальто рассчитана на что-то тяжёлое, с рукоятью. Такое в доме есть не в одном месте",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.intent"
+   ]
+  }
+ ]
+}

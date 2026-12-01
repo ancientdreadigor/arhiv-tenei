@@ -1,0 +1,100 @@
+{
+ "schemaVersion": 2,
+ "sounds": [
+  {
+   "id": "audio.echo_window",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.echo_carols",
+   "who": "Отзвук за окном",
+   "lines": [
+    "(скрип снега под окнами, смех)",
+    "...пустите, хозяюшка, споём! А вы в мешок что-нибудь киньте...",
+    "...колбаски бы, или хоть пирожка...",
+    "(песня уходит дальше по улице)"
+   ]
+  },
+  {
+   "id": "audio.echo_mirror",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.echo_condition",
+   "who": "Девичий голос за стеклом",
+   "lines": [
+    "...и чего они все ко мне ходят? Будто я сама не знаю, что хороша...",
+    "...а этот, чумазый, глядит, как телёнок. Пусть сперва добудет мне то, что сама царица на ногах носит...",
+    "...добудет, тогда и посмотрим. (смех)"
+   ]
+  },
+  {
+   "id": "audio.echo_pond",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.echo_pond",
+   "who": "Бабьи голоса у пруда",
+   "lines": [
+    "...слыхала? Говорят, силач из кузни с горя в прорубь кинулся...",
+    "...а другие говорят, в чужие края подался...",
+    "...а гордячка теперь, поди, и не рада."
+   ]
+  },
+  {
+   "id": "audio.echo_patsyuk",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.echo_patsyuk",
+   "who": "Густой голос за дверью",
+   "lines": [
+    "(чавканье, долгое молчание)",
+    "...зачем далеко ходить за тем, кто и так у тебя за спиной сидит...",
+    "(снова чавканье)"
+   ]
+  },
+  {
+   "id": "audio.echo_court",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.echo_court",
+   "who": "Отзвук во дворце",
+   "lines": [
+    "(гул голосов, звон шпор, шелест платьев)",
+    "...матушка государыня, мы к тебе от всего войска, не губи нашей воли...",
+    "...а вельможа будто и не слышит: чистит щёточкой перстни на пальцах..."
+   ]
+  }
+ ],
+ "sfx": [
+  "sfx.knock",
+  "sfx.steps",
+  "sfx.snow",
+  "sfx.bells",
+  "sfx.wind",
+  "sfx.court",
+  "sfx.drawer",
+  "sfx.paper"
+ ],
+ "ambience": [
+  "amb.hut",
+  "amb.forge",
+  "amb.snow",
+  "amb.street",
+  "amb.church",
+  "amb.wind",
+  "amb.palace"
+ ]
+}

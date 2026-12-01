@@ -1,0 +1,531 @@
+{
+ "schemaVersion": 2,
+ "locations": [
+  {
+   "id": "loc-a",
+   "title": "Особняк"
+  },
+  {
+   "id": "loc-b",
+   "title": "Вокзал"
+  },
+  {
+   "id": "loc-c",
+   "title": "Скачки"
+  },
+  {
+   "id": "loc-d",
+   "title": "Театр"
+  },
+  {
+   "id": "loc-e",
+   "title": "Усадьба"
+  },
+  {
+   "id": "loc-f",
+   "title": "Маленькая станция"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "a.salon",
+   "location": "loc-a",
+   "kind": "frame",
+   "asset": "scene/img-0111",
+   "subtitle": "",
+   "exits": [
+    {
+     "to": "a.boudoir",
+     "label": "В будуар",
+     "arrow": {
+      "spot": [
+       0.08,
+       0.55
+      ]
+     }
+    },
+    {
+     "to": "a.study",
+     "label": "В кабинет",
+     "arrow": {
+      "edge": "right"
+     }
+    },
+    {
+     "to": "a.nursery",
+     "label": "В детскую",
+     "arrow": {
+      "edge": "left"
+     }
+    },
+    {
+     "to": "b.platform",
+     "label": "На вокзал",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "d.box",
+     "label": "В театр",
+     "arrow": {
+      "spot": [
+       0.9,
+       0.72
+      ]
+     },
+     "cond": {
+      "phase": [
+       "evening",
+       "night"
+      ],
+      "_dc": true
+     },
+     "lockedText": "Театр закрыт. Ложи открывают к вечернему спектаклю.",
+     "_dcText": true
+    }
+   ],
+   "ambience": "amb.salon",
+   "provenance": "book",
+   "enterThought": "Богатая гостиная, вечер. Самовар ещё тёплый, а хозяйки нет. Чей это мир?",
+   "fx": "flicker",
+   "writings": [
+    {
+     "id": "w3.notes",
+     "at": [
+      0.225,
+      0.535
+     ],
+     "w": 0.06,
+     "size": 6,
+     "rot": -4,
+     "style": "ink",
+     "text": "Вальс. Для фортепиано. Столичная нотопечатня, 1873."
+    }
+   ]
+  },
+  {
+   "id": "a.boudoir",
+   "location": "loc-a",
+   "kind": "frame",
+   "asset": "scene/img-0112",
+   "subtitle": "будуар",
+   "exits": [
+    {
+     "to": "a.salon",
+     "label": "В гостиную",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.salon",
+   "provenance": "book",
+   "fx": "flicker",
+   "writings": [
+    {
+     "id": "w3.vial",
+     "at": [
+      0.044,
+      0.66
+     ],
+     "w": 0.04,
+     "size": 5,
+     "rot": 0,
+     "style": "notice",
+     "text": "Капли. По пятнадцати на ночь, не более."
+    }
+   ]
+  },
+  {
+   "id": "a.nursery",
+   "location": "loc-a",
+   "kind": "frame",
+   "asset": "scene/img-0113",
+   "subtitle": "детская",
+   "exits": [
+    {
+     "to": "a.salon",
+     "label": "В гостиную",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.room",
+   "provenance": "book",
+   "writings": [
+    {
+     "id": "w3.blocks",
+     "at": [
+      0.6,
+      0.86
+     ],
+     "w": 0.1,
+     "size": 7,
+     "rot": -6,
+     "style": "chalk",
+     "text": "На кубиках детской рукой: МАМА"
+    }
+   ]
+  },
+  {
+   "id": "a.study",
+   "location": "loc-a",
+   "kind": "frame",
+   "asset": "scene/img-0114",
+   "subtitle": "кабинет",
+   "exits": [
+    {
+     "to": "a.salon",
+     "label": "В гостиную",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.room",
+   "provenance": "book",
+   "writings": [
+    {
+     "id": "w3.map",
+     "at": [
+      0.79,
+      0.12
+     ],
+     "w": 0.12,
+     "size": 7,
+     "rot": 0,
+     "style": "ink",
+     "text": "Карта губерний. Красным обведены земли, о которых спорит комиссия.",
+     "clue": "clue.c3_map"
+    }
+   ]
+  },
+  {
+   "id": "b.platform",
+   "location": "loc-b",
+   "kind": "frame",
+   "asset": "scene/img-0121",
+   "subtitle": "перрон",
+   "exits": [
+    {
+     "to": "b.carriage",
+     "label": "В вагон",
+     "arrow": {
+      "spot": [
+       0.47,
+       0.6
+      ]
+     }
+    },
+    {
+     "to": "b.waiting",
+     "label": "В зал ожидания",
+     "arrow": {
+      "edge": "right"
+     }
+    },
+    {
+     "to": "a.salon",
+     "label": "Домой",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "c.stand",
+     "label": "На скачки",
+     "arrow": {
+      "edge": "left"
+     }
+    }
+   ],
+   "ambience": "amb.rail",
+   "provenance": "book",
+   "enterThought": "Метель на перроне. Паровоз дышит паром у самого края. Здесь что-то начиналось.",
+   "fx": "snow steam",
+   "writings": [
+    {
+     "id": "w3.timetable",
+     "at": [
+      0.905,
+      0.4
+     ],
+     "w": 0.12,
+     "size": 8,
+     "rot": 0,
+     "style": "board",
+     "text": "Скорый в столицу. Отправление в 21 час. Первый класс: вагон № 7.",
+     "clue": "clue.c3_timetable"
+    }
+   ]
+  },
+  {
+   "id": "b.waiting",
+   "location": "loc-b",
+   "kind": "frame",
+   "asset": "scene/img-0122",
+   "subtitle": "зал ожидания",
+   "exits": [
+    {
+     "to": "b.platform",
+     "label": "На перрон",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.tavern",
+   "provenance": "book",
+   "fx": "steam",
+   "writings": [
+    {
+     "id": "w3.chalk",
+     "at": [
+      0.435,
+      0.37
+     ],
+     "w": 0.17,
+     "size": 8,
+     "rot": 0,
+     "style": "chalk",
+     "text": "Буфет первого класса. Чай, пирожки, бульон. Поезд из столицы задержан: несчастье на путях.",
+     "clue": "clue.c3_accident"
+    }
+   ]
+  },
+  {
+   "id": "b.carriage",
+   "location": "loc-b",
+   "kind": "frame",
+   "asset": "scene/img-0123",
+   "subtitle": "вагон первого класса",
+   "exits": [
+    {
+     "to": "b.platform",
+     "label": "На перрон",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "e.terrace",
+     "label": "Ехать дальше, в имение",
+     "arrow": {
+      "spot": [
+       0.5,
+       0.3
+      ]
+     }
+    }
+   ],
+   "ambience": "amb.rail",
+   "provenance": "book",
+   "fx": "flicker",
+   "writings": [
+    {
+     "id": "w3.plate",
+     "at": [
+      0.42,
+      0.03
+     ],
+     "w": 0.1,
+     "size": 6,
+     "rot": 0,
+     "style": "brass",
+     "text": "Вагон I класса. Не курить."
+    }
+   ]
+  },
+  {
+   "id": "c.stand",
+   "location": "loc-c",
+   "kind": "frame",
+   "asset": "scene/img-0131",
+   "subtitle": "беседка у скакового поля",
+   "exits": [
+    {
+     "to": "c.stable",
+     "label": "К конюшням",
+     "arrow": {
+      "edge": "left"
+     }
+    },
+    {
+     "to": "b.platform",
+     "label": "На вокзал",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.race",
+   "provenance": "book",
+   "enterThought": "Летний день, флаги, пустые стулья. Скачка только что кончилась, и не так, как ждали.",
+   "fx": "dust",
+   "writings": [
+    {
+     "id": "w3.race",
+     "at": [
+      0.87,
+      0.45
+     ],
+     "w": 0.1,
+     "size": 8,
+     "rot": 0,
+     "style": "board",
+     "text": "Офицерская скачка с препятствиями. Четыре версты. Семнадцать препятствий. Ожидается двор.",
+     "clue": "clue.c3_race_board"
+    }
+   ]
+  },
+  {
+   "id": "c.stable",
+   "location": "loc-c",
+   "kind": "frame",
+   "asset": "scene/img-0132",
+   "subtitle": "конюшня",
+   "exits": [
+    {
+     "to": "c.stand",
+     "label": "К полю",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.race",
+   "provenance": "book",
+   "fx": "dust",
+   "writings": [
+    {
+     "id": "w3.stall",
+     "at": [
+      0.855,
+      0.06
+     ],
+     "w": 0.07,
+     "size": 6,
+     "rot": 0,
+     "style": "brass",
+     "text": "Денник № 3. Кобыла, чистокровная. Посторонним не входить."
+    }
+   ]
+  },
+  {
+   "id": "d.box",
+   "location": "loc-d",
+   "kind": "frame",
+   "asset": "scene/img-0141",
+   "subtitle": "ложа",
+   "exits": [
+    {
+     "to": "a.salon",
+     "label": "Домой",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.theatre",
+   "provenance": "book",
+   "enterThought": "Театр полон. В ложе никого, но бинокль ещё тёплый.",
+   "fx": "flicker",
+   "writings": [
+    {
+     "id": "w3.box",
+     "at": [
+      0.955,
+      0.33
+     ],
+     "w": 0.05,
+     "size": 6,
+     "rot": 0,
+     "style": "brass",
+     "text": "Бенуар. Ложа № 7",
+     "clue": "clue.c3_box_plate"
+    }
+   ]
+  },
+  {
+   "id": "e.terrace",
+   "location": "loc-e",
+   "kind": "frame",
+   "asset": "scene/img-0142",
+   "subtitle": "терраса",
+   "exits": [
+    {
+     "to": "b.carriage",
+     "label": "Назад, к поезду",
+     "arrow": {
+      "edge": "back"
+     }
+    },
+    {
+     "to": "f.station",
+     "label": "К маленькой станции",
+     "arrow": {
+      "spot": [
+       0.62,
+       0.5
+      ]
+     },
+     "cond": {
+      "flag": "station.open"
+     }
+    }
+   ],
+   "ambience": "amb.night",
+   "provenance": "book",
+   "enterThought": "Богатое имение, всё новое, всё дорогое. Летний вечер, а на террасе пусто.",
+   "writings": [
+    {
+     "id": "w3.plans",
+     "at": [
+      0.57,
+      0.84
+     ],
+     "w": 0.09,
+     "size": 6,
+     "rot": -8,
+     "style": "ink",
+     "text": "Больница на 20 коек. Вентиляция по новейшей системе."
+    }
+   ]
+  },
+  {
+   "id": "f.station",
+   "location": "loc-f",
+   "kind": "frame",
+   "asset": "scene/img-0151",
+   "subtitle": "станция",
+   "exits": [
+    {
+     "to": "e.terrace",
+     "label": "Назад, в имение",
+     "arrow": {
+      "edge": "back"
+     }
+    }
+   ],
+   "ambience": "amb.rail",
+   "provenance": "book",
+   "enterThought": "Маленькая станция в сумерках. Пусто. Где-то далеко гудок.",
+   "writings": [
+    {
+     "id": "w3.sign",
+     "at": [
+      0.91,
+      0.47
+     ],
+     "w": 0.07,
+     "size": 6,
+     "rot": 0,
+     "style": "board",
+     "text": "Станция третьего класса. Кипяток. Телеграф."
+    }
+   ]
+  }
+ ]
+}

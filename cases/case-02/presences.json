@@ -1,0 +1,233 @@
+{
+ "schemaVersion": 2,
+ "presences": [
+  {
+   "id": "pr.carolers",
+   "kind": "voicesOutside",
+   "visual": "none",
+   "at": {
+    "location": "loc-c"
+   },
+   "when": {
+    "time": {
+     "hourGte": 18
+    }
+   },
+   "sequence": [
+    {
+     "sfx": "sfx.snow"
+    },
+    {
+     "who": "Колядники",
+     "text": "(скрип снега, смех: весёлая толпа с мешком идёт под окнами)"
+    },
+    {
+     "who": "Колядники",
+     "text": "Добрый вечер, хозяйка! Пустите колядовать!"
+    },
+    {
+     "who": "Колядники",
+     "text": "Не жалейте, кидайте в мешок, кто что может!"
+    },
+    {
+     "sfx": "sfx.bells"
+    }
+   ],
+   "interactive": false,
+   "provenance": "book",
+   "sourceRef": "book",
+   "quoteFree": true,
+   "addsClue": "clue.carolers"
+  },
+  {
+   "id": "pr.girls",
+   "kind": "voicesOutside",
+   "visual": "none",
+   "at": {
+    "node": "c.window"
+   },
+   "when": {
+    "time": {
+     "minGte": 1080
+    }
+   },
+   "sequence": [
+    {
+     "sfx": "sfx.snow"
+    },
+    {
+     "who": "Девичьи голоса",
+     "text": "Ой, гляньте, он опять под окном стоял!"
+    },
+    {
+     "who": "Девичьи голоса",
+     "text": "А ей хоть бы что. Смеётся: пусть, говорит, добудет невозможное."
+    }
+   ],
+   "interactive": false,
+   "provenance": "book",
+   "sourceRef": "book",
+   "quoteFree": true,
+   "addsClue": "clue.girls_gossip"
+  },
+  {
+   "id": "pr.knock",
+   "kind": "voiceBehindDoor",
+   "visual": "none",
+   "at": {
+    "location": "loc-a"
+   },
+   "when": {
+    "flag": "moon.gone"
+   },
+   "sequence": [
+    {
+     "sfx": "sfx.knock"
+    },
+    {
+     "who": "Голос за дверью",
+     "text": "Хозяйка! Пустите погреться, ни зги не видно!"
+    },
+    {
+     "who": "Голос за дверью",
+     "text": "Месяц пропал, метель поднялась, дорогу замело..."
+    },
+    {
+     "sfx": "sfx.snow",
+     "text": "(шаги по снегу удаляются)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "book",
+   "sourceRef": "book",
+   "quoteFree": true,
+   "addsClue": "clue.voice_dark"
+  },
+  {
+   "id": "pr.wind",
+   "kind": "sound",
+   "visual": "none",
+   "at": {
+    "location": "loc-b"
+   },
+   "when": null,
+   "sequence": [
+    {
+     "sfx": "sfx.wind",
+     "text": "(ветер завывает в трубе горна, в золе что-то шуршит)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.steps_d",
+   "kind": "sound",
+   "visual": "none",
+   "at": {
+    "location": "loc-d"
+   },
+   "when": null,
+   "sequence": [
+    {
+     "sfx": "sfx.snow",
+     "text": "(тяжёлые шаги по снегу; у двери кто-то потоптался и ушёл)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.bells",
+   "kind": "sound",
+   "visual": "none",
+   "at": {
+    "location": "loc-c"
+   },
+   "when": {
+    "time": {
+     "hourGte": 23
+    }
+   },
+   "sequence": [
+    {
+     "sfx": "sfx.bells",
+     "text": "(далёкий звон: зовут к праздничной службе)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "convention",
+   "sourceRef": "book",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.palace",
+   "kind": "sound",
+   "visual": "none",
+   "at": {
+    "node": "e.palace"
+   },
+   "when": null,
+   "sequence": [
+    {
+     "sfx": "sfx.court",
+     "text": "(за дверями играет музыка, звенят шпоры)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.t_sledge",
+   "kind": "ambientByTime",
+   "visual": "none",
+   "at": {
+    "location": "loc-c"
+   },
+   "when": {
+    "phase": [
+     "morning"
+    ]
+   },
+   "daily": true,
+   "sequence": [
+    {
+     "sfx": "sfx.steps",
+     "text": "(по улице скрипят полозья, хозяйки несут воду от проруби)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.t_dayforge",
+   "kind": "ambientByTime",
+   "visual": "none",
+   "at": {
+    "location": "loc-b"
+   },
+   "when": {
+    "phase": [
+     "day"
+    ]
+   },
+   "daily": true,
+   "sequence": [
+    {
+     "sfx": "sfx.knock",
+     "text": "(где-то на краю села стучит молот, пахнет дымом)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "quoteFree": true
+  }
+ ]
+}

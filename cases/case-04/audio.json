@@ -1,0 +1,157 @@
+{
+ "schemaVersion": 2,
+ "sounds": [
+  {
+   "id": "audio.echo_window",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c4_echo_window",
+   "who": "Голос за окошком",
+   "lines": [
+    "(стук пишущей машинки обрывается)",
+    "...я дописал. Последние слова о нём, о прокураторе...",
+    "...ты понимаешь, теперь его надо отдать людям."
+   ]
+  },
+  {
+   "id": "audio.echo_steps",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c4_echo_steps",
+   "who": "Женский голос у окошка",
+   "lines": [
+    "(лёгкие шаги, кто-то остановился у окошка)",
+    "...это я. Открой, я принесла цветы...",
+    "...пиши. Я буду кричать о нём, о твоём романе, всем."
+   ]
+  },
+  {
+   "id": "audio.echo_stairs",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c4_echo_stairs",
+   "who": "Голоса на лестнице",
+   "lines": [
+    "(гул голосов, смех)",
+    "...читали статью? Правильно его, давно пора...",
+    "...а кто он вообще такой? Без членского билета, без имени."
+   ]
+  },
+  {
+   "id": "audio.echo_jazz",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c4_echo_jazz",
+   "who": "Голоса на веранде",
+   "lines": [
+    "(фокстрот, звон посуды)",
+    "...слышали? Председателя правления на прудах трамваем...",
+    "...а ужин продолжается, джаз играет. Ну что ж, жизнь идёт."
+   ]
+  },
+  {
+   "id": "audio.echo_bench",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c4_echo_bench",
+   "who": "Голоса на скамейке",
+   "lines": [
+    "(жара, шорох лип)",
+    "...вы, стало быть, полагаете, что завтрашний вечер в ваших руках?..",
+    "...а я, представьте, видел тот допрос своими глазами. Ранним утром, под колоннами."
+   ]
+  },
+  {
+   "id": "audio.echo_tram",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c4_echo_tram",
+   "who": "Голоса у трамвая",
+   "lines": [
+    "(трамвайный звонок, крики)",
+    "...поскользнулся на масле! Прямо под вагон...",
+    "...а молодой поэт кинулся ловить того иностранца, с котом и длинным в клетчатом."
+   ]
+  },
+  {
+   "id": "audio.echo_mirror",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c4_echo_mirror",
+   "who": "Шёпот в зеркале",
+   "lines": [
+    "(мяуканье, смешок)",
+    "...мессир, всё готово к балу. Королева выбрана...",
+    "...и не шалите. Никто не просил вас жечь эту квартиру."
+   ]
+  },
+  {
+   "id": "audio.echo_balcony",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c4_echo_balcony",
+   "who": "Тихий голос на балконе",
+   "lines": [
+    "(шаги по балкону, осторожный стук в решётку)",
+    "...не шумите, сосед. Я давно здесь, я сам пришёл...",
+    "...роман я сжёг. И её прогнал, чтобы она не пропала со мной."
+   ]
+  },
+  {
+   "id": "audio.echo_roof",
+   "type": "echo",
+   "file": null,
+   "provenance": "convention",
+   "basis": "book",
+   "quoteFree": true,
+   "clue": "clue.c4_echo_roof",
+   "who": "Голоса на крыше",
+   "lines": [
+    "(далёкий гром)",
+    "...его роман прочитали там, наверху...",
+    "...света он не получит. Только тишину и покой. И пусть она идёт с ним."
+   ]
+  }
+ ],
+ "sfx": [
+  "sfx.steps",
+  "sfx.wind",
+  "sfx.drawer",
+  "sfx.paper",
+  "sfx.door",
+  "sfx.knock",
+  "sfx.bells",
+  "sfx.fire"
+ ],
+ "ambience": [
+  "amb.night",
+  "amb.flat",
+  "amb.tavern",
+  "amb.street",
+  "amb.clinic"
+ ]
+}

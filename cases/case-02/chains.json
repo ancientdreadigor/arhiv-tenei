@@ -1,0 +1,39 @@
+{
+ "schemaVersion": 1,
+ "chains": [
+  {
+   "id": "ch.year",
+   "steps": [
+    {
+     "clue": "clue.c2_scrap_year"
+    },
+    {
+     "clue": "clue.c2_board_year"
+    },
+    {
+     "opened": "o.casket"
+    },
+    {
+     "clue": "clue.c2_bundle"
+    }
+   ]
+  },
+  {
+   "id": "ch.sky",
+   "steps": [
+    {
+     "clue": "clue.c2_scrap_sky"
+    },
+    {
+     "clue": "clue.moon_gone"
+    },
+    {
+     "opened": "o.trunk"
+    },
+    {
+     "clue": "clue.c2_contract"
+    }
+   ]
+  }
+ ]
+}

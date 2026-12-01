@@ -1,0 +1,39 @@
+{
+ "schemaVersion": 1,
+ "chains": [
+  {
+   "id": "ch.steps",
+   "steps": [
+    {
+     "clue": "clue.c1_scrap_steps"
+    },
+    {
+     "clue": "clue.route"
+    },
+    {
+     "opened": "o.strongbox"
+    },
+    {
+     "clue": "clue.c1_watch"
+    }
+   ]
+  },
+  {
+   "id": "ch.month",
+   "steps": [
+    {
+     "clue": "clue.c1_scrap_month"
+    },
+    {
+     "clue": "clue.calendar"
+    },
+    {
+     "opened": "o.tinbox"
+    },
+    {
+     "clue": "clue.c1_rent"
+    }
+   ]
+  }
+ ]
+}

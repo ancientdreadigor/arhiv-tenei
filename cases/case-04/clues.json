@@ -1,0 +1,1002 @@
+{
+ "schemaVersion": 2,
+ "clues": [
+  {
+   "id": "clue.c4_lilac",
+   "card": {
+    "title": "Сирень цветёт у подвальных окошек: май",
+    "type": "object",
+    "desc": "Куст сирени у самых окошек подвала. Цветёт: май."
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.era"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_moon",
+   "card": {
+    "title": "Полная луна над крышами",
+    "type": "object",
+    "desc": "Полная луна над крышами. Слишком яркая, слишком близкая."
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate",
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "phases": [
+    "night"
+   ],
+   "phaseText": "Луна ещё не взошла или уже побледнела. Полная луна стоит над крышами ночью."
+  },
+  {
+   "id": "clue.c4_poster",
+   "card": {
+    "title": "Афиша: иностранный артист, сеанс магии и разоблачений",
+    "type": "text",
+    "desc": "Гастроли иностранного артиста. Сеанс магии и разоблачений. Один вечер. Билеты распроданы."
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "devil"
+  },
+  {
+   "id": "clue.c4_chalk_cat",
+   "card": {
+    "title": "Мелом на стене: кот с примусом на задних лапах",
+    "type": "text",
+    "desc": "Мелом детской рукой: кот с примусом идёт на задних лапах"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_echo_window",
+   "card": {
+    "title": "Отзвук у окошек: роман о прокураторе дописан",
+    "type": "echo"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.work",
+    "slot.occupation"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_typewriter",
+   "card": {
+    "title": "Пишущая машинка, стёрта клавиша с буквой П",
+    "type": "object",
+    "desc": "Старая пишущая машинка. Лента почти новая, а одна клавиша стёрта сильнее других: на ней буква П.",
+    "where": "подвал"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0194"
+   ]
+  },
+  {
+   "id": "clue.c4_manuscript",
+   "card": {
+    "title": "Рукопись романа: допрос бродячего философа на рассвете",
+    "type": "object",
+    "desc": "Толстая стопка машинописных листов. Сверху глава о том, как на рассвете допрашивают бродячего философа.",
+    "where": "подвал"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.work",
+    "slot.occupation"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "work"
+  },
+  {
+   "id": "clue.c4_yellow",
+   "card": {
+    "title": "Жёлтые цветы в вазе, их ставят часто",
+    "type": "object",
+    "desc": "Жёлтые цветы в вазе, уже вянут. Их тут явно ставят часто.",
+    "where": "подвал"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "love"
+  },
+  {
+   "id": "clue.c4_echo_steps",
+   "card": {
+    "title": "Отзвук у окошка: она приносит цветы и верит в его роман",
+    "type": "echo"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_languages",
+   "card": {
+    "title": "Книги на пяти языках: хозяин историк",
+    "type": "object",
+    "desc": "Книги на латыни, на греческом, на немецком, на английском. Хозяин знает пять языков.",
+    "where": "подвал"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_cap",
+   "card": {
+    "title": "Чёрная шапочка с вышитой жёлтой буквой М",
+    "type": "object",
+    "desc": "Чёрная шапочка. Спереди крупная буква М, вышитая жёлтой шёлковой ниткой.",
+    "where": "подвал"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.love",
+    "slot.occupation"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "cap"
+  },
+  {
+   "id": "clue.c4_cap_back",
+   "card": {
+    "title": "Букву вышивала женская рука, шёлковой ниткой",
+    "type": "object"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_burnt",
+   "card": {
+    "title": "Роман горит в печке: листы бросали пачками",
+    "type": "object",
+    "desc": "В печке горят листы. Их бросали пачками, и они не хотели гореть.",
+    "where": "у печки"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate",
+    "slot.obstacle"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "fate"
+  },
+  {
+   "id": "clue.c4_burnt_page",
+   "card": {
+    "title": "Обгорелый лист: гроза над древним городом, прокуратор на балконе",
+    "type": "object",
+    "desc": "Обгорелый лист: над древним городом идёт гроза, прокуратор стоит на балконе дворца и не может избавиться от головной боли.",
+    "where": "у печки"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.work"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_notebook",
+   "card": {
+    "title": "Записная книжка: против каждой редакции пометка об отказе",
+    "type": "object",
+    "desc": "Записная книжка: телефоны редакций и пометки против каждого.",
+    "where": "у печки"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.obstacle"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_bond",
+   "card": {
+    "title": "Облигация государственного займа",
+    "type": "object",
+    "desc": "Облигация государственного займа, сложенная вчетверо.",
+    "where": "у печки"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.era"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_bond_back",
+   "card": {
+    "title": "На обороте облигации: выигрыш сто тысяч, музей оставить, снять подвал",
+    "type": "object"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0192"
+   ]
+  },
+  {
+   "id": "clue.c4_dachas",
+   "card": {
+    "title": "Объявление: запись на писательские дачи только с членским билетом",
+    "type": "text",
+    "desc": "Членам союза: запись на писательские дачи. Без членского билета не обращаться.",
+    "where": "вестибюль"
+   },
+   "location": "loc-b",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.era",
+    "slot.place"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "era",
+   "redHerringFor": [
+    "w0192"
+   ]
+  },
+  {
+   "id": "clue.c4_rejected",
+   "card": {
+    "title": "Список: роман о прокураторе Иудеи отклонён, печатать нельзя",
+    "type": "text",
+    "desc": "Отклонено редакцией: роман о прокураторе Иудеи. Автору вернуть. Печатать нельзя.",
+    "where": "вестибюль"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.obstacle",
+    "slot.work"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "obstacle"
+  },
+  {
+   "id": "clue.c4_returned",
+   "card": {
+    "title": "Рукопись возвращена из редакции с советом подумать, что он пишет",
+    "type": "object",
+    "desc": "Рукопись романа вернули из редакции. В записке: печатать нельзя, и лучше бы автору подумать, что он пишет.",
+    "where": "вестибюль"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.obstacle"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_article",
+   "card": {
+    "title": "Статья критика: автора романа о прокураторе зовут врагом",
+    "type": "object",
+    "desc": "Газетная статья известного критика: автора романа о прокураторе называют врагом и зовут ударить по нему всерьёз.",
+    "where": "вестибюль"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.obstacle"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_house",
+   "card": {
+    "title": "Бюст классика в доме его имени, где теперь писательский союз",
+    "type": "object",
+    "desc": "Бюст писателя прошлого века. Дом назван его именем, а внутри давно другие порядки.",
+    "where": "вестибюль"
+   },
+   "location": "loc-b",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_echo_stairs",
+   "card": {
+    "title": "Голоса на лестнице одобряют травлю безымянного автора",
+    "type": "echo"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.obstacle"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0194"
+   ]
+  },
+  {
+   "id": "clue.c4_echo_jazz",
+   "card": {
+    "title": "Отзвук на веранде: председателя правления зарезало трамваем, а джаз играет",
+    "type": "echo"
+   },
+   "location": "loc-b",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.helper",
+    "slot.era"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_caricature",
+   "card": {
+    "title": "Фельетон с карикатурой на автора романа",
+    "type": "object",
+    "desc": "Газета на столе раскрыта на фельетоне с карикатурой.",
+    "where": "веранда ресторана"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.obstacle"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_cane",
+   "card": {
+    "title": "Трость, набалдашник отлит собачьей головой",
+    "type": "object",
+    "desc": "На скамейке трость: чёрная, тяжёлая, набалдашник отлит собачьей головой, пудель.",
+    "where": "аллея у пруда"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "devil",
+   "redHerringFor": [
+    "w0228"
+   ]
+  },
+  {
+   "id": "clue.c4_poem",
+   "card": {
+    "title": "Журнал с антирелигиозной поэмой молодого поэта",
+    "type": "object",
+    "desc": "Тонкий литературный журнал.",
+    "where": "аллея у пруда"
+   },
+   "location": "loc-c",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.era",
+    "slot.work"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_echo_bench",
+   "card": {
+    "title": "Отзвук на скамейке: иностранец уверяет, что сам был на допросе у прокуратора",
+    "type": "echo"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper",
+    "slot.work"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0228"
+   ]
+  },
+  {
+   "id": "clue.c4_oil",
+   "card": {
+    "title": "Разлитое подсолнечное масло у трамвайных путей",
+    "type": "object",
+    "desc": "У турникета разбитая бутылка. Масло растеклось по камням.",
+    "where": "трамвайные пути"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_echo_tram",
+   "card": {
+    "title": "Отзвук у трамвая: человек поскользнулся на масле, поэт гонится за иностранцем",
+    "type": "echo"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_icon",
+   "card": {
+    "title": "Бумажная иконка с булавкой, выпала у бежавшего",
+    "type": "object",
+    "desc": "На мостовой бумажная иконка с булавкой. Выпала у кого-то, кто бежал.",
+    "where": "трамвайные пути"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_flat50",
+   "card": {
+    "title": "Табличка на двери: квартира № 50",
+    "type": "text",
+    "desc": "Квартира № 50",
+    "where": "прихожая"
+   },
+   "location": "loc-d",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place",
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_echo_mirror",
+   "card": {
+    "title": "Шёпот в зеркале: мессир, всё готово к балу",
+    "type": "echo"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "devil"
+  },
+  {
+   "id": "clue.c4_beret",
+   "card": {
+    "title": "Чёрный бархатный берет и длинный плащ на вешалке",
+    "type": "object",
+    "desc": "На вешалке чёрный бархатный берет и длинный плащ.",
+    "where": "прихожая"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_cat",
+   "card": {
+    "title": "Тень огромного кота на обоях, а кота нет",
+    "type": "object",
+    "desc": "На обоях тень огромного кота. Самого кота нигде нет.",
+    "where": "прихожая"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0191"
+   ]
+  },
+  {
+   "id": "clue.c4_primus",
+   "card": {
+    "title": "Тёплый примус на табурете",
+    "type": "object",
+    "desc": "Примус на табурете ещё тёплый. Пахнет керосином.",
+    "where": "прихожая"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_neighbour",
+   "card": {
+    "title": "Соседка за дверью: из той квартиры пропадают жильцы",
+    "type": "sound"
+   },
+   "location": "loc-d",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.era",
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0191"
+   ]
+  },
+  {
+   "id": "clue.c4_chess",
+   "card": {
+    "title": "Неоконченная шахматная партия, фигуры двигаются сами",
+    "type": "object",
+    "desc": "Неоконченная партия. Фигуры будто сами переставляются, когда отворачиваешься.",
+    "where": "гостиная"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_globe",
+   "card": {
+    "title": "Светящийся глобус, на нём видно, где горит",
+    "type": "object",
+    "desc": "Глобус светится изнутри. Если приглядеться, на нём видно, как где-то горит дом.",
+    "where": "гостиная"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_cream",
+   "card": {
+    "title": "Банка золотистого крема, пахнет болотной травой",
+    "type": "object",
+    "desc": "Банка золотистого крема. Пахнет болотной травой.",
+    "where": "гостиная"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love",
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0228"
+   ]
+  },
+  {
+   "id": "clue.c4_brooch",
+   "card": {
+    "title": "Золотая подкова с тёмными камнями: подарок за ночь на балу",
+    "type": "object",
+    "desc": "Золотая подкова с тёмными камнями. Подарок за ночь на балу.",
+    "where": "гостиная"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.love"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_poet_note",
+   "card": {
+    "title": "Тетрадь соседа: поэт больше не будет писать стихов",
+    "type": "object",
+    "desc": "Стакан воды, огрызок карандаша, тетрадь.",
+    "where": "палата"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0178"
+   ]
+  },
+  {
+   "id": "clue.c4_room118",
+   "card": {
+    "title": "Палата № 118",
+    "type": "text",
+    "where": "палата"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "clinic",
+   "redHerringFor": [
+    "w0178",
+    "w0124"
+   ]
+  },
+  {
+   "id": "clue.c4_scratch",
+   "card": {
+    "title": "Процарапано на стене палаты: ему обещан не свет, а покой",
+    "type": "text",
+    "desc": "Процарапано на стене: ему обещан не свет, а покой",
+    "where": "палата"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_nurse",
+   "card": {
+    "title": "Сестра за дверью: полнолуние, пропала связка ключей",
+    "type": "sound"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_balcony",
+   "card": {
+    "title": "Общий балкон: ночью кто-то ходит к соседям",
+    "type": "object",
+    "desc": "Общий балкон вдоль палат. По нему ночью кто-то ходит к соседям: на перилах следы рук.",
+    "where": "палата"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_echo_balcony",
+   "card": {
+    "title": "Отзвук на балконе: он сам пришёл сюда, роман сжёг, её прогнал",
+    "type": "echo"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate",
+    "slot.love",
+    "slot.work"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "clinic"
+  },
+  {
+   "id": "clue.c4_pages",
+   "card": {
+    "title": "Листки на балконе: тот же сюжет о прокураторе, по памяти",
+    "type": "object",
+    "desc": "На полу шапочка и листки, исписанные карандашом.",
+    "where": "общий балкон"
+   },
+   "location": "loc-e",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.work"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_sword",
+   "card": {
+    "title": "Чёрный плащ и длинная шпага на крыше",
+    "type": "object",
+    "desc": "Складной табурет, на нём чёрный плащ. Рядом прислонена длинная шпага.",
+    "where": "крыша над городом"
+   },
+   "location": "loc-f",
+   "group": "intent",
+   "profileSlots": [
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c4_echo_roof",
+   "card": {
+    "title": "Отзвук на крыше: света он не получит, только покой, и она пойдёт с ним",
+    "type": "echo"
+   },
+   "location": "loc-f",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate",
+    "slot.love"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "fate"
+  },
+  {
+   "id": "clue.c4_sundial",
+   "card": {
+    "title": "Солнечные часы на крыше: последний час дня",
+    "type": "object",
+    "desc": "Солнечные часы на постаменте. Тень показывает последний час дня.",
+    "where": "крыша над городом"
+   },
+   "location": "loc-f",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "phases": [
+    "morning",
+    "day"
+   ],
+   "phaseText": "Без солнца часы молчат: тени нет. Их последний час виден утром и днём."
+  },
+  {
+   "id": "clue.c4_scrap_prize",
+   "card": {
+    "title": "Клочок: «жестянка у печки; сколько тысяч выпало по облигации»",
+    "type": "text",
+    "desc": "Под столом на веранде клочок бумаги, придавленный ножкой стула.",
+    "where": "веранда ресторана"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [],
+   "provenance": "fiction_consistent",
+   "sourceRef": "invented",
+   "chain": true
+  },
+  {
+   "id": "clue.c4_receipt",
+   "card": {
+    "title": "Расписка домовладельца: полуподвал оплачен на год вперёд",
+    "type": "object",
+    "desc": "Расписка домовладельца: полуподвал из двух комнат сдан жильцу, плата внесена вперёд за год. Ниже чужой рукой: жалоба соседа, будто жилец хранит…",
+    "where": "у печки"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.obstacle",
+    "slot.occupation"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "chain": true
+  },
+  {
+   "id": "clue.c4_scrap_peace",
+   "card": {
+    "title": "Клочок: «шкатулка в большой квартире; слово, процарапанное на стене палаты последним»",
+    "type": "text",
+    "desc": "У рельсов клочок бумаги, мокрый от масла.",
+    "where": "трамвайные пути"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [],
+   "provenance": "fiction_consistent",
+   "sourceRef": "invented",
+   "chain": true
+  },
+  {
+   "id": "clue.c4_whole",
+   "card": {
+    "title": "Целая рукопись того самого романа, нетронутая огнём",
+    "type": "object",
+    "desc": "Пачка машинописи, перевязанная бечёвкой: тот самый роман о прокураторе, целый, ни одного обгорелого края, хотя в печке он горел. На бечёвке тот же…",
+    "where": "гостиная"
+   },
+   "location": "loc-d",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.work",
+    "slot.helper"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "chain": true
+  }
+ ],
+ "observations": [
+  {
+   "id": "obs.writer",
+   "card": {
+    "title": "Хозяин этого мира бывший историк, который написал роман",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.occupation",
+    "slot.work"
+   ]
+  },
+  {
+   "id": "obs.novel",
+   "card": {
+    "title": "Его роман о прокураторе Иудеи и бродячем философе",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.work"
+   ]
+  },
+  {
+   "id": "obs.critics",
+   "card": {
+    "title": "Критики и редакции травят его за этот роман",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.obstacle"
+   ]
+  },
+  {
+   "id": "obs.beloved",
+   "card": {
+    "title": "Его тайно любит женщина, которая носит жёлтые цветы",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.love"
+   ]
+  },
+  {
+   "id": "obs.devil",
+   "card": {
+    "title": "В городе хозяйничает нечистая сила со свитой",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.helper"
+   ]
+  },
+  {
+   "id": "obs.clinic",
+   "card": {
+    "title": "Он сжёг роман и сам ушёл в клинику",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.fate"
+   ]
+  }
+ ]
+}

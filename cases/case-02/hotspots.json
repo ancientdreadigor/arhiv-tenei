@@ -1,0 +1,1242 @@
+{
+ "schemaVersion": 2,
+ "hotspots": [
+  {
+   "id": "hs.0001",
+   "node": "a.center",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.33,
+     0.16,
+     0.18,
+     0.36
+    ]
+   },
+   "onClick": {
+    "inspect": "o.icon"
+   }
+  },
+  {
+   "id": "hs.0002",
+   "node": "a.center",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.77,
+     0.25,
+     0.11,
+     0.3
+    ]
+   },
+   "onClick": {
+    "inspect": "o.window_a"
+   },
+   "echo": {
+    "audio": "audio.echo_window",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "Окно затянуто морозными узорами."
+  },
+  {
+   "id": "hs.0003",
+   "node": "a.center",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.54,
+     0.55,
+     0.32,
+     0.37
+    ]
+   },
+   "onClick": {
+    "inspect": "o.table"
+   }
+  },
+  {
+   "id": "hs.0004",
+   "node": "a.center",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.3,
+     0.56,
+     0.2,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.bench"
+   }
+  },
+  {
+   "id": "hs.0005",
+   "node": "a.center",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.24,
+     0.07,
+     0.1,
+     0.12
+    ]
+   },
+   "onClick": {
+    "inspect": "o.lamp"
+   }
+  },
+  {
+   "id": "hs.0006",
+   "node": "a.oven",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.5,
+     0.5,
+     0.21,
+     0.35
+    ]
+   },
+   "onClick": {
+    "inspect": "o.damper"
+   }
+  },
+  {
+   "id": "hs.0007",
+   "node": "a.oven",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.28,
+     0.44,
+     0.21,
+     0.54
+    ]
+   },
+   "onClick": {
+    "inspect": "o.poker"
+   }
+  },
+  {
+   "id": "hs.0008",
+   "node": "a.oven",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.73,
+     0.12,
+     0.17,
+     0.14
+    ]
+   },
+   "onClick": {
+    "inspect": "o.oven_shelf"
+   }
+  },
+  {
+   "id": "hs.0009",
+   "node": "a.oven",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.2,
+     0.13,
+     0.24,
+     0.24
+    ]
+   },
+   "onClick": {
+    "inspect": "o.stove_top"
+   }
+  },
+  {
+   "id": "hs.0010",
+   "node": "a.oven",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.44,
+     0.02,
+     0.31,
+     0.21
+    ]
+   },
+   "onClick": {
+    "inspect": "o.pots"
+   }
+  },
+  {
+   "id": "hs.0011",
+   "node": "a.oven",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.15,
+     0.38,
+     0.13,
+     0.55
+    ]
+   },
+   "onClick": {
+    "inspect": "o.shovel"
+   }
+  },
+  {
+   "id": "hs.0012",
+   "node": "a.chest",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.12,
+     0.5,
+     0.48,
+     0.47
+    ]
+   },
+   "onClick": {
+    "inspect": "o.chest"
+   }
+  },
+  {
+   "id": "hs.0013",
+   "node": "a.chest",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.73,
+     0.1,
+     0.14,
+     0.55
+    ]
+   },
+   "onClick": {
+    "inspect": "o.beads"
+   }
+  },
+  {
+   "id": "hs.0014",
+   "node": "a.chest",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.11,
+     0.03,
+     0.22,
+     0.4
+    ]
+   },
+   "onClick": {
+    "inspect": "o.moon_window"
+   }
+  },
+  {
+   "id": "hs.0015",
+   "node": "a.chest",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.5,
+     0.02,
+     0.23,
+     0.48
+    ]
+   },
+   "onClick": {
+    "inspect": "o.icon2"
+   }
+  },
+  {
+   "id": "hs.0016",
+   "node": "a.sacks",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.03,
+     0.03,
+     0.26,
+     0.42
+    ]
+   },
+   "onClick": {
+    "inspect": "o.coat"
+   }
+  },
+  {
+   "id": "hs.0017",
+   "node": "a.sacks",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.45,
+     0.14,
+     0.52
+    ]
+   },
+   "onClick": {
+    "inspect": "o.sacks"
+   }
+  },
+  {
+   "id": "hs.0018",
+   "node": "a.sacks",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.555,
+     0.73,
+     0.1,
+     0.13
+    ]
+   },
+   "onClick": {
+    "inspect": "o.small_sack"
+   }
+  },
+  {
+   "id": "hs.0019",
+   "node": "a.sacks",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.26,
+     0.45,
+     0.31,
+     0.25
+    ]
+   },
+   "onClick": {
+    "inspect": "o.sacks"
+   }
+  },
+  {
+   "id": "hs.0020",
+   "node": "a.sacks",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.26,
+     0.72,
+     0.3,
+     0.27
+    ]
+   },
+   "onClick": {
+    "inspect": "o.dark_floor"
+   }
+  },
+  {
+   "id": "hs.0021",
+   "node": "a.sacks",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.25,
+     0.04,
+     0.1,
+     0.18
+    ]
+   },
+   "onClick": {
+    "inspect": "o.hat"
+   }
+  },
+  {
+   "id": "hs.0022",
+   "node": "b.out",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.56,
+     0.3,
+     0.06,
+     0.09
+    ]
+   },
+   "onClick": {
+    "inspect": "o.horseshoe"
+   }
+  },
+  {
+   "id": "hs.0023",
+   "node": "b.out",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.33,
+     0.48,
+     0.06,
+     0.13
+    ]
+   },
+   "onClick": {
+    "inspect": "o.forge_window"
+   }
+  },
+  {
+   "id": "hs.0024",
+   "node": "b.out",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.72,
+     0.62,
+     0.16,
+     0.3
+    ]
+   },
+   "onClick": {
+    "inspect": "o.wheel"
+   }
+  },
+  {
+   "id": "hs.0025",
+   "node": "b.out",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.25,
+     0.8,
+     0.45,
+     0.19
+    ]
+   },
+   "onClick": {
+    "inspect": "o.big_prints"
+   }
+  },
+  {
+   "id": "hs.0026",
+   "node": "b.out",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.18,
+     0.09,
+     0.08,
+     0.12
+    ]
+   },
+   "onClick": {
+    "inspect": "o.moon_b"
+   }
+  },
+  {
+   "id": "hs.0027",
+   "node": "b.forge",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.36,
+     0.47,
+     0.31,
+     0.36
+    ]
+   },
+   "onClick": {
+    "inspect": "o.anvil"
+   }
+  },
+  {
+   "id": "hs.0028",
+   "node": "b.forge",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.15,
+     0.25,
+     0.15,
+     0.3
+    ]
+   },
+   "onClick": {
+    "inspect": "o.forge"
+   }
+  },
+  {
+   "id": "hs.0029",
+   "node": "b.forge",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.78,
+     0.08,
+     0.22,
+     0.17
+    ]
+   },
+   "onClick": {
+    "inspect": "o.forge_shelf"
+   }
+  },
+  {
+   "id": "hs.0030",
+   "node": "b.forge",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.4,
+     0.04,
+     0.37,
+     0.4
+    ]
+   },
+   "onClick": {
+    "inspect": "o.tools"
+   }
+  },
+  {
+   "id": "hs.0031",
+   "node": "b.forge",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.79,
+     0.53,
+     0.21,
+     0.45
+    ]
+   },
+   "onClick": {
+    "inspect": "o.tub"
+   }
+  },
+  {
+   "id": "hs.0032",
+   "node": "b.forge",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.8,
+     0.27,
+     0.19,
+     0.25
+    ]
+   },
+   "onClick": {
+    "inspect": "o.forge_corner"
+   }
+  },
+  {
+   "id": "hs.0033",
+   "node": "b.forge",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.01,
+     0.22,
+     0.13,
+     0.7
+    ]
+   },
+   "onClick": {
+    "inspect": "o.bellows"
+   }
+  },
+  {
+   "id": "hs.0034",
+   "node": "b.wall",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.4,
+     0.08,
+     0.19,
+     0.53
+    ]
+   },
+   "onClick": {
+    "inspect": "o.saints"
+   }
+  },
+  {
+   "id": "hs.0035",
+   "node": "b.wall",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.81,
+     0.23,
+     0.16,
+     0.39
+    ]
+   },
+   "onClick": {
+    "inspect": "o.devil_board"
+   }
+  },
+  {
+   "id": "hs.0036",
+   "node": "b.wall",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.6,
+     0.22,
+     0.18,
+     0.26
+    ]
+   },
+   "onClick": {
+    "inspect": "o.church_sketch"
+   }
+  },
+  {
+   "id": "hs.0037",
+   "node": "b.wall",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.5,
+     0.48,
+     0.42,
+     0.22
+    ]
+   },
+   "onClick": {
+    "inspect": "o.paints"
+   }
+  },
+  {
+   "id": "hs.0038",
+   "node": "b.wall",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.43,
+     0.6,
+     0.08,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.shoe_sketch"
+   }
+  },
+  {
+   "id": "hs.0039",
+   "node": "b.wall",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.18,
+     0.72,
+     0.3,
+     0.25
+    ]
+   },
+   "onClick": {
+    "inspect": "o.sled"
+   }
+  },
+  {
+   "id": "hs.0040",
+   "node": "b.wall",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.66,
+     0.79,
+     0.2,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.rope"
+   }
+  },
+  {
+   "id": "hs.0041",
+   "node": "c.street",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.37,
+     0.14,
+     0.1,
+     0.16
+    ]
+   },
+   "onClick": {
+    "inspect": "o.moon"
+   },
+   "activeWhen": {
+    "not": {
+     "flag": "moon.gone"
+    }
+   }
+  },
+  {
+   "id": "hs.0042",
+   "node": "c.street",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.3,
+     0.05,
+     0.25,
+     0.3
+    ]
+   },
+   "onClick": {
+    "inspect": "o.sky_dark"
+   },
+   "activeWhen": {
+    "flag": "moon.gone"
+   }
+  },
+  {
+   "id": "hs.0043",
+   "node": "c.street",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.13,
+     0.6,
+     0.18,
+     0.11
+    ]
+   },
+   "onClick": {
+    "inspect": "o.windows_left"
+   }
+  },
+  {
+   "id": "hs.0044",
+   "node": "c.street",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.36,
+     0.78,
+     0.28,
+     0.22
+    ]
+   },
+   "onClick": {
+    "inspect": "o.sled_tracks"
+   }
+  },
+  {
+   "id": "hs.0045",
+   "node": "c.window",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.58,
+     0.17,
+     0.22,
+     0.25
+    ]
+   },
+   "onClick": {
+    "inspect": "o.mirror_window"
+   },
+   "echo": {
+    "audio": "audio.echo_mirror",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "За стеклом тепло и светло."
+  },
+  {
+   "id": "hs.0046",
+   "node": "c.window",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.67,
+     0.42,
+     0.13,
+     0.11
+    ]
+   },
+   "onClick": {
+    "inspect": "o.rich_chest"
+   }
+  },
+  {
+   "id": "hs.0047",
+   "node": "c.window",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.38,
+     0.31,
+     0.17
+    ]
+   },
+   "onClick": {
+    "inspect": "o.fence_pots"
+   }
+  },
+  {
+   "id": "hs.0048",
+   "node": "c.window",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.42,
+     0.74,
+     0.44,
+     0.24
+    ]
+   },
+   "onClick": {
+    "inspect": "o.prints_window"
+   }
+  },
+  {
+   "id": "hs.0049",
+   "node": "c.church",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.1,
+     0.06,
+     0.32,
+     0.43
+    ]
+   },
+   "onClick": {
+    "inspect": "o.fresco"
+   }
+  },
+  {
+   "id": "hs.0050",
+   "node": "c.church",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.33,
+     0.5,
+     0.12,
+     0.43
+    ]
+   },
+   "onClick": {
+    "inspect": "o.candles"
+   }
+  },
+  {
+   "id": "hs.0051",
+   "node": "c.church",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.65,
+     0.17,
+     0.11,
+     0.38
+    ]
+   },
+   "onClick": {
+    "inspect": "o.evangelist"
+   }
+  },
+  {
+   "id": "hs.0052",
+   "node": "c.church",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.86,
+     0.28,
+     0.14,
+     0.52
+    ]
+   },
+   "onClick": {
+    "inspect": "o.church_dark"
+   }
+  },
+  {
+   "id": "hs.0053",
+   "node": "c.pond",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.19,
+     0.67,
+     0.28,
+     0.25
+    ]
+   },
+   "onClick": {
+    "inspect": "o.icehole"
+   },
+   "echo": {
+    "audio": "audio.echo_pond",
+    "after": 3,
+    "hold": true
+   }
+  },
+  {
+   "id": "hs.0054",
+   "node": "c.pond",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.47,
+     0.72,
+     0.36,
+     0.24
+    ]
+   },
+   "onClick": {
+    "inspect": "o.pole"
+   }
+  },
+  {
+   "id": "hs.0055",
+   "node": "c.pond",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.0,
+     0.25,
+     0.4
+    ]
+   },
+   "onClick": {
+    "inspect": "o.willow"
+   }
+  },
+  {
+   "id": "hs.0056",
+   "node": "d.door",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.38,
+     0.7,
+     0.28,
+     0.29
+    ]
+   },
+   "onClick": {
+    "inspect": "o.hoofprints"
+   }
+  },
+  {
+   "id": "hs.0057",
+   "node": "d.door",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.55,
+     0.5,
+     0.06,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.window_d"
+   },
+   "echo": {
+    "audio": "audio.echo_patsyuk",
+    "after": 3,
+    "hold": true
+   },
+   "dwell": "За окошком кто-то есть: слышно, как чавкают."
+  },
+  {
+   "id": "hs.0058",
+   "node": "d.door",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.73,
+     0.6,
+     0.09,
+     0.15
+    ]
+   },
+   "onClick": {
+    "inspect": "o.barrel"
+   }
+  },
+  {
+   "id": "hs.0059",
+   "node": "d.table",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.05,
+     0.6,
+     0.29,
+     0.28
+    ]
+   },
+   "onClick": {
+    "inspect": "o.varenyky"
+   }
+  },
+  {
+   "id": "hs.0060",
+   "node": "d.table",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.36,
+     0.03,
+     0.11,
+     0.37
+    ]
+   },
+   "onClick": {
+    "inspect": "o.sack_nail"
+   }
+  },
+  {
+   "id": "hs.0061",
+   "node": "d.table",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.34,
+     0.62,
+     0.18,
+     0.32
+    ]
+   },
+   "onClick": {
+    "inspect": "o.cream"
+   }
+  },
+  {
+   "id": "hs.0062",
+   "node": "d.table",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.74,
+     0.23,
+     0.13,
+     0.21
+    ]
+   },
+   "onClick": {
+    "inspect": "o.stove_d"
+   }
+  },
+  {
+   "id": "hs.0063",
+   "node": "d.table",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.72,
+     0.65,
+     0.28,
+     0.35
+    ]
+   },
+   "onClick": {
+    "inspect": "o.tub_d"
+   }
+  },
+  {
+   "id": "hs.0064",
+   "node": "d.table",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.24,
+     0.46,
+     0.33,
+     0.14
+    ]
+   },
+   "onClick": {
+    "inspect": "o.bench_d"
+   }
+  },
+  {
+   "id": "hs.0065",
+   "node": "e.road",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.16,
+     0.23,
+     0.11,
+     0.65
+    ]
+   },
+   "onClick": {
+    "inspect": "o.verst"
+   }
+  },
+  {
+   "id": "hs.0066",
+   "node": "e.road",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.62,
+     0.57,
+     0.2,
+     0.11
+    ]
+   },
+   "onClick": {
+    "inspect": "o.city_glow"
+   }
+  },
+  {
+   "id": "hs.0067",
+   "node": "e.road",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.4,
+     0.72,
+     0.3,
+     0.28
+    ]
+   },
+   "onClick": {
+    "inspect": "o.road_tracks"
+   }
+  },
+  {
+   "id": "hs.0068",
+   "node": "e.palace",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.43,
+     0.66,
+     0.19,
+     0.32
+    ]
+   },
+   "onClick": {
+    "inspect": "o.shoes"
+   }
+  },
+  {
+   "id": "hs.0069",
+   "node": "e.palace",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.0,
+     0.3,
+     0.7
+    ]
+   },
+   "onClick": {
+    "inspect": "o.mirrors"
+   },
+   "echo": {
+    "audio": "audio.echo_court",
+    "after": 2,
+    "hold": true
+   },
+   "dwell": "В зеркалах дрожат огоньки свечей."
+  },
+  {
+   "id": "hs.0070",
+   "node": "e.palace",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.72,
+     0.47,
+     0.25,
+     0.45
+    ]
+   },
+   "onClick": {
+    "inspect": "o.fur"
+   }
+  },
+  {
+   "id": "hs.0071",
+   "node": "e.palace",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.6,
+     0.0,
+     0.17,
+     0.33
+    ]
+   },
+   "onClick": {
+    "inspect": "o.chandelier"
+   }
+  },
+  {
+   "id": "hs.0072",
+   "node": "c.church",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.55,
+     0.64,
+     0.14,
+     0.18
+    ]
+   },
+   "onClick": {
+    "inspect": "o.church_scrap"
+   }
+  },
+  {
+   "id": "hs.0073",
+   "node": "b.forge",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.31,
+     0.77,
+     0.19,
+     0.21
+    ]
+   },
+   "onClick": {
+    "inspect": "o.casket"
+   }
+  },
+  {
+   "id": "hs.0074",
+   "node": "a.oven",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.08,
+     0.12,
+     0.28
+    ]
+   },
+   "onClick": {
+    "inspect": "o.oven_scrap"
+   }
+  },
+  {
+   "id": "hs.0075",
+   "node": "d.table",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.55,
+     0.79,
+     0.21,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.trunk"
+   }
+  }
+ ]
+}

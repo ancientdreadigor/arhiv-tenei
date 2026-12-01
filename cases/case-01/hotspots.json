@@ -1,0 +1,1456 @@
+{
+ "schemaVersion": 2,
+ "hotspots": [
+  {
+   "id": "hs.0001",
+   "node": "a.center",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.1,
+     0.0,
+     0.58,
+     0.25
+    ]
+   },
+   "onClick": {
+    "inspect": "o.ceiling"
+   },
+   "dwell": "Потолок совсем близко."
+  },
+  {
+   "id": "hs.0002",
+   "node": "a.center",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.05,
+     0.1,
+     0.33
+    ]
+   },
+   "onClick": {
+    "inspect": "o.wallpaper"
+   }
+  },
+  {
+   "id": "hs.0003",
+   "node": "a.center",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.36,
+     0.55,
+     0.62
+    ]
+   },
+   "onClick": {
+    "go": "a.sofa"
+   }
+  },
+  {
+   "id": "hs.0004",
+   "node": "a.center",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.47,
+     0.33,
+     0.2,
+     0.36
+    ]
+   },
+   "onClick": {
+    "go": "a.table"
+   }
+  },
+  {
+   "id": "hs.0005",
+   "node": "a.center",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.78,
+     0.03,
+     0.18,
+     0.4
+    ]
+   },
+   "onClick": {
+    "go": "a.window"
+   }
+  },
+  {
+   "id": "hs.0006",
+   "node": "a.center",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.8,
+     0.44,
+     0.2,
+     0.56
+    ]
+   },
+   "onClick": {
+    "inspect": "o.chairs"
+   }
+  },
+  {
+   "id": "hs.0007",
+   "node": "a.center",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.56,
+     0.74,
+     0.24,
+     0.24
+    ]
+   },
+   "onClick": {
+    "inspect": "o.floor"
+   }
+  },
+  {
+   "id": "hs.0008",
+   "node": "a.table",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.765,
+     0.03,
+     0.22,
+     0.3
+    ]
+   },
+   "onClick": {
+    "inspect": "o.wallpaper"
+   },
+   "dwell": "Обои здесь совсем отстали."
+  },
+  {
+   "id": "hs.0009",
+   "node": "a.table",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.18,
+     0.37,
+     0.165,
+     0.15
+    ]
+   },
+   "onClick": {
+    "inspect": "o.notebooks"
+   }
+  },
+  {
+   "id": "hs.0010",
+   "node": "a.table",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.345,
+     0.25,
+     0.155,
+     0.21
+    ]
+   },
+   "onClick": {
+    "inspect": "o.books"
+   }
+  },
+  {
+   "id": "hs.0011",
+   "node": "a.table",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.15,
+     0.53,
+     0.095,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.letter"
+   }
+  },
+  {
+   "id": "hs.0012",
+   "node": "a.table",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.245,
+     0.51,
+     0.29,
+     0.17
+    ]
+   },
+   "onClick": {
+    "inspect": "o.lecture_notes"
+   }
+  },
+  {
+   "id": "hs.0013",
+   "node": "a.table",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.48,
+     0.46,
+     0.095,
+     0.075
+    ]
+   },
+   "onClick": {
+    "inspect": "o.scraps"
+   },
+   "dwell": "Бумажки, клочки."
+  },
+  {
+   "id": "hs.0014",
+   "node": "a.table",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.54,
+     0.53,
+     0.07,
+     0.13
+    ]
+   },
+   "onClick": {
+    "inspect": "o.inkwell"
+   }
+  },
+  {
+   "id": "hs.0015",
+   "node": "a.table",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.62,
+     0.34,
+     0.24,
+     0.27
+    ]
+   },
+   "onClick": {
+    "inspect": "o.teapot"
+   }
+  },
+  {
+   "id": "hs.0016",
+   "node": "a.table",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.65,
+     0.61,
+     0.3,
+     0.19
+    ]
+   },
+   "onClick": {
+    "inspect": "o.newspaper"
+   }
+  },
+  {
+   "id": "hs.0017",
+   "node": "a.table",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.45,
+     0.79,
+     0.31,
+     0.21
+    ]
+   },
+   "onClick": {
+    "inspect": "o.drawer"
+   }
+  },
+  {
+   "id": "hs.0018",
+   "node": "a.sofa",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.2,
+     0.27,
+     0.31,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.pillow"
+   }
+  },
+  {
+   "id": "hs.0019",
+   "node": "a.sofa",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.5,
+     0.22,
+     0.4,
+     0.47
+    ]
+   },
+   "onClick": {
+    "inspect": "o.coat"
+   }
+  },
+  {
+   "id": "hs.0020",
+   "node": "a.sofa",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.1,
+     0.7,
+     0.82,
+     0.13
+    ]
+   },
+   "onClick": {
+    "inspect": "o.under_sofa"
+   },
+   "dwell": "Внизу темно."
+  },
+  {
+   "id": "hs.0021",
+   "node": "a.sofa",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.05,
+     0.4,
+     0.95,
+     0.3
+    ]
+   },
+   "onClick": {
+    "inspect": "o.sofa"
+   },
+   "echo": {
+    "audio": "audio.echo_sofa",
+    "after": 3,
+    "hold": true
+   }
+  },
+  {
+   "id": "hs.0022",
+   "node": "a.sofa",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.0,
+     0.33,
+     0.35
+    ]
+   },
+   "onClick": {
+    "inspect": "o.wallpaper"
+   }
+  },
+  {
+   "id": "hs.0085",
+   "node": "a.window",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.38,
+     0.55,
+     0.42,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.window_frame"
+   },
+   "dwell": "Рама рассохлась."
+  },
+  {
+   "id": "hs.0023",
+   "node": "a.window",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.39,
+     0.0,
+     0.39,
+     0.62
+    ]
+   },
+   "onClick": {
+    "inspect": "o.view"
+   }
+  },
+  {
+   "id": "hs.0024",
+   "node": "a.window",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.33,
+     0.7,
+     0.38,
+     0.13
+    ]
+   },
+   "onClick": {
+    "inspect": "o.coins"
+   }
+  },
+  {
+   "id": "hs.0025",
+   "node": "a.window",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.62,
+     0.79,
+     0.05,
+     0.06
+    ]
+   },
+   "onClick": {
+    "inspect": "o.fly"
+   }
+  },
+  {
+   "id": "hs.0026",
+   "node": "a.window",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.0,
+     0.29,
+     0.95
+    ]
+   },
+   "onClick": {
+    "inspect": "o.wallpaper"
+   }
+  },
+  {
+   "id": "hs.0027",
+   "node": "a.door",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.16,
+     0.21,
+     0.13,
+     0.36
+    ]
+   },
+   "onClick": {
+    "inspect": "o.calendar"
+   },
+   "dwell": "Лист у двери."
+  },
+  {
+   "id": "hs.0028",
+   "node": "a.door",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.8,
+     0.19,
+     0.1,
+     0.21
+    ]
+   },
+   "onClick": {
+    "inspect": "o.litho"
+   }
+  },
+  {
+   "id": "hs.0029",
+   "node": "a.door",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.4,
+     0.21,
+     0.28,
+     0.67
+    ]
+   },
+   "onClick": {
+    "go": "b.top"
+   }
+  },
+  {
+   "id": "hs.0030",
+   "node": "a.door",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.0,
+     0.15,
+     0.9
+    ]
+   },
+   "onClick": {
+    "inspect": "o.wallpaper"
+   }
+  },
+  {
+   "id": "hs.0031",
+   "node": "b.top",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.36,
+     0.05,
+     0.15,
+     0.44
+    ]
+   },
+   "onClick": {
+    "inspect": "o.stair_window"
+   }
+  },
+  {
+   "id": "hs.0032",
+   "node": "b.top",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.64,
+     0.14,
+     0.16,
+     0.6
+    ]
+   },
+   "onClick": {
+    "go": "a.door"
+   }
+  },
+  {
+   "id": "hs.0033",
+   "node": "b.top",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.81,
+     0.66,
+     0.13,
+     0.23
+    ]
+   },
+   "onClick": {
+    "inspect": "o.bucket"
+   }
+  },
+  {
+   "id": "hs.0034",
+   "node": "b.top",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.55,
+     0.42,
+     0.45
+    ]
+   },
+   "onClick": {
+    "go": "b.kitchen"
+   }
+  },
+  {
+   "id": "hs.0035",
+   "node": "b.kitchen",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.548,
+     0.585,
+     0.06,
+     0.21
+    ]
+   },
+   "onClick": {
+    "inspect": "o.axe_kitchen"
+   }
+  },
+  {
+   "id": "hs.0036",
+   "node": "b.kitchen",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.6,
+     0.66,
+     0.07,
+     0.17
+    ]
+   },
+   "onClick": {
+    "inspect": "o.cat"
+   }
+  },
+  {
+   "id": "hs.0037",
+   "node": "b.kitchen",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.55,
+     0.03,
+     0.22,
+     0.84
+    ]
+   },
+   "onClick": {
+    "inspect": "o.kitchen"
+   }
+  },
+  {
+   "id": "hs.0038",
+   "node": "b.kitchen",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.64,
+     0.36,
+     0.36
+    ]
+   },
+   "onClick": {
+    "go": "b.gate"
+   }
+  },
+  {
+   "id": "hs.0039",
+   "node": "b.gate",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.36,
+     0.14,
+     0.31,
+     0.62
+    ]
+   },
+   "onClick": {
+    "go": "d.gates"
+   }
+  },
+  {
+   "id": "hs.0040",
+   "node": "b.gate",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.62,
+     0.43,
+     0.38
+    ]
+   },
+   "onClick": {
+    "go": "b.kitchen"
+   }
+  },
+  {
+   "id": "hs.0041",
+   "node": "b.gate",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.68,
+     0.05,
+     0.15,
+     0.92
+    ]
+   },
+   "onClick": {
+    "inspect": "o.gate_leaf"
+   }
+  },
+  {
+   "id": "hs.0042",
+   "node": "c.mid",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.44,
+     0.3,
+     0.07,
+     0.07
+    ]
+   },
+   "onClick": {
+    "inspect": "o.geranium"
+   }
+  },
+  {
+   "id": "hs.0043",
+   "node": "c.mid",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.03,
+     0.36,
+     0.95,
+     0.38
+    ]
+   },
+   "onClick": {
+    "inspect": "o.laundry"
+   }
+  },
+  {
+   "id": "hs.0044",
+   "node": "c.mid",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.1,
+     0.85,
+     0.8,
+     0.15
+    ]
+   },
+   "onClick": {
+    "inspect": "o.yard_floor"
+   }
+  },
+  {
+   "id": "hs.0045",
+   "node": "c.lodge",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.28,
+     0.57,
+     0.14,
+     0.16
+    ]
+   },
+   "onClick": {
+    "inspect": "o.axe_lodge"
+   }
+  },
+  {
+   "id": "hs.0046",
+   "node": "c.lodge",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.27,
+     0.0,
+     0.22,
+     0.83
+    ]
+   },
+   "onClick": {
+    "inspect": "o.lodge"
+   }
+  },
+  {
+   "id": "hs.0047",
+   "node": "c.lodge",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.6,
+     0.18,
+     0.22,
+     0.75
+    ]
+   },
+   "onClick": {
+    "inspect": "o.broom"
+   }
+  },
+  {
+   "id": "hs.0048",
+   "node": "c.wood",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.13,
+     0.32,
+     0.4,
+     0.58
+    ]
+   },
+   "onClick": {
+    "inspect": "o.logs"
+   }
+  },
+  {
+   "id": "hs.0049",
+   "node": "c.wood",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.53,
+     0.38,
+     0.17,
+     0.39
+    ]
+   },
+   "onClick": {
+    "inspect": "o.barrel"
+   }
+  },
+  {
+   "id": "hs.0050",
+   "node": "d.gates",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.25,
+     0.0,
+     0.26,
+     0.62
+    ]
+   },
+   "onClick": {
+    "inspect": "o.heat"
+   }
+  },
+  {
+   "id": "hs.0051",
+   "node": "d.gates",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.53,
+     0.0,
+     0.25,
+     0.6
+    ]
+   },
+   "onClick": {
+    "inspect": "o.scaffold"
+   }
+  },
+  {
+   "id": "hs.0052",
+   "node": "d.gates",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.73,
+     0.68,
+     0.27,
+     0.32
+    ]
+   },
+   "onClick": {
+    "inspect": "o.lime"
+   }
+  },
+  {
+   "id": "hs.0053",
+   "node": "d.gates",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.51,
+     0.57,
+     0.22,
+     0.26
+    ]
+   },
+   "onClick": {
+    "inspect": "o.cart"
+   }
+  },
+  {
+   "id": "hs.0054",
+   "node": "d.gates",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.0,
+     0.14,
+     1.0
+    ]
+   },
+   "onClick": {
+    "go": "b.gate"
+   }
+  },
+  {
+   "id": "hs.0055",
+   "node": "d.cross",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.395,
+     0.1,
+     0.2,
+     0.11
+    ]
+   },
+   "onClick": {
+    "inspect": "o.signs"
+   }
+  },
+  {
+   "id": "hs.0056",
+   "node": "d.cross",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.23,
+     0.24,
+     0.16,
+     0.09
+    ]
+   },
+   "onClick": {
+    "inspect": "o.signs"
+   }
+  },
+  {
+   "id": "hs.0057",
+   "node": "d.cross",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.775,
+     0.2,
+     0.1,
+     0.1
+    ]
+   },
+   "onClick": {
+    "inspect": "o.signs"
+   }
+  },
+  {
+   "id": "hs.0058",
+   "node": "d.cross",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.46,
+     0.23,
+     0.085,
+     0.33
+    ]
+   },
+   "onClick": {
+    "go": "f.hall"
+   }
+  },
+  {
+   "id": "hs.0059",
+   "node": "d.cross",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.28,
+     0.37,
+     0.07,
+     0.24
+    ]
+   },
+   "onClick": {
+    "inspect": "o.basement"
+   }
+  },
+  {
+   "id": "hs.0060",
+   "node": "d.cross",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.6,
+     0.24,
+     0.13,
+     0.25
+    ]
+   },
+   "onClick": {
+    "inspect": "o.tavern_window"
+   }
+  },
+  {
+   "id": "hs.0061",
+   "node": "d.cross",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.04,
+     0.45,
+     0.08,
+     0.15
+    ]
+   },
+   "onClick": {
+    "inspect": "o.passers"
+   }
+  },
+  {
+   "id": "hs.0062",
+   "node": "d.stalls",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.58,
+     0.0,
+     0.32,
+     0.62
+    ]
+   },
+   "onClick": {
+    "inspect": "o.square"
+   }
+  },
+  {
+   "id": "hs.0063",
+   "node": "d.stalls",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.23,
+     0.79,
+     0.16,
+     0.08
+    ]
+   },
+   "onClick": {
+    "inspect": "o.price_tag"
+   },
+   "echo": {
+    "audio": "audio.echo_stall",
+    "after": 3,
+    "hold": true
+   }
+  },
+  {
+   "id": "hs.0064",
+   "node": "d.stalls",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.22,
+     0.58,
+     0.17,
+     0.21
+    ]
+   },
+   "onClick": {
+    "inspect": "o.prints_stall"
+   }
+  },
+  {
+   "id": "hs.0065",
+   "node": "d.stalls",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.66,
+     0.62,
+     0.3,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.passers"
+   }
+  },
+  {
+   "id": "hs.0066",
+   "node": "e.quay",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.565,
+     0.38,
+     0.08,
+     0.25
+    ]
+   },
+   "onClick": {
+    "go": "e.court"
+   }
+  },
+  {
+   "id": "hs.0067",
+   "node": "e.quay",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.27,
+     0.0,
+     0.73,
+     0.62
+    ]
+   },
+   "onClick": {
+    "inspect": "o.big_house"
+   }
+  },
+  {
+   "id": "hs.0068",
+   "node": "e.quay",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.15,
+     0.62,
+     0.3,
+     0.24
+    ]
+   },
+   "onClick": {
+    "inspect": "o.barge"
+   }
+  },
+  {
+   "id": "hs.0069",
+   "node": "e.court",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.83,
+     0.25,
+     0.13,
+     0.63
+    ]
+   },
+   "onClick": {
+    "go": "e.stairs"
+   }
+  },
+  {
+   "id": "hs.0070",
+   "node": "e.court",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.13,
+     0.05,
+     0.62,
+     0.6
+    ]
+   },
+   "onClick": {
+    "inspect": "o.court"
+   }
+  },
+  {
+   "id": "hs.0071",
+   "node": "e.court",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.64,
+     0.62,
+     0.17,
+     0.26
+    ]
+   },
+   "onClick": {
+    "inspect": "o.barrels"
+   }
+  },
+  {
+   "id": "hs.0072",
+   "node": "e.stairs",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.355,
+     0.69,
+     0.1,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.paint"
+   }
+  },
+  {
+   "id": "hs.0073",
+   "node": "e.stairs",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.27,
+     0.03,
+     0.14,
+     0.75
+    ]
+   },
+   "onClick": {
+    "inspect": "o.paint"
+   }
+  },
+  {
+   "id": "hs.0074",
+   "node": "e.stairs",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.53,
+     0.2,
+     0.36,
+     0.8
+    ]
+   },
+   "onClick": {
+    "inspect": "o.stairs_right"
+   }
+  },
+  {
+   "id": "hs.0075",
+   "node": "e.landing",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.07,
+     0.21,
+     0.07,
+     0.46
+    ]
+   },
+   "onClick": {
+    "inspect": "o.bell"
+   },
+   "dwell": "Шнурок колокольчика."
+  },
+  {
+   "id": "hs.0076",
+   "node": "e.landing",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.18,
+     0.03,
+     0.22,
+     0.95
+    ]
+   },
+   "onClick": {
+    "inspect": "o.lender_door"
+   },
+   "echo": {
+    "audio": "audio.echo_keys",
+    "after": 3,
+    "hold": true
+   }
+  },
+  {
+   "id": "hs.0077",
+   "node": "e.landing",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.68,
+     0.07,
+     0.22,
+     0.88
+    ]
+   },
+   "onClick": {
+    "inspect": "o.empty_flat"
+   }
+  },
+  {
+   "id": "hs.0078",
+   "node": "f.hall",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.72,
+     0.12,
+     0.11,
+     0.6
+    ]
+   },
+   "onClick": {
+    "go": "f.booth"
+   }
+  },
+  {
+   "id": "hs.0079",
+   "node": "f.hall",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.47,
+     0.3,
+     0.17,
+     0.26
+    ]
+   },
+   "onClick": {
+    "inspect": "o.figures"
+   }
+  },
+  {
+   "id": "hs.0080",
+   "node": "f.hall",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.13,
+     0.3,
+     0.1,
+     0.22
+    ]
+   },
+   "onClick": {
+    "inspect": "o.samovar"
+   }
+  },
+  {
+   "id": "hs.0081",
+   "node": "f.hall",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.1,
+     0.53,
+     0.58,
+     0.45
+    ]
+   },
+   "onClick": {
+    "inspect": "o.billiard"
+   }
+  },
+  {
+   "id": "hs.0082",
+   "node": "f.booth",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.0,
+     0.69,
+     0.25,
+     0.31
+    ]
+   },
+   "onClick": {
+    "inspect": "o.old_papers_f"
+   }
+  },
+  {
+   "id": "hs.0083",
+   "node": "f.booth",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.19,
+     0.46,
+     0.52,
+     0.54
+    ]
+   },
+   "onClick": {
+    "inspect": "o.booth_table"
+   },
+   "echo": {
+    "audio": "audio.echo_partition",
+    "after": 3,
+    "hold": true
+   }
+  },
+  {
+   "id": "hs.0084",
+   "node": "f.booth",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.72,
+     0.0,
+     0.28,
+     1.0
+    ]
+   },
+   "onClick": {
+    "inspect": "o.partition"
+   }
+  },
+  {
+   "id": "hs.0086",
+   "node": "f.booth",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.62,
+     0.62,
+     0.12,
+     0.16
+    ]
+   },
+   "onClick": {
+    "inspect": "o.booth_scrap"
+   }
+  },
+  {
+   "id": "hs.0087",
+   "node": "e.landing",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.45,
+     0.62,
+     0.13,
+     0.18
+    ]
+   },
+   "onClick": {
+    "inspect": "o.strongbox"
+   }
+  },
+  {
+   "id": "hs.0088",
+   "node": "c.wood",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.435,
+     0.57,
+     0.07,
+     0.08
+    ]
+   },
+   "onClick": {
+    "inspect": "o.wood_scrap"
+   }
+  },
+  {
+   "id": "hs.0089",
+   "node": "b.kitchen",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0.34,
+     0.5,
+     0.12,
+     0.2
+    ]
+   },
+   "onClick": {
+    "inspect": "o.tinbox"
+   }
+  }
+ ]
+}

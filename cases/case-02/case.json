@@ -1,0 +1,120 @@
+{
+ "schemaVersion": 2,
+ "id": "case-02",
+ "series": "Архив теней",
+ "number": 2,
+ "title": "Морозная ночь",
+ "ageRating": "16+",
+ "notice": "Это место из классического литературного произведения. Часть деталей придумана для игры, но не противоречит ни книге, ни истории. Всё раскроется после вашего ответа.",
+ "ageNotice": "16+. Нечистая сила, суеверия, грубоватый деревенский юмор. Сцен насилия нет.",
+ "frame": "Ещё одна папка в «Архиве теней» лишилась подписи. Внутри слепок зимней ночи: снег, огни в окнах, чьи-то голоса. Войдите, осмотритесь и восстановите подпись: какое это произведение и чей это мир.",
+ "startNode": "a.center",
+ "startTime": 1020,
+ "endTime": 1430,
+ "realSecPerGameMin": 12,
+ "timeCost": {
+  "move": 1,
+  "location": 5,
+  "read": 3,
+  "inspect": 1,
+  "wait": 30
+ },
+ "answerSalt": "c02-7b3e19a4c6",
+ "answerHash": "sha256:0052fb3ae014c19f403a2948eadc0527434af5b41f396f111a9aacea9a9a1322",
+ "workHash": "sha256:13c5923bcf715df55ddc361875e5ae8cea247f9a046c0839b7bddcca34a6b0cf",
+ "debrief": "debrief.enc",
+ "files": [
+  "locations",
+  "hotspots",
+  "items",
+  "documents",
+  "audio",
+  "presences",
+  "clues",
+  "combos",
+  "profile",
+  "events",
+  "hints",
+  "finale",
+  "chains"
+ ],
+ "theme": {
+  "id": "winter",
+  "pocket": "Торба",
+  "board": "Доска",
+  "journal": "Журнал",
+  "think": "Подумать",
+  "look": "Осмотреть",
+  "transition": "snow",
+  "music": {
+   "inside": "wn-hut",
+   "outside": "wn-night"
+  },
+  "art": "folk night: blue snow, warm windows, red embroidery, woodcut and carved wood",
+  "vars": {
+   "--acc": "#b3352b",
+   "--acc-glow": "rgba(235,90,60,.7)",
+   "--acc2": "#e7dcc2",
+   "--frame": "#5a3b22",
+   "--paper": "#e6dcc6",
+   "--hud-bg": "rgba(240,230,208,.92)",
+   "--hud-ink": "#3a1a10",
+   "--btn-face": "#f1e6cc",
+   "--btn-ink": "#7a1c14"
+  },
+  "card": {
+   "kind": "lubok",
+   "label": "Лубок",
+   "vars": {
+    "board-bg": "#efe5cc",
+    "board-ink": "#3a1a10",
+    "card-bg": "#fbf5e6",
+    "card-ink": "#2a120b",
+    "card-edge": "#b3352b",
+    "card-acc": "#1f5a3a",
+    "card-font": "\"Cormorant\", Georgia, serif",
+    "q-bg": "#fffaf0",
+    "q-ink": "#2a120b"
+   }
+  }
+ },
+ "dayCycle": {
+  "phases": [
+   {
+    "id": "morning",
+    "from": 420
+   },
+   {
+    "id": "day",
+    "from": 600
+   },
+   {
+    "id": "evening",
+    "from": 930
+   },
+   {
+    "id": "night",
+    "from": 1200
+   }
+  ],
+  "wake": 480,
+  "nightCap": 1830,
+  "light": {
+   "morning": "morning",
+   "day": "day",
+   "evening": "dusk",
+   "night": "night"
+  },
+  "sleep": {
+   "obj": "o.stove_top",
+   "node": "a.oven",
+   "label": "Забраться на печь до утра",
+   "text": "Вы забираетесь на тёплую печь. За окном трещит мороз. Будят петухи и серый зимний свет."
+  },
+  "sleepFrom": [
+   "day",
+   "evening",
+   "night"
+  ]
+ }
+}

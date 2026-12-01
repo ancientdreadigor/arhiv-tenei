@@ -1,0 +1,77 @@
+{
+ "schemaVersion": 2,
+ "minCluesBeforeAnswer": 10,
+ "requiredGroups": [
+  "era_place",
+  "portrait",
+  "intent"
+ ],
+ "groupLabels": {
+  "era_place": "время и место",
+  "portrait": "портрет хозяина",
+  "intent": "его судьба"
+ },
+ "attempts": 3,
+ "easyMode": {
+  "attempts": 2,
+  "listSize": 12,
+  "redHerringWorks": [
+   "w0228",
+   "w0194",
+   "w0191",
+   "w0192",
+   "w0193",
+   "w0178",
+   "w0124",
+   "w0204",
+   "w0127"
+  ]
+ },
+ "retryGate": {
+  "newClues": 2,
+  "newProfileSlots": 1
+ },
+ "wrongFeedback": "Подпись не подходит.",
+ "fuzzy": {
+  "maxDistShort": 1,
+  "maxDistLong": 2,
+  "shortLen": 6
+ },
+ "quality": {
+  "keyClue": 3,
+  "keyCount": 8,
+  "otherClue": 1,
+  "otherMax": 26,
+  "profileMax": 15,
+  "attempts": [
+   20,
+   10,
+   0
+  ],
+  "selfReliance": {
+   "start": 15,
+   "tier2": -1,
+   "tier3": -2,
+   "tier4": -3
+  }
+ },
+ "ranks": [
+  [
+   90,
+   "Хранитель архива"
+  ],
+  [
+   70,
+   "Знаток"
+  ],
+  [
+   40,
+   "Читатель"
+  ],
+  [
+   0,
+   "Случайный гость"
+  ]
+ ],
+ "seal": "pvMC1ZTJS9WYbCxnbZon+TYBZ3MFPI92bmScy8hO9eM="
+}

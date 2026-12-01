@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 2,
+ "events": [
+  {
+   "id": "ev.cliff",
+   "when": {
+    "any": [
+     {
+      "obs": "obs.duel"
+     },
+     {
+      "clue": "clue.c6_echo_gorge"
+     }
+    ]
+   },
+   "do": [
+    {
+     "flag": "cliff.open"
+    },
+    {
+     "notice": "В ущелье от дороги поднимается тропа на скалу: на рассвете туда кто-то шёл."
+    }
+   ]
+  },
+  {
+   "id": "ev.dawn",
+   "when": {
+    "time": {
+     "minGte": 1380
+    }
+   },
+   "do": [
+    {
+     "flag": "dawn"
+    },
+    {
+     "notice": "Над горами светает."
+    }
+   ]
+  }
+ ],
+ "lighting": [
+  {
+   "fromMin": 0,
+   "mode": "dusk"
+  },
+  {
+   "fromMin": 1200,
+   "mode": "night"
+  }
+ ]
+}

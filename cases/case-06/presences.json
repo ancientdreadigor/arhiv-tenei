@@ -1,0 +1,181 @@
+{
+ "schemaVersion": 2,
+ "presences": [
+  {
+   "id": "pr.window",
+   "kind": "voiceBehindDoor",
+   "visual": "none",
+   "at": {
+    "node": "d.garden"
+   },
+   "when": {
+    "time": {
+     "minGte": 1150
+    }
+   },
+   "sequence": [
+    {
+     "sfx": "sfx.creak"
+    },
+    {
+     "who": "Девичий голос за окном",
+     "text": "Он то не замечает меня, то смотрит так, будто видит насквозь."
+    },
+    {
+     "who": "Девичий голос за окном",
+     "text": "Мама, я не понимаю его. Он смеётся надо всеми, и надо мной тоже."
+    }
+   ],
+   "interactive": false,
+   "provenance": "book",
+   "sourceRef": "book",
+   "quoteFree": true,
+   "addsClue": "clue.c6_window_voice"
+  },
+  {
+   "id": "pr.shot",
+   "kind": "voiceBehindDoor",
+   "visual": "none",
+   "at": {
+    "node": "e.gorge"
+   },
+   "when": {
+    "time": {
+     "minGte": 1230
+    }
+   },
+   "sequence": [
+    {
+     "sfx": "sfx.shot"
+    },
+    {
+     "who": "Голос со скалы",
+     "text": "Отмерьте шесть шагов. По жребию первым стреляет он."
+    },
+    {
+     "who": "Голос со скалы",
+     "text": "Только царапина. Теперь мой черёд, и пусть мне зарядят как следует."
+    }
+   ],
+   "interactive": false,
+   "provenance": "book",
+   "sourceRef": "book",
+   "quoteFree": true,
+   "addsClue": "clue.c6_shot"
+  },
+  {
+   "id": "pr.courier",
+   "kind": "voiceBehindDoor",
+   "visual": "none",
+   "at": {
+    "node": "a.porch"
+   },
+   "when": {
+    "time": {
+     "minGte": 1350
+    }
+   },
+   "sequence": [
+    {
+     "sfx": "sfx.knock"
+    },
+    {
+     "who": "Голос во дворе",
+     "text": "Барин, вам записка. Верховой привёз, велено отдать прямо в руки."
+    },
+    {
+     "who": "Голос во дворе",
+     "text": "Говорят, дама с мужем уехала ещё ночью. Коня бы вам свежего..."
+    }
+   ],
+   "interactive": false,
+   "provenance": "book",
+   "sourceRef": "book",
+   "quoteFree": true,
+   "addsClue": "clue.c6_courier"
+  },
+  {
+   "id": "pr.stream",
+   "kind": "sound",
+   "visual": "none",
+   "at": {
+    "node": "e.gorge"
+   },
+   "when": null,
+   "sequence": [
+    {
+     "text": "(ручей гремит по камням, в тумане кричит птица)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "book",
+   "sourceRef": "book",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.music",
+   "kind": "sound",
+   "visual": "none",
+   "at": {
+    "location": "loc-c"
+   },
+   "when": null,
+   "sequence": [
+    {
+     "sfx": "sfx.bells",
+     "text": "(в зале полковой оркестр заиграл мазурку)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "book",
+   "sourceRef": "book",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.t_water",
+   "kind": "ambientByTime",
+   "visual": "none",
+   "at": {
+    "location": "loc-b"
+   },
+   "when": {
+    "phase": [
+     "morning"
+    ]
+   },
+   "daily": true,
+   "sequence": [
+    {
+     "sfx": "sfx.tinbell",
+     "text": "(у источника звенят стаканы, общество пьёт воду по часам)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.t_horses",
+   "kind": "ambientByTime",
+   "visual": "none",
+   "at": {
+    "location": "loc-a"
+   },
+   "when": {
+    "phase": [
+     "day"
+    ]
+   },
+   "daily": true,
+   "sequence": [
+    {
+     "sfx": "sfx.steps",
+     "text": "(во дворе седлают лошадей для прогулки в горы)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "quoteFree": true
+  }
+ ]
+}

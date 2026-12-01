@@ -1,0 +1,126 @@
+{
+ "schemaVersion": 2,
+ "id": "case-05",
+ "series": "Архив теней",
+ "number": 5,
+ "title": "Копоть",
+ "ageRating": "16+",
+ "notice": "Это место из классического литературного произведения. Часть деталей придумана для игры, но не противоречит книге. Всё раскроется после вашего ответа.",
+ "ageNotice": "16+. Нищета, пьянство, болезнь, драка и гибель людей за кадром. Сцен насилия нет.",
+ "frame": "Эта папка в «Архиве теней» вся в копоти и пахнет сыростью. Внутри слепок подвала под сводами и улицы над ним в начале прошлого века. Осмотритесь и восстановите подпись: какое это произведение и чей это мир.",
+ "startNode": "d.street",
+ "startTime": 1140,
+ "endTime": 1440,
+ "realSecPerGameMin": 12,
+ "timeCost": {
+  "move": 1,
+  "location": 6,
+  "read": 3,
+  "inspect": 1,
+  "wait": 30
+ },
+ "answerSalt": "c05-4e7b1d92a6",
+ "answerHash": "sha256:f377036287a6ca8cb936d6dcdabed285cbc9940161c1faa1ae4bccca210aa197",
+ "workHash": "sha256:adcc7147dcdcc53835b1447aff52647f71cdd4b4512320c1c7b6334fbe456de3",
+ "debrief": "debrief.enc",
+ "files": [
+  "locations",
+  "hotspots",
+  "items",
+  "documents",
+  "audio",
+  "presences",
+  "clues",
+  "combos",
+  "profile",
+  "events",
+  "hints",
+  "finale",
+  "chains"
+ ],
+ "theme": {
+  "id": "dno",
+  "pocket": "Котомка",
+  "board": "Доска",
+  "journal": "Записи",
+  "think": "Подумать",
+  "look": "Осмотреть",
+  "transition": "soot",
+  "music": {
+   "inside": "dn-cellar",
+   "outside": "dn-street",
+   "insideAmb": [
+    "amb.cellar",
+    "amb.room",
+    "amb.tavern",
+    "amb.clinic"
+   ]
+  },
+  "art": "early 1900s doss-house: soot black vaults, plank bunks, smoky oil lamp, ochre and umber, cold blue night outside, impasto",
+  "vars": {
+   "--acc": "#c9873a",
+   "--acc-glow": "rgba(230,160,80,.7)",
+   "--acc2": "#8a9a8c",
+   "--frame": "#17130f",
+   "--paper": "#d8ccb2",
+   "--hud-bg": "rgba(18,15,12,.9)",
+   "--hud-ink": "#eadcc0",
+   "--btn-face": "#2a221b",
+   "--btn-ink": "#e3b979"
+  },
+  "card": {
+   "kind": "rag",
+   "label": "Тряпица",
+   "vars": {
+    "board-bg": "#1a1511",
+    "board-ink": "#eadcc0",
+    "card-bg": "#d9ccb0",
+    "card-ink": "#1e1812",
+    "card-edge": "#4a3b2c",
+    "card-acc": "#b5651d",
+    "card-font": "\"Neucha\", \"PT Serif\", Georgia, serif",
+    "q-bg": "#e8dcc2",
+    "q-ink": "#17120d"
+   }
+  }
+ },
+ "dayCycle": {
+  "phases": [
+   {
+    "id": "morning",
+    "from": 300
+   },
+   {
+    "id": "day",
+    "from": 600
+   },
+   {
+    "id": "evening",
+    "from": 1020
+   },
+   {
+    "id": "night",
+    "from": 1320
+   }
+  ],
+  "wake": 360,
+  "nightCap": 1710,
+  "light": {
+   "morning": "morning",
+   "day": "day",
+   "evening": "dusk",
+   "night": "night"
+  },
+  "sleep": {
+   "obj": "o.lower",
+   "node": "a.bunks",
+   "label": "Лечь на нары до утра",
+   "text": "Вы ложитесь на свободные нары и подкладываете под голову котомку. Сон рваный. Будят утренний кашель и холод от окна."
+  },
+  "sleepFrom": [
+   "day",
+   "evening",
+   "night"
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "schemaVersion": 1,
+ "chains": [
+  {
+   "id": "ch.prize",
+   "steps": [
+    {
+     "clue": "clue.c4_scrap_prize"
+    },
+    {
+     "clue": "clue.c4_bond_back"
+    },
+    {
+     "opened": "o.tinbox4"
+    },
+    {
+     "clue": "clue.c4_receipt"
+    }
+   ]
+  },
+  {
+   "id": "ch.peace",
+   "steps": [
+    {
+     "clue": "clue.c4_scrap_peace"
+    },
+    {
+     "clue": "clue.c4_scratch"
+    },
+    {
+     "opened": "o.mask_box"
+    },
+    {
+     "clue": "clue.c4_whole"
+    }
+   ]
+  }
+ ]
+}

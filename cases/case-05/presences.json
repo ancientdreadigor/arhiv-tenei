@@ -1,0 +1,181 @@
+{
+ "schemaVersion": 2,
+ "presences": [
+  {
+   "id": "pr.booth",
+   "kind": "voiceBehindDoor",
+   "visual": "none",
+   "at": {
+    "node": "d.street"
+   },
+   "when": {
+    "time": {
+     "minGte": 1150
+    }
+   },
+   "sequence": [
+    {
+     "sfx": "sfx.knock"
+    },
+    {
+     "who": "Голос из будки",
+     "text": "Опять в ночлежке шумят. Хозяин мне свояк, а всё одно за ними не уследишь."
+    },
+    {
+     "who": "Голос из будки",
+     "text": "Говорят, к ним пришёл старик без паспорта. Надо бы проверить, да неохота."
+    }
+   ],
+   "interactive": false,
+   "provenance": "book",
+   "sourceRef": "book",
+   "quoteFree": true,
+   "addsClue": "clue.c5_policeman"
+  },
+  {
+   "id": "pr.scald",
+   "kind": "voiceBehindDoor",
+   "visual": "none",
+   "at": {
+    "node": "c.yard"
+   },
+   "when": {
+    "time": {
+     "minGte": 1230
+    }
+   },
+   "sequence": [
+    {
+     "sfx": "sfx.door"
+    },
+    {
+     "who": "Голоса из подвала",
+     "text": "Кипятком ей на ноги! Родной сестре! Держите её!"
+    },
+    {
+     "who": "Голоса из подвала",
+     "text": "Хозяина ударили! Не дышит! Зовите полицию!"
+    }
+   ],
+   "interactive": false,
+   "provenance": "book",
+   "sourceRef": "book",
+   "quoteFree": true,
+   "addsClue": "clue.c5_fight"
+  },
+  {
+   "id": "pr.last",
+   "kind": "voiceBehindDoor",
+   "visual": "none",
+   "at": {
+    "node": "c.waste"
+   },
+   "when": {
+    "time": {
+     "minGte": 1350
+    }
+   },
+   "sequence": [
+    {
+     "sfx": "sfx.wind"
+    },
+    {
+     "who": "Голос со двора",
+     "text": "Сюда, на пустырь! Скорее! Он не дождался своей лечебницы."
+    },
+    {
+     "who": "Голос со двора",
+     "text": "Поверил, что она где-то есть, а потом перестал верить."
+    }
+   ],
+   "interactive": false,
+   "provenance": "book",
+   "sourceRef": "book",
+   "quoteFree": true,
+   "addsClue": "clue.c5_last"
+  },
+  {
+   "id": "pr.cough",
+   "kind": "sound",
+   "visual": "none",
+   "at": {
+    "node": "a.bunks"
+   },
+   "when": null,
+   "sequence": [
+    {
+     "text": "(за занавеской долгий кашель, потом тишина)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "book",
+   "sourceRef": "book",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.song",
+   "kind": "sound",
+   "visual": "none",
+   "at": {
+    "location": "loc-d"
+   },
+   "when": null,
+   "sequence": [
+    {
+     "sfx": "sfx.bells",
+     "text": "(в трактире нестройно тянут песню про тёмную тюрьму)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "book",
+   "sourceRef": "book",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.t_dawn",
+   "kind": "ambientByTime",
+   "visual": "none",
+   "at": {
+    "location": "loc-a"
+   },
+   "when": {
+    "phase": [
+     "morning"
+    ]
+   },
+   "daily": true,
+   "sequence": [
+    {
+     "sfx": "sfx.steps",
+     "text": "(жильцы по одному уходят на работу, хлопает дверь наверх)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "quoteFree": true
+  },
+  {
+   "id": "pr.t_market",
+   "kind": "ambientByTime",
+   "visual": "none",
+   "at": {
+    "location": "loc-d"
+   },
+   "when": {
+    "phase": [
+     "day"
+    ]
+   },
+   "daily": true,
+   "sequence": [
+    {
+     "sfx": "sfx.rustle",
+     "text": "(у спуска торгуют с лотков, кричат разносчики)"
+    }
+   ],
+   "interactive": false,
+   "provenance": "fiction_consistent",
+   "quoteFree": true
+  }
+ ]
+}

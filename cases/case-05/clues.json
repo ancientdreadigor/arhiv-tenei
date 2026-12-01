@@ -1,0 +1,1023 @@
+{
+ "schemaVersion": 2,
+ "clues": [
+  {
+   "id": "clue.c5_sign",
+   "card": {
+    "title": "Вывеска: ночлежная квартира, нары за три копейки",
+    "type": "text",
+    "desc": "Ночлежная квартира. Нары три копейки, на печи пятак. Пьяных не пускать, в долг не держать.",
+    "where": "улица у спуска"
+   },
+   "location": "loc-d",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place",
+    "slot.era"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "place"
+  },
+  {
+   "id": "clue.c5_booth",
+   "card": {
+    "title": "Полосатая будка городового у спуска в подвал",
+    "type": "object",
+    "desc": "Полосатая будка городового с фонарём. Внутри кто-то сопит и кашляет.",
+    "where": "улица у спуска"
+   },
+   "location": "loc-d",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.era"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_policeman",
+   "card": {
+    "title": "Голос из будки: в ночлежке живёт старик без паспорта",
+    "type": "sound"
+   },
+   "location": "loc-d",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_newspaper",
+   "card": {
+    "title": "Губернская газета за март 1902 года",
+    "type": "object",
+    "desc": "На столе губернская газета, рядом селёдка. Число на первой полосе: март 1902 года.",
+    "where": "трактир"
+   },
+   "location": "loc-d",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.era"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "era"
+  },
+  {
+   "id": "clue.c5_playbill",
+   "card": {
+    "title": "Старая афиша: в трагедии о принце могильщика играл столичный артист",
+    "type": "text",
+    "desc": "Городской театр. Трагедия о датском принце. В роли могильщика артист столичной сцены. Бенефис.",
+    "where": "трактир"
+   },
+   "location": "loc-d",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.listeners"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0181"
+   ]
+  },
+  {
+   "id": "clue.c5_echo_organ",
+   "card": {
+    "title": "Отзвук в трактире: актёр верит, что старик нашёл ему бесплатную лечебницу",
+    "type": "echo"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [
+    "slot.listeners",
+    "slot.belief"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "listeners"
+  },
+  {
+   "id": "clue.c5_vault",
+   "card": {
+    "title": "Подвал под сводами, окно вровень с мостовой: ночлег для самых бедных",
+    "type": "object",
+    "desc": "Окно вровень с мостовой. Видно только ноги прохожих и грязь.",
+    "where": "подвал под сводами"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "place",
+   "redHerringFor": [
+    "w0146"
+   ]
+  },
+  {
+   "id": "clue.c5_cards",
+   "card": {
+    "title": "Засаленная колода, одна карта подрезана: здесь играют нечестно",
+    "type": "object",
+    "desc": "Засаленная колода, карты липкие. Одна подрезана по краю: кто-то здесь передёргивает.",
+    "where": "подвал под сводами"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.truth"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0153"
+   ]
+  },
+  {
+   "id": "clue.c5_caps",
+   "card": {
+    "title": "Старые картузы перешивают на продажу: здесь живут старьём",
+    "type": "object",
+    "desc": "Груда старых картузов. Их распарывают, кроят заново и продают на толкучке.",
+    "where": "подвал под сводами"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_respect",
+   "card": {
+    "title": "Мелом по своду: человека надо уважать, а жалость его унижает",
+    "type": "text",
+    "desc": "Кто-то вывел мелом по своду: человека надо уважать, а жалость его только унижает",
+    "where": "подвал под сводами"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.truth"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "truth"
+  },
+  {
+   "id": "clue.c5_echo_table",
+   "card": {
+    "title": "Отзвук за столом: старик всех жалеет, а игрок хочет правды",
+    "type": "echo"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.belief",
+    "slot.truth"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_curtain",
+   "card": {
+    "title": "За занавеской умирает больная, подстилка в крови от кашля",
+    "type": "object",
+    "desc": "Тряпичная занавеска отгораживает нижние нары. За ней подстилка в пятнах крови: здесь лежит больная, она кашляет и ждёт конца.",
+    "where": "нары"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.listeners"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "listeners",
+   "redHerringFor": [
+    "w0148"
+   ]
+  },
+  {
+   "id": "clue.c5_echo_curtain",
+   "card": {
+    "title": "Отзвук за занавеской: умирающей обещан отдых после смерти",
+    "type": "echo"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.belief",
+    "slot.listeners"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "comfort"
+  },
+  {
+   "id": "clue.c5_bundle",
+   "card": {
+    "title": "Чужая котомка на печи: её принесли этой ночью",
+    "type": "object",
+    "desc": "На печи котомка на палке. Новая, чужая: её принесли этой ночью.",
+    "where": "нары"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "wanderer"
+  },
+  {
+   "id": "clue.c5_nopass",
+   "card": {
+    "title": "В котомке сухари, рубаха и иконка, а паспорта нет",
+    "type": "object",
+    "desc": "Сухари, рубаха, иконка. Ни паспорта, ни бумаги с печатью: хозяин котомки живёт без документов.",
+    "where": "нары"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0154"
+   ]
+  },
+  {
+   "id": "clue.c5_kettle",
+   "card": {
+    "title": "Жестяной дорожный чайник рядом с котомкой",
+    "type": "object",
+    "desc": "Маленький жестяной чайник, помятый на боку. С таким ходят по дорогам.",
+    "where": "нары"
+   },
+   "location": "loc-a",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_clinic_note",
+   "card": {
+    "title": "Бумажка под нарами: лечебница для пьющих, город не дописан",
+    "type": "object",
+    "desc": "Бумажка, исписанная крупно: лечебница для пьющих, лечат даром. Город не дописан, строчка обрывается.",
+    "where": "нары"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.listeners",
+    "slot.belief"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_dumplings",
+   "card": {
+    "title": "Лоток пельменей: торговка кормит ночлежку в долг",
+    "type": "object",
+    "desc": "Лоток пельменей под тряпкой. Торговка носит их на рынок, а ночлежникам отпускает в долг.",
+    "where": "кухня за перегородкой"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "phases": [
+    "evening",
+    "night"
+   ],
+   "phaseText": "Лоток пуст: торговка приходит кормить ночлежку вечером."
+  },
+  {
+   "id": "clue.c5_samovar",
+   "card": {
+    "title": "Горячий самовар, опрокинутая кружка, пятно кипятка на полу",
+    "type": "object",
+    "desc": "Медный самовар ещё горячий. На полу у ножек опрокинутая кружка и пятно от кипятка.",
+    "where": "кухня за перегородкой"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.crime"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_book",
+   "card": {
+    "title": "Растрёпанная книжка о несчастной любви, в пятнах от слёз",
+    "type": "object",
+    "desc": "Растрёпанная книжка о несчастной любви, вся в пятнах от слёз и сала.",
+    "where": "кухня за перегородкой"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.listeners"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0186"
+   ]
+  },
+  {
+   "id": "clue.c5_book_back",
+   "card": {
+    "title": "Пометка на полях: девушка верит, что это было с ней",
+    "type": "object",
+    "desc": "На полях девичьей рукой: это со мной было, взаправду было, он меня так любил.",
+    "where": "кухня за перегородкой"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.listeners",
+    "slot.belief"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_card",
+   "card": {
+    "title": "Визитная карточка с дворянским гербом в подкладке сюртука",
+    "type": "object",
+    "desc": "Визитная карточка с дворянским гербом и короной, пожелтевшая.",
+    "where": "кухня за перегородкой"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.era"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0182"
+   ]
+  },
+  {
+   "id": "clue.c5_card_back",
+   "card": {
+    "title": "Оборот карточки: имение заложено и проиграно, теперь угол на нарах",
+    "type": "object"
+   },
+   "location": "loc-a",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_debts",
+   "card": {
+    "title": "Мелом у двери хозяина: долги жильцов, слесарь должен больше всех",
+    "type": "text",
+    "desc": "Мелом столбиком: долги за углы. Слесарь 240 коп. Картузник 80. Торговка 35. Актёр, сапоги в залоге.",
+    "where": "у хозяйской двери"
+   },
+   "location": "loc-b",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.place"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_peephole",
+   "card": {
+    "title": "Глазок в хозяйской двери: хозяин следит за жильцами",
+    "type": "object",
+    "desc": "В двери прорезан глазок с задвижкой. Хозяин смотрит в него на своих жильцов.",
+    "where": "у хозяйской двери"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.crime"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_echo_door",
+   "card": {
+    "title": "Отзвук за дверью: старый хозяин ревнует молодую жену",
+    "type": "echo"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.crime"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0173"
+   ]
+  },
+  {
+   "id": "clue.c5_icon",
+   "card": {
+    "title": "Лампадка перед образом горит, а жильцов хозяин обирает",
+    "type": "object",
+    "desc": "Тёмный образ в жестяном окладе, перед ним горит лампадка. Масло подлито свежее.",
+    "where": "хозяйская комната"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.crime"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "phases": [
+    "night"
+   ],
+   "phaseText": "Днём лампадку не видно в свете окна. Её огонёк заметен ночью."
+  },
+  {
+   "id": "clue.c5_ledger",
+   "card": {
+    "title": "Книга хозяина: долги жильцов и вещи, купленные за бесценок",
+    "type": "object",
+    "desc": "Толстая книга, раскрытая посередине. Слева долги жильцов, справа отдельная графа: куплено у жильцов, часы, шуба, ложки, всё за бесценок.",
+    "where": "хозяйская комната"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.crime"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_tryst",
+   "card": {
+    "title": "Записка женской рукой: приходи, когда старого не будет",
+    "type": "object",
+    "desc": "Записка без подписи, женской рукой: приходи, когда старого не будет дома, и не бойся его.",
+    "where": "хозяйская комната"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.crime"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_echo_plot",
+   "card": {
+    "title": "Отзвук за портьерой: хозяйка подбивает вора избавить её от мужа",
+    "type": "echo"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.crime"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "crime",
+   "redHerringFor": [
+    "w0175"
+   ]
+  },
+  {
+   "id": "clue.c5_wall_y",
+   "card": {
+    "title": "Углём на стене: всякий человек на что-нибудь годен",
+    "type": "text",
+    "desc": "Углём, кривыми буквами: старик говорит, что зря никто не родится и всякий человек на что-нибудь годен",
+    "where": "двор"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.belief"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_stolen",
+   "card": {
+    "title": "В сарае краденое, сложенное на продажу",
+    "type": "object",
+    "desc": "В сарае краденое: шуба, серебряные ложки, медный подсвечник. Всё сложено аккуратно, на продажу.",
+    "where": "двор"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.crime"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_echo_bench",
+   "card": {
+    "title": "Отзвук на лавке: старик советует вору уйти с девушкой в дальний край",
+    "type": "echo"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.listeners",
+    "slot.belief"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0154"
+   ]
+  },
+  {
+   "id": "clue.c5_fight",
+   "card": {
+    "title": "Крики во дворе: сестру обварили кипятком, хозяина ударили насмерть",
+    "type": "sound"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.crime"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_fence",
+   "card": {
+    "title": "На заборе гвоздём: где-то есть праведная земля",
+    "type": "text",
+    "desc": "Гвоздём по доскам: где-то за горами живут одной правдой, и зовут то место праведная земля",
+    "where": "пустырь"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.belief"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_tree",
+   "card": {
+    "title": "Сухое дерево на пустыре: кора на суку содрана",
+    "type": "object",
+    "desc": "Сухое дерево с одной голой веткой. Кора на суку содрана свежо, будто тут что-то висело. Лучше не думать.",
+    "where": "пустырь"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_wig",
+   "card": {
+    "title": "Театральный парик в бурьяне",
+    "type": "object",
+    "desc": "В бурьяне старый театральный парик, свалявшийся от сырости.",
+    "where": "пустырь"
+   },
+   "location": "loc-c",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.listeners"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_poem",
+   "card": {
+    "title": "Смятые стихи: честь тому, кто подарит людям хороший сон",
+    "type": "object",
+    "desc": "Смятый листок, переписанный крупно. Стихи о том, что если люди не знают дороги к правде, то честь тому, кто подарит им хороший сон.",
+    "where": "пустырь"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.belief"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_echo_waste",
+   "card": {
+    "title": "Отзвук на пустыре: в суматохе драки старик исчез",
+    "type": "echo"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "fate"
+  },
+  {
+   "id": "clue.c5_last",
+   "card": {
+    "title": "Голос со двора: тот, кто ждал лечебницы, не дождался",
+    "type": "sound"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate",
+    "slot.listeners"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_cockade",
+   "card": {
+    "title": "Фуражка с кокардой в участке",
+    "type": "object",
+    "desc": "Фуражка с кокардой и шинель на крючке. Городовой зашёл погреться и вышел.",
+    "where": "участок"
+   },
+   "location": "loc-e",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.era"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_calendar",
+   "card": {
+    "title": "Листок календаря в участке: март 1902 года",
+    "type": "text",
+    "desc": "1902. Март",
+    "where": "участок"
+   },
+   "location": "loc-e",
+   "group": "era_place",
+   "profileSlots": [
+    "slot.era"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_wanted",
+   "card": {
+    "title": "Розыск: пришлый старик без паспорта пропал в ночь драки",
+    "type": "text",
+    "desc": "Розыск. Старик пришлый, без паспорта, с котомкой и жестяным чайником. Называет себя по-разному. Пропал в ночь драки в ночлежке. Нужен как свидетель.",
+    "where": "участок"
+   },
+   "location": "loc-e",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation",
+    "slot.fate"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "wanderer"
+  },
+  {
+   "id": "clue.c5_register",
+   "card": {
+    "title": "Книга участка: хозяина ночлежки убили в драке, задержан вор",
+    "type": "object",
+    "desc": "Книга происшествий раскрыта на последней странице.",
+    "where": "участок"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.crime"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "crime",
+   "redHerringFor": [
+    "w0412"
+   ]
+  },
+  {
+   "id": "clue.c5_protocol",
+   "card": {
+    "title": "Протокол: вор ударил хозяина при всех, старика ищут",
+    "type": "object",
+    "desc": "Протокол о драке в ночлежке. Свидетели показали, что жилец ударил хозяина при всех. Пришлого старика ищут, его никто не видел с той ночи.",
+    "where": "участок"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.crime",
+    "slot.fate"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_thief_cap",
+   "card": {
+    "title": "Лихо смятый картуз на нарах в камере",
+    "type": "object",
+    "desc": "Картуз на нарах, лихо смятый. Его хозяин из той же ночлежки.",
+    "where": "камера"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.crime"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_scratch",
+   "card": {
+    "title": "Нацарапано в камере: звали начать сначала, а вышла казённая дорога",
+    "type": "text",
+    "desc": "Нацарапано: старик звал в далёкий край начать сначала. А вышла казённая дорога.",
+    "where": "камера"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate",
+    "slot.belief"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "redHerringFor": [
+    "w0154"
+   ]
+  },
+  {
+   "id": "clue.c5_echo_cell",
+   "card": {
+    "title": "Отзвук в камере: вора подбила хозяйка, а старик звал его начать заново",
+    "type": "echo"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.crime",
+    "slot.listeners"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_letter",
+   "card": {
+    "title": "Записка девушки: уйдёт из города и никому больше не верит",
+    "type": "object",
+    "desc": "Записка девушки: из больницы она уйдёт из города, никого не винит и никому больше не верит.",
+    "where": "камера"
+   },
+   "location": "loc-e",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_staff",
+   "card": {
+    "title": "Посох странника брошен у верстового столба",
+    "type": "object",
+    "desc": "У столба брошен посох странника, отполированный ладонью.",
+    "where": "дорога за город"
+   },
+   "location": "loc-f",
+   "group": "portrait",
+   "profileSlots": [
+    "slot.occupation",
+    "slot.fate"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_kettle_road",
+   "card": {
+    "title": "Тот же жестяной чайник у дороги из города",
+    "type": "object",
+    "desc": "Жестяной чайник с помятым боком. Тот самый, что стоял на печи в подвале.",
+    "where": "дорога за город"
+   },
+   "location": "loc-f",
+   "group": "intent",
+   "profileSlots": [
+    "slot.fate"
+   ],
+   "provenance": "fiction_consistent",
+   "sourceRef": "book"
+  },
+  {
+   "id": "clue.c5_echo_road",
+   "card": {
+    "title": "Отзвук на дороге: старик уходит дальше и говорит, что не обманывал, а жалел",
+    "type": "echo"
+   },
+   "location": "loc-f",
+   "group": "intent",
+   "profileSlots": [
+    "slot.belief",
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "key": true,
+   "keyGroup": "comfort"
+  },
+  {
+   "id": "clue.c5_scrap_debt",
+   "card": {
+    "title": "Клочок: «ящик у хозяина на комоде; сколько копеек должен слесарь»",
+    "type": "text",
+    "desc": "Под столом в трактире клочок бумаги, затоптанный сапогом.",
+    "where": "трактир"
+   },
+   "location": "loc-d",
+   "group": "intent",
+   "profileSlots": [],
+   "provenance": "fiction_consistent",
+   "sourceRef": "invented",
+   "chain": true
+  },
+  {
+   "id": "clue.c5_watch",
+   "card": {
+    "title": "Расписка: часы куплены у вора за десять рублей, отдано три",
+    "type": "object",
+    "desc": "Расписка рукой хозяина: часы куплены у жильца за десять рублей, отдано три. Ниже приписка: остальное не отдавать, пусть ещё послужит. Семь рублей…",
+    "where": "хозяйская комната"
+   },
+   "location": "loc-b",
+   "group": "intent",
+   "profileSlots": [
+    "slot.crime"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "chain": true
+  },
+  {
+   "id": "clue.c5_scrap_land",
+   "card": {
+    "title": "Клочок: «сундучок на печи у нар; последнее слово надписи на заборе пустыря»",
+    "type": "text",
+    "desc": "У лавки в грязи клочок бумаги, сложенный вчетверо.",
+    "where": "двор"
+   },
+   "location": "loc-c",
+   "group": "intent",
+   "profileSlots": [],
+   "provenance": "fiction_consistent",
+   "sourceRef": "invented",
+   "chain": true
+  },
+  {
+   "id": "clue.c5_parable",
+   "card": {
+    "title": "Листок с притчей: человек верил в праведную землю и не пережил, когда ему сказали, что её нет",
+    "type": "object",
+    "desc": "Неровным почерком записана история: один бедный человек всю жизнь верил, что где-то есть праведная земля. Пришёл учёный с картами и доказал, что…",
+    "where": "нары"
+   },
+   "location": "loc-a",
+   "group": "intent",
+   "profileSlots": [
+    "slot.belief",
+    "slot.fate"
+   ],
+   "provenance": "book",
+   "sourceRef": "book",
+   "chain": true
+  }
+ ],
+ "observations": [
+  {
+   "id": "obs.dosshouse",
+   "card": {
+    "title": "Это ночлежка в подвале, самое дно города, куда опускаются все",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.place"
+   ]
+  },
+  {
+   "id": "obs.wanderer",
+   "card": {
+    "title": "Сюда пришёл старик-странник без паспорта, с котомкой и чайником",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.occupation"
+   ]
+  },
+  {
+   "id": "obs.comfort",
+   "card": {
+    "title": "Он утешает каждого тем, во что тому хочется верить",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.belief"
+   ]
+  },
+  {
+   "id": "obs.listeners",
+   "card": {
+    "title": "Его слушают умирающая, спившийся актёр, вор и девушка с книжкой",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.listeners"
+   ]
+  },
+  {
+   "id": "obs.crime",
+   "card": {
+    "title": "Хозяйка подбивает вора, и в драке хозяина убивают",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.crime"
+   ]
+  },
+  {
+   "id": "obs.gone",
+   "card": {
+    "title": "В суматохе старик исчез, а поверившим стало только хуже",
+    "type": "obs"
+   },
+   "profileSlots": [
+    "slot.fate"
+   ]
+  }
+ ]
+}

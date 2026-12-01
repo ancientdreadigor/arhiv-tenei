@@ -1,0 +1,38 @@
+{
+ "lamp": {
+  "w": 656,
+  "h": 901,
+  "file": "lamp.webp",
+  "thumb": "lamp-t.webp"
+ },
+ "keys": {
+  "w": 820,
+  "h": 779,
+  "file": "keys.webp",
+  "thumb": "keys-t.webp"
+ },
+ "matches": {
+  "w": 820,
+  "h": 779,
+  "file": "matches.webp",
+  "thumb": "matches-t.webp"
+ },
+ "penknife": {
+  "w": 902,
+  "h": 717,
+  "file": "penknife.webp",
+  "thumb": "penknife-t.webp"
+ },
+ "bond": {
+  "w": 1036,
+  "h": 778,
+  "file": "bond.webp",
+  "thumb": "bond-t.webp"
+ },
+ "cap": {
+  "w": 820,
+  "h": 799,
+  "file": "cap.webp",
+  "thumb": "cap-t.webp"
+ }
+}

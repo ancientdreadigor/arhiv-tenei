@@ -1,0 +1,38 @@
+{
+ "lamp": {
+  "w": 532,
+  "h": 778,
+  "file": "lamp.webp",
+  "thumb": "lamp-t.webp"
+ },
+ "matches": {
+  "w": 635,
+  "h": 471,
+  "file": "matches.webp",
+  "thumb": "matches-t.webp"
+ },
+ "key": {
+  "w": 696,
+  "h": 655,
+  "file": "key.webp",
+  "thumb": "key-t.webp"
+ },
+ "knife": {
+  "w": 819,
+  "h": 696,
+  "file": "knife.webp",
+  "thumb": "knife-t.webp"
+ },
+ "book": {
+  "w": 881,
+  "h": 574,
+  "file": "book.webp",
+  "thumb": "book-t.webp"
+ },
+ "card": {
+  "w": 922,
+  "h": 758,
+  "file": "card.webp",
+  "thumb": "card-t.webp"
+ }
+}

@@ -1,0 +1,705 @@
+{
+ "schemaVersion": 2,
+ "accept": {
+  "slot.era": {
+   "stems": [
+    {
+     "n": 9,
+     "h": "146abcc224700bf2"
+    },
+    {
+     "n": 9,
+     "h": "0ccd6b701d7e57a2"
+    },
+    {
+     "n": 3,
+     "h": "7f9c25d09a870933"
+    },
+    {
+     "n": 9,
+     "h": "e52093745615388d"
+    },
+    {
+     "n": 8,
+     "h": "edee858d831fa588"
+    },
+    {
+     "n": 6,
+     "h": "c4996e47d1ade095"
+    },
+    {
+     "n": 6,
+     "h": "db37f7bb3aa3165b"
+    },
+    {
+     "n": 6,
+     "h": "8a68fa67026d22af"
+    },
+    {
+     "n": 4,
+     "h": "a5e1f57dfa438e43"
+    },
+    {
+     "n": 3,
+     "h": "93296028441b474f"
+    }
+   ],
+   "numbers": [
+    [
+     1870,
+     1880
+    ],
+    [
+     19,
+     19
+    ]
+   ]
+  },
+  "slot.place": {
+   "stems": [
+    {
+     "n": 9,
+     "h": "ed2a1f6637c8a108"
+    },
+    {
+     "n": 5,
+     "h": "61a1506895ccf8fd"
+    },
+    {
+     "n": 6,
+     "h": "202e6ae35dbfd224"
+    },
+    {
+     "n": 5,
+     "h": "338ad1d04cbf5741"
+    },
+    {
+     "n": 5,
+     "h": "957ca90c9df69524"
+    },
+    {
+     "n": 6,
+     "h": "38bbfcb2a3e10bf3"
+    }
+   ]
+  },
+  "slot.estate": {
+   "stems": [
+    {
+     "n": 6,
+     "h": "03c341a5b5d46805"
+    },
+    {
+     "n": 8,
+     "h": "0503e4d8560d4790"
+    },
+    {
+     "n": 6,
+     "h": "fe1cda98c165ca2c"
+    },
+    {
+     "n": 4,
+     "h": "fabca8cf4be492f4"
+    },
+    {
+     "n": 4,
+     "h": "1c9668f9577f9b2b"
+    },
+    {
+     "n": 4,
+     "h": "c8dd155635d7e033"
+    },
+    {
+     "n": 6,
+     "h": "fdf783a618d7f95d"
+    },
+    {
+     "n": 5,
+     "h": "3eb789a4593cd497"
+    },
+    {
+     "n": 4,
+     "h": "eaf67def51267b0f"
+    }
+   ]
+  },
+  "slot.family": {
+   "stems": [
+    {
+     "n": 5,
+     "h": "5d1fe2bfd9e93b04"
+    },
+    {
+     "n": 3,
+     "h": "147872ed7985478f"
+    },
+    {
+     "n": 3,
+     "h": "b482b1fac51ca80a"
+    },
+    {
+     "n": 4,
+     "h": "1164cf07f4b2f9a9"
+    },
+    {
+     "n": 8,
+     "h": "7e2b9e7e515f1958"
+    },
+    {
+     "n": 6,
+     "h": "a1000e1c20e31d6a"
+    },
+    {
+     "n": 4,
+     "h": "a96ef6469ea7d0cf"
+    },
+    {
+     "n": 4,
+     "h": "b8c4bba0191a3dff"
+    },
+    {
+     "n": 4,
+     "h": "6880f1a9e7e80899"
+    }
+   ]
+  },
+  "slot.love": {
+   "stems": [
+    {
+     "n": 5,
+     "h": "e00cae8c450a070e"
+    },
+    {
+     "n": 6,
+     "h": "d161b7b18c96c99f"
+    },
+    {
+     "n": 4,
+     "h": "1c5812bb6ab1a589"
+    },
+    {
+     "n": 5,
+     "h": "1a20d09297ccf9b1"
+    },
+    {
+     "n": 5,
+     "h": "533f43c5b5228b6d"
+    },
+    {
+     "n": 4,
+     "h": "ef7f2dc2735df3ab"
+    },
+    {
+     "n": 6,
+     "h": "6116e843fecd6c03"
+    },
+    {
+     "n": 7,
+     "h": "28d9f44f8d9aae6c"
+    },
+    {
+     "n": 5,
+     "h": "8f37c73c7997acfb"
+    },
+    {
+     "n": 6,
+     "h": "47fbe9348ce331a3"
+    },
+    {
+     "n": 5,
+     "h": "a57813c81448fdb9"
+    }
+   ]
+  },
+  "slot.obstacle": {
+   "stems": [
+    {
+     "n": 6,
+     "h": "03f8f9e06e3029f2"
+    },
+    {
+     "n": 4,
+     "h": "eaf67def51267b0f"
+    },
+    {
+     "n": 6,
+     "h": "ebd824f3a6b8527b"
+    },
+    {
+     "n": 3,
+     "h": "147872ed7985478f"
+    },
+    {
+     "n": 3,
+     "h": "b482b1fac51ca80a"
+    },
+    {
+     "n": 6,
+     "h": "7f2b9c335901c379"
+    },
+    {
+     "n": 5,
+     "h": "fd29c5f7d1a1ec67"
+    },
+    {
+     "n": 5,
+     "h": "1c63ac1c5da76883"
+    },
+    {
+     "n": 4,
+     "h": "32a7eeb17fcc99eb"
+    },
+    {
+     "n": 5,
+     "h": "e83ed14f1b2ecd7f"
+    },
+    {
+     "n": 4,
+     "h": "41e857e80f41d52c"
+    }
+   ]
+  },
+  "slot.character": {
+   "stems": [
+    {
+     "n": 6,
+     "h": "6116e843fecd6c03"
+    },
+    {
+     "n": 4,
+     "h": "b191eadbd089c87b"
+    },
+    {
+     "n": 4,
+     "h": "32a7eeb17fcc99eb"
+    },
+    {
+     "n": 6,
+     "h": "6f0ca11bd1957453"
+    },
+    {
+     "n": 4,
+     "h": "6a2736b04316e93a"
+    },
+    {
+     "n": 4,
+     "h": "949a4f469062b720"
+    },
+    {
+     "n": 4,
+     "h": "1da6dbd7cef1485d"
+    },
+    {
+     "n": 6,
+     "h": "21b1aab032c8ef40"
+    },
+    {
+     "n": 3,
+     "h": "9b79c40494f1f7da"
+    },
+    {
+     "n": 5,
+     "h": "b4ed0abd25707ef4"
+    },
+    {
+     "n": 5,
+     "h": "8a4fa5269d280be4"
+    },
+    {
+     "n": 6,
+     "h": "794df6eae62155cc"
+    },
+    {
+     "n": 5,
+     "h": "2f74ccae8a638f7b"
+    }
+   ]
+  },
+  "slot.fate": {
+   "stems": [
+    {
+     "n": 5,
+     "h": "3c8c9679267a0e7f"
+    },
+    {
+     "n": 5,
+     "h": "fa470691e66532c1"
+    },
+    {
+     "n": 5,
+     "h": "fa913cb13692281c"
+    },
+    {
+     "n": 6,
+     "h": "a32de14959cbd85b"
+    },
+    {
+     "n": 5,
+     "h": "2b2157203c4e9ea5"
+    },
+    {
+     "n": 6,
+     "h": "e0873d5c0ef0b20f"
+    },
+    {
+     "n": 6,
+     "h": "81ea246b3696cce2"
+    },
+    {
+     "n": 6,
+     "h": "73a0e89e238f3e99"
+    },
+    {
+     "n": 5,
+     "h": "0e9bc103e1896643"
+    },
+    {
+     "n": 9,
+     "h": "5b565e05c47f5018"
+    }
+   ]
+  }
+ },
+ "slots": [
+  {
+   "id": "slot.era",
+   "label": "Время",
+   "placeholder": "например, десятилетие, век",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c3_notes_year",
+     "clue.c3_map",
+     "clue.c3_loco",
+     "clue.c3_newspaper",
+     "clue.c3_volunteers",
+     "obs.era"
+    ]
+   },
+   "question": "Какое время? Век, десятилетие."
+  },
+  {
+   "id": "slot.place",
+   "label": "Город",
+   "placeholder": "например, город",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c3_ticket",
+     "clue.c3_capital",
+     "clue.c3_timetable",
+     "clue.c3_conductor",
+     "clue.c3_opera",
+     "clue.c3_hospital",
+     "obs.era"
+    ]
+   },
+   "question": "В каком городе живёт хозяйка этого мира?"
+  },
+  {
+   "id": "slot.estate",
+   "label": "Круг",
+   "placeholder": "например, сословие, круг",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c3_pearls",
+     "clue.c3_refused",
+     "clue.c3_commission",
+     "clue.c3_map",
+     "clue.c3_order",
+     "clue.c3_conductor",
+     "clue.c3_glove",
+     "clue.c3_redbag",
+     "clue.c3_race_board",
+     "clue.c3_opera",
+     "clue.c3_box_plate",
+     "clue.c3_habit",
+     "obs.husband",
+     "obs.outcast"
+    ]
+   },
+   "question": "К какому кругу она принадлежит?"
+  },
+  {
+   "id": "slot.family",
+   "label": "Семья",
+   "placeholder": "например, муж, дети",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c3_husband_letter",
+     "clue.c3_locket",
+     "clue.c3_pearls",
+     "clue.c3_sailor",
+     "clue.c3_toytrain",
+     "clue.c3_portrait",
+     "clue.c3_birthday",
+     "clue.c3_echo_nursery",
+     "clue.c3_laws",
+     "clue.c3_commission",
+     "clue.c3_divorce",
+     "clue.c3_maid",
+     "obs.mother",
+     "obs.husband"
+    ]
+   },
+   "question": "Какая у неё семья?"
+  },
+  {
+   "id": "slot.love",
+   "label": "Любовь",
+   "placeholder": "например, кого она любит",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c3_burnt_note",
+     "clue.c3_ticket_back",
+     "clue.c3_echo_salon",
+     "clue.c3_volunteers",
+     "clue.c3_echo_storm",
+     "clue.c3_button",
+     "clue.c3_glasses",
+     "clue.c3_course",
+     "clue.c3_race_board",
+     "clue.c3_echo_race",
+     "clue.c3_saddle",
+     "clue.c3_bar",
+     "clue.c3_vet",
+     "clue.c3_cloak",
+     "clue.c3_magazines",
+     "clue.c3_hospital",
+     "obs.lover"
+    ]
+   },
+   "question": "Кого она любит?"
+  },
+  {
+   "id": "slot.obstacle",
+   "label": "Препятствие",
+   "placeholder": "например, что мешает",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c3_husband_letter",
+     "clue.c3_echo_salon",
+     "clue.c3_refused",
+     "clue.c3_birthday",
+     "clue.c3_echo_nursery",
+     "clue.c3_divorce",
+     "clue.c3_maid",
+     "clue.c3_echo_race",
+     "clue.c3_echo_scandal",
+     "clue.c3_cloak",
+     "clue.c3_echo_terrace",
+     "obs.mother",
+     "obs.outcast"
+    ]
+   },
+   "question": "Что стоит у неё на пути?"
+  },
+  {
+   "id": "slot.character",
+   "label": "Нрав",
+   "placeholder": "например, черты характера",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c3_fan",
+     "clue.c3_drops",
+     "clue.c3_glove",
+     "clue.c3_novel",
+     "clue.c3_glasses",
+     "clue.c3_echo_race",
+     "clue.c3_habit",
+     "clue.c3_magazines",
+     "clue.c3_echo_terrace",
+     "obs.lover"
+    ]
+   },
+   "question": "Какова она нравом?"
+  },
+  {
+   "id": "slot.fate",
+   "label": "Судьба",
+   "placeholder": "например, чем это кончится",
+   "type": "text",
+   "confirm": {
+    "anyTwo": [
+     "clue.c3_burnt_note",
+     "clue.c3_ticket",
+     "clue.c3_drops",
+     "clue.c3_toytrain",
+     "clue.c3_loco",
+     "clue.c3_echo_platform",
+     "clue.c3_accident",
+     "clue.c3_redbag",
+     "clue.c3_bar",
+     "clue.c3_vet",
+     "clue.c3_candle_out",
+     "clue.c3_tracks",
+     "clue.c3_echo_station",
+     "obs.railway"
+    ]
+   },
+   "question": "Что предвещают знаки вокруг неё?"
+  }
+ ],
+ "board": {
+  "schemaVersion": 1,
+  "questions": [
+   {
+    "id": "when",
+    "step": 1,
+    "slot": "slot.era",
+    "prompt": "Когда это происходит?",
+    "lead": "На какой вещи напечатан год?",
+    "options": [
+     "clue.c3_fan",
+     "clue.c3_notes_year",
+     "clue.c3_sailor"
+    ],
+    "hash": "9a7b94f908675bafb86fcc185b91d81fffbb571a7d29c8f645f8d555f9564751",
+    "seal": "fLuTv5W5/cAP8Wtw5ek5QhfMsAICf8QUsCfYbnLFucFbDYZV9pP9x13DbX3p7768XQFxWXfNSjwq/K/ab/L+EDOL08DKbcYGFOvynGsmXpZ4Kd2thlcoBNbzuGm0KSqSeGYvzB4tMYD4cP5u2W3x/1aflWGaZyYqCtsnO+M=",
+    "miss": {
+     "clue.c3_fan": "Веер говорит о свете и нраве, но не о годе. На нём нет числа, только складки и кость.",
+     "clue.c3_sailor": "Моряк на перроне может быть в любой год. По одной фигуре в толпе не узнать дату."
+    },
+    "seek": "Ищите лист с годом: ноты на рояле или газету, а не веер и не случайного человека на перроне."
+   },
+   {
+    "id": "where",
+    "step": 2,
+    "slot": "slot.place",
+    "prompt": "В каком городе её дом?",
+    "lead": "Куда идут поезда с этого перрона?",
+    "options": [
+     "clue.c3_fan",
+     "clue.c3_locket",
+     "clue.c3_timetable"
+    ],
+    "hash": "695372342029d9124b5577f4088919b6ed5ae9f8bafdff7bdfa6d04ae792db06",
+    "seal": "R7s2bSQnblxPCdFmt5VG/hIVq1gUflYsW1Gaf3QbLaU2IiR26MXxvelwLaGCxu3V2qegSnQy5n4Z/xXUB0zHMRMClqAjdTqs+9y9BRZrdIT7BUILsy4QpIN2dKdWxq/a",
+    "miss": {
+     "clue.c3_locket": "Медальон хранит лица близких, а не название города. Его носят и в столице, и в деревне.",
+     "clue.c3_fan": "Веер принадлежит гостиной, но не указывает, в каком городе этот дом и какой вокзал за окном."
+    },
+    "seek": "На вокзале и в доме ищите расписание поездов и названия станций, а не медальон и не веер."
+   },
+   {
+    "id": "circle",
+    "step": 3,
+    "slot": "slot.estate",
+    "prompt": "К какому кругу она принадлежит?",
+    "lead": "Какие награды и бумаги лежат в кабинете мужа?",
+    "options": [
+     "clue.c3_order",
+     "clue.c3_burnt_note",
+     "clue.c3_toytrain"
+    ],
+    "hash": "76945e9461da5735cb0a4696462771f25d718657b2efa9db3d24d5f8b80fcddd",
+    "seal": "MtHFk3aMpxVOfeExBHsGTdL+dnC013xQ3UrZJeb6uNOivoGYFKQbXpaw4ldpCQPRAfMn9duWRVn8Laj75sEeHFTavuMtf1VMd8LiqCcDn0IyEymjMR6O3GsW/kM7xVUPGvtO7cMQY0F6b4aVfwNY5SwP+2xXK/pkMZE=",
+    "miss": {
+     "clue.c3_toytrain": "Игрушечный поезд говорит о детской, а не о чине и круге. Это игра, не орден на ленте.",
+     "clue.c3_burnt_note": "Обгоревшая записка прячет слова, но не доказывает, к какому обществу принадлежит дом."
+    },
+    "seek": "Осмотрите награды и бумаги службы в кабинете: они скажут круг дома, не игрушку и не обгоревшую записку."
+   },
+   {
+    "id": "kin",
+    "step": 4,
+    "slot": "slot.family",
+    "prompt": "Кто у неё есть?",
+    "lead": "Чей портрет и чья прядь хранятся в медальоне?",
+    "options": [
+     "clue.c3_glasses",
+     "clue.c3_locket",
+     "clue.c3_notes_year"
+    ],
+    "hash": "b83143b54d398304da3e7726863f34311f8f23998d887c2a37335c5b66d4a656",
+    "seal": "CADzDgt8ZXL83QllcoBL1eCd1U2CSM8AvtoUSqW9SQqJqfG86qa74dZtYK6MZDxy8royxzix1SOdhQy8LDnsg8O7Fnusi9muRMpCwlK0dkUK",
+    "miss": {
+     "clue.c3_notes_year": "Ноты с годом называют время, а не родных. Год на тетради не держит портрета в медальоне.",
+     "clue.c3_glasses": "Очки принадлежат чтению, не семье. Ими не узнать, кто у неё есть."
+    },
+    "seek": "Откройте то, что носят на шее или прячут в шкатулке: там бывают лица близких, не год на нотах."
+   },
+   {
+    "id": "love",
+    "step": 5,
+    "slot": "slot.love",
+    "prompt": "Кого она любит?",
+    "lead": "Что потеряно под сиденьем вагона и с чьей это формы?",
+    "options": [
+     "clue.c3_order",
+     "clue.c3_button",
+     "clue.c3_map"
+    ],
+    "hash": "3e0a1f0504fef10c9ccb66f1f6119bd6ac8acae61fe5e3b7f542f04d00f7c8d7",
+    "seal": "Zdfi1c+/z+yAn4fb5cGG+scLDLj3SbZw41o/XviPLGuqo9nIm6JjgKED9jV2wCDZM6Shp1itxOD23A3sI1o7HvCnmI16jATcy4ZM9CWlFlVvRE1OVpza0MtfFcnoRu1CtBkRUOy0W+56PsZHV6t9",
+    "miss": {
+     "clue.c3_order": "Орден говорит о службе и круге мужа, а не о том, кого она любит. Награда не прячется под сиденьем.",
+     "clue.c3_map": "Карта рисует путь и имение, а не сердечную тайну. По ней не узнать, чья пуговица лежит в вагоне."
+    },
+    "seek": "Ищите вещь, спрятанную не для света: пуговицу, перчатку, отзвук на скачках, а не орден и не карту имения."
+   },
+   {
+    "id": "wall",
+    "step": 6,
+    "slot": "slot.obstacle",
+    "prompt": "Что стоит у неё на пути?",
+    "lead": "Что требует муж в письме?",
+    "options": [
+     "clue.c3_opera",
+     "clue.c3_husband_letter",
+     "clue.c3_saddle"
+    ],
+    "hash": "8a9ce1df60c7737caf8bb3959306f238274225e9c42cf2a9788f1f4095635c7e",
+    "seal": "cPBiWqaBC+xxsrN1mAPA5JrlAh9jokMAiEkCV18nIhnjidnAADhfQb0887dOuVCdYwPEIGIZWXE3qmAgLONi4g5tfJbOUhBQpk5mJIGv5O3Y17E5bZgkeL+ExmbjGwsLjdJHzJdZvW/4/5/Y7rAgfFIGgY10tIeerad0l8UOz9ggnzuPpfk0gTBLLOmqBBCw+lj/p5Q=",
+    "miss": {
+     "clue.c3_opera": "Афиша оперы рисует вечер в свете, а не преграду в её жизни. Театр не пишет писем с усадьбы.",
+     "clue.c3_saddle": "Седло говорит о скачках, а не о том, что стоит у неё на пути дома и в свете."
+    },
+    "seek": "Прочтите письмо с усадьбы и послушайте, как о ней говорят в свете, а не афишу оперы и не седло."
+   },
+   {
+    "id": "temper",
+    "step": 7,
+    "slot": "slot.character",
+    "prompt": "Какова она?",
+    "lead": "Что выдают руки, когда она сдерживается?",
+    "options": [
+     "clue.c3_timetable",
+     "clue.c3_order",
+     "clue.c3_fan"
+    ],
+    "hash": "96e2703020584c63fd273269a2cc3383a0e9233e75bb3ff883d7f46d38ce6399",
+    "seal": "Z5sgfy8y9qnwPjZu+EH9HLwIHbrJKTXQefU6+7jMqzb3NEdtQEorAP7DncDydMjW7M9bVoetF0xAi2h3TIv4xVE94qOenRdSLCqv5PP3DWdlr20arPAipaV8Qs/w8Jhazsc4DJbKCqAPnb9LsJf7v9WcWr+bcMFvE8rEaAr9WdfD0g==",
+    "miss": {
+     "clue.c3_timetable": "Расписание называет город и поезда, а не характер. По нему не понять, какова она сама.",
+     "clue.c3_order": "Орден принадлежит службе мужа, не её нраву. Награда не веет и не ломается, как веер."
+    },
+    "seek": "Осмотрите веер и то, как она держится в гостиной. Расписание и орден скажут о городе и службе, не о ней самой."
+   },
+   {
+    "id": "omen",
+    "step": 8,
+    "slot": "slot.fate",
+    "prompt": "Что предвещают знаки вокруг неё?",
+    "lead": "Что случается на рельсах в день её приезда?",
+    "options": [
+     "clue.c3_sailor",
+     "clue.c3_accident",
+     "clue.c3_opera"
+    ],
+    "hash": "b76133493f583579eaa3be14364f2dd9d758ec64eb29a1c4e04d9bc527e9bbe7",
+    "seal": "hFu+xcrSUjybv2vsrGA6UtyAReE+gyAxsGARZoU8JxB53Het2XgliPr1nDs6z3jnO4BRPA6ePmpFhGd8Aw4uTL99gMgcQGxWdRE2n9QotaM1f12F9oj3xxBQL5kkUOPSHBb+VMH4mqvfUQSPkUH77GC5KDURK2/6YCf2qF2CTg==",
+    "miss": {
+     "clue.c3_opera": "Оперный вечер может кончиться чем угодно. Афиша не предвещает беды на рельсах.",
+     "clue.c3_sailor": "Случайный моряк на перроне не знак судьбы. Толпа на вокзале бывает каждый день."
+    },
+    "seek": "Прислушайтесь у колёс на перроне и прочитайте доску у буфета, а не афишу спектакля и не толпу."
+   }
+  ]
+ }
+}
